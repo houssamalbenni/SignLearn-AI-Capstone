@@ -1,0 +1,19 @@
+ultralytics>=8.3
+imagehash
+numpy>=2.0
+pandas
+matplotlib
+tabulate
+pyyaml
+pillow
+opencv-python
+arabic-reshaper
+python-bidi
+onnx
+onnxruntime
+huggingface_hub
+roboflow
+kaggle
+pytest
+# optional, only for asl/rfdetr_train.py (RF-DETR comparison):
+# rfdetr[train,loggers]

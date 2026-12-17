@@ -1,0 +1,597 @@
+{
+  "info": {
+    "name": "SignLearn Backend \u2014 localhost raw inference",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Local raw multi-model inference APIs. Select an authorized local image for uploads. Historical annotated images do not establish recognition accuracy."
+  },
+  "item": [
+    {
+      "name": "Health /api/v1/health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/health",
+        "description": "Localhost only. Raw detections, not educational correctness."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+              "const data = pm.response.json();",
+              "pm.test('Alive', () => pm.expect(data.status).to.eql('ok'));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Example response; see actual selected-model records",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/v1/health",
+            "description": "Localhost only. Raw detections, not educational correctness."
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"status\": \"ok\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Health /health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/health",
+        "description": "Localhost only. Raw detections, not educational correctness."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+              "const data = pm.response.json();",
+              "pm.test('Alive', () => pm.expect(data.status).to.eql('ok'));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Example response; see actual selected-model records",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/health",
+            "description": "Localhost only. Raw detections, not educational correctness."
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"status\": \"ok\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Ready /api/v1/ready",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/ready",
+        "description": "Localhost only. Raw detections, not educational correctness."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+              "const data = pm.response.json();",
+              "pm.test('Model ready', () => pm.expect(data.status).to.eql('ready'));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Example response; see actual selected-model records",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/v1/ready",
+            "description": "Localhost only. Raw detections, not educational correctness."
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"status\": \"ready\",\n  \"device\": \"cpu\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Ready /ready",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/ready",
+        "description": "Localhost only. Raw detections, not educational correctness."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+              "const data = pm.response.json();",
+              "pm.test('Model ready', () => pm.expect(data.status).to.eql('ready'));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Example response; see actual selected-model records",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/ready",
+            "description": "Localhost only. Raw detections, not educational correctness."
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"status\": \"ready\",\n  \"device\": \"cpu\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Models",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/models",
+        "description": "Localhost only. Raw detections, not educational correctness."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+              "const data = pm.response.json();",
+              "pm.test('Audited model available', () => { pm.expect(data.models[0].id).to.eql('arabic-yolo11s-main'); pm.expect(data.models[0].ready).to.eql(true); pm.expect(data.models[0].educationalReady).to.eql(false); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "All 32 original classes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/classes",
+        "description": "Localhost only. Raw detections, not educational correctness."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+              "const data = pm.response.json();",
+              "pm.test('Original taxonomy', () => { pm.expect(data.classes).to.have.lengthOf(32); data.classes.forEach((c,i) => { pm.expect(c.classId).to.eql(i); pm.expect(c.className).to.be.a('string'); }); pm.expect(data.classes[29].className).to.eql('ya'); pm.expect(data.classes[30].className).to.eql('yaa'); });"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Example response; see actual selected-model records",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/v1/classes",
+            "description": "Localhost only. Raw detections, not educational correctness."
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"modelId\": \"arabic-yolo11s-main\",\n  \"ready\": true,\n  \"classes\": [\n    {\n      \"classId\": 0,\n      \"className\": \"ain\"\n    },\n    {\n      \"classId\": 1,\n      \"className\": \"al\"\n    },\n    {\n      \"classId\": 2,\n      \"className\": \"aleff\"\n    },\n    {\n      \"classId\": 3,\n      \"className\": \"bb\"\n    },\n    {\n      \"classId\": 4,\n      \"className\": \"dal\"\n    },\n    {\n      \"classId\": 5,\n      \"className\": \"dha\"\n    },\n    {\n      \"classId\": 6,\n      \"className\": \"dhad\"\n    },\n    {\n      \"classId\": 7,\n      \"className\": \"fa\"\n    },\n    {\n      \"classId\": 8,\n      \"className\": \"gaaf\"\n    },\n    {\n      \"classId\": 9,\n      \"className\": \"ghain\"\n    },\n    {\n      \"classId\": 10,\n      \"className\": \"ha\"\n    },\n    {\n      \"classId\": 11,\n      \"className\": \"haa\"\n    },\n    {\n      \"classId\": 12,\n      \"className\": \"jeem\"\n    },\n    {\n      \"classId\": 13,\n      \"className\": \"kaaf\"\n    },\n    {\n      \"classId\": 14,\n      \"className\": \"khaa\"\n    },\n    {\n      \"classId\": 15,\n      \"className\": \"la\"\n    },\n    {\n      \"classId\": 16,\n      \"className\": \"laam\"\n    },\n    {\n      \"classId\": 17,\n      \"className\": \"meem\"\n    },\n    {\n      \"classId\": 18,\n      \"className\": \"nun\"\n    },\n    {\n      \"classId\": 19,\n      \"className\": \"ra\"\n    },\n    {\n      \"classId\": 20,\n      \"className\": \"saad\"\n    },\n    {\n      \"classId\": 21,\n      \"className\": \"seen\"\n    },\n    {\n      \"classId\": 22,\n      \"className\": \"sheen\"\n    },\n    {\n      \"classId\": 23,\n      \"className\": \"ta\"\n    },\n    {\n      \"classId\": 24,\n      \"className\": \"taa\"\n    },\n    {\n      \"classId\": 25,\n      \"className\": \"thaa\"\n    },\n    {\n      \"classId\": 26,\n      \"className\": \"thal\"\n    },\n    {\n      \"classId\": 27,\n      \"className\": \"toot\"\n    },\n    {\n      \"classId\": 28,\n      \"className\": \"waw\"\n    },\n    {\n      \"classId\": 29,\n      \"className\": \"ya\"\n    },\n    {\n      \"classId\": 30,\n      \"className\": \"yaa\"\n    },\n    {\n      \"classId\": 31,\n      \"className\": \"zay\"\n    }\n  ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "Predict real local image",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/predict",
+        "description": "Localhost only. Raw detections, not educational correctness.",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "{{imagePath}}"
+            },
+            {
+              "key": "language",
+              "type": "text",
+              "value": "ar"
+            },
+            {
+              "key": "modelId",
+              "type": "text",
+              "value": "{{modelId}}"
+            },
+            {
+              "key": "frameId",
+              "type": "text",
+              "value": "1"
+            },
+            {
+              "key": "imageSize",
+              "type": "text",
+              "value": "{{imageSize}}"
+            },
+            {
+              "key": "purpose",
+              "type": "text",
+              "value": "upload"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+              "const data = pm.response.json();",
+              "pm.test('Raw status', () => pm.expect(['detected','no_detection']).to.include(data.detectionStatus));",
+              "pm.test('No grading', () => { pm.expect(data).not.to.have.property('feedback'); pm.expect(data).not.to.have.property('predictedLetterId'); });",
+              "pm.test('All detection bounds and scores', () => { data.detections.forEach(d => { pm.expect(d.classId).to.be.within(0,31); pm.expect(d.className).to.be.a('string'); pm.expect(d.confidence).to.be.within(0,1); const [x1,y1,x2,y2]=d.boundingBox; pm.expect(x1).to.be.within(0,data.image.width); pm.expect(x2).to.be.within(x1,data.image.width); pm.expect(y1).to.be.within(0,data.image.height); pm.expect(y2).to.be.within(y1,data.image.height); }); pm.expect(data.detectionStatus === 'detected').to.eql(data.detections.length > 0); });",
+              "pm.test('Request identity and timing', () => { pm.expect(data.requestId).to.eql(pm.response.headers.get('X-Request-Id')); pm.expect(data.timingMs.inference).to.be.at.least(0); });"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Example response; see actual selected-model records",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "url": "{{baseUrl}}/api/v1/predict",
+            "description": "Localhost only. Raw detections, not educational correctness.",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "src": "{{imagePath}}"
+                },
+                {
+                  "key": "language",
+                  "type": "text",
+                  "value": "ar"
+                },
+                {
+                  "key": "modelId",
+                  "type": "text",
+                  "value": "{{modelId}}"
+                },
+                {
+                  "key": "frameId",
+                  "type": "text",
+                  "value": "1"
+                },
+                {
+                  "key": "imageSize",
+                  "type": "text",
+                  "value": "{{imageSize}}"
+                },
+                {
+                  "key": "purpose",
+                  "type": "text",
+                  "value": "upload"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"requestId\": \"1c06c827-2183-4818-a0dd-dbcc95beb20a\",\n  \"frameId\": null,\n  \"detectionStatus\": \"detected\",\n  \"modelId\": \"arabic-yolo11s-main\",\n  \"modelVersion\": \"sha256:c4c91e1b8a82254a96667dfb8ff71c6678e89e44c4185c8d21a6422f53eb2ce4\",\n  \"language\": \"ar\",\n  \"image\": {\n    \"width\": 640,\n    \"height\": 541\n  },\n  \"detections\": [\n    {\n      \"classId\": 0,\n      \"className\": \"ain\",\n      \"confidence\": 0.9308061003684998,\n      \"boundingBox\": [\n        139.61563110351562,\n        172.80422973632812,\n        618.3838500976562,\n        473.068115234375\n      ]\n    }\n  ],\n  \"timingMs\": {\n    \"decode\": 4.7212999779731035,\n    \"inference\": 104.78789999615401,\n    \"total\": 109.59509998792782\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Predict - arabic-yolov8n",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/predict",
+        "description": "Localhost only. Raw detections, not educational correctness.",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "{{imagePath}}"
+            },
+            {
+              "key": "language",
+              "type": "text",
+              "value": "ar"
+            },
+            {
+              "key": "modelId",
+              "type": "text",
+              "value": "arabic-yolov8n"
+            },
+            {
+              "key": "frameId",
+              "type": "text",
+              "value": "1"
+            },
+            {
+              "key": "imageSize",
+              "type": "text",
+              "value": "{{imageSize}}"
+            },
+            {
+              "key": "purpose",
+              "type": "text",
+              "value": "upload"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+              "const data = pm.response.json();",
+              "pm.test('Raw status', () => pm.expect(['detected','no_detection']).to.include(data.detectionStatus));",
+              "pm.test('No grading', () => { pm.expect(data).not.to.have.property('feedback'); pm.expect(data).not.to.have.property('predictedLetterId'); });",
+              "pm.test('All detection bounds and scores', () => { data.detections.forEach(d => { pm.expect(d.classId).to.be.within(0,31); pm.expect(d.className).to.be.a('string'); pm.expect(d.confidence).to.be.within(0,1); const [x1,y1,x2,y2]=d.boundingBox; pm.expect(x1).to.be.within(0,data.image.width); pm.expect(x2).to.be.within(x1,data.image.width); pm.expect(y1).to.be.within(0,data.image.height); pm.expect(y2).to.be.within(y1,data.image.height); }); pm.expect(data.detectionStatus === 'detected').to.eql(data.detections.length > 0); });",
+              "pm.test('Request identity and timing', () => { pm.expect(data.requestId).to.eql(pm.response.headers.get('X-Request-Id')); pm.expect(data.timingMs.inference).to.be.at.least(0); });",
+              "pm.test('Actual selected model',()=>pm.expect(data.modelId).to.eql('arabic-yolov8n'));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Actual selected-model HTTP response",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "url": "{{baseUrl}}/api/v1/predict",
+            "description": "Localhost only. Raw detections, not educational correctness.",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "src": "{{imagePath}}"
+                },
+                {
+                  "key": "language",
+                  "type": "text",
+                  "value": "ar"
+                },
+                {
+                  "key": "modelId",
+                  "type": "text",
+                  "value": "arabic-yolov8n"
+                },
+                {
+                  "key": "frameId",
+                  "type": "text",
+                  "value": "1"
+                },
+                {
+                  "key": "imageSize",
+                  "type": "text",
+                  "value": "{{imageSize}}"
+                },
+                {
+                  "key": "purpose",
+                  "type": "text",
+                  "value": "upload"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"requestId\": \"c9ea4859-908b-47f5-8e47-ca0c46c1506b\",\n  \"frameId\": null,\n  \"detectionStatus\": \"detected\",\n  \"modelId\": \"arabic-yolov8n\",\n  \"modelVersion\": \"sha256:5029239fc91b46bf012a97f6dbfef032b561b1d8d559a40da38b15c1341b2898\",\n  \"language\": \"ar\",\n  \"image\": {\n    \"width\": 640,\n    \"height\": 541\n  },\n  \"detections\": [\n    {\n      \"classId\": 0,\n      \"className\": \"ain\",\n      \"confidence\": 0.7493807077407837,\n      \"boundingBox\": [\n        133.84991455078125,\n        171.4261016845703,\n        619.9498901367188,\n        474.58319091796875\n      ]\n    }\n  ],\n  \"timingMs\": {\n    \"decode\": 5.903100012801588,\n    \"inference\": 52.074600011110306,\n    \"total\": 58.07570001343265\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Predict - arabic-yolo11s-main",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/predict",
+        "description": "Localhost only. Raw detections, not educational correctness.",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "{{imagePath}}"
+            },
+            {
+              "key": "language",
+              "type": "text",
+              "value": "ar"
+            },
+            {
+              "key": "modelId",
+              "type": "text",
+              "value": "arabic-yolo11s-main"
+            },
+            {
+              "key": "frameId",
+              "type": "text",
+              "value": "1"
+            },
+            {
+              "key": "imageSize",
+              "type": "text",
+              "value": "{{imageSize}}"
+            },
+            {
+              "key": "purpose",
+              "type": "text",
+              "value": "upload"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+              "const data = pm.response.json();",
+              "pm.test('Raw status', () => pm.expect(['detected','no_detection']).to.include(data.detectionStatus));",
+              "pm.test('No grading', () => { pm.expect(data).not.to.have.property('feedback'); pm.expect(data).not.to.have.property('predictedLetterId'); });",
+              "pm.test('All detection bounds and scores', () => { data.detections.forEach(d => { pm.expect(d.classId).to.be.within(0,31); pm.expect(d.className).to.be.a('string'); pm.expect(d.confidence).to.be.within(0,1); const [x1,y1,x2,y2]=d.boundingBox; pm.expect(x1).to.be.within(0,data.image.width); pm.expect(x2).to.be.within(x1,data.image.width); pm.expect(y1).to.be.within(0,data.image.height); pm.expect(y2).to.be.within(y1,data.image.height); }); pm.expect(data.detectionStatus === 'detected').to.eql(data.detections.length > 0); });",
+              "pm.test('Request identity and timing', () => { pm.expect(data.requestId).to.eql(pm.response.headers.get('X-Request-Id')); pm.expect(data.timingMs.inference).to.be.at.least(0); });",
+              "pm.test('Actual selected model',()=>pm.expect(data.modelId).to.eql('arabic-yolo11s-main'));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Actual selected-model HTTP response",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "url": "{{baseUrl}}/api/v1/predict",
+            "description": "Localhost only. Raw detections, not educational correctness.",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "src": "{{imagePath}}"
+                },
+                {
+                  "key": "language",
+                  "type": "text",
+                  "value": "ar"
+                },
+                {
+                  "key": "modelId",
+                  "type": "text",
+                  "value": "arabic-yolo11s-main"
+                },
+                {
+                  "key": "frameId",
+                  "type": "text",
+                  "value": "1"
+                },
+                {
+                  "key": "imageSize",
+                  "type": "text",
+                  "value": "{{imageSize}}"
+                },
+                {
+                  "key": "purpose",
+                  "type": "text",
+                  "value": "upload"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"requestId\": \"1c06c827-2183-4818-a0dd-dbcc95beb20a\",\n  \"frameId\": null,\n  \"detectionStatus\": \"detected\",\n  \"modelId\": \"arabic-yolo11s-main\",\n  \"modelVersion\": \"sha256:c4c91e1b8a82254a96667dfb8ff71c6678e89e44c4185c8d21a6422f53eb2ce4\",\n  \"language\": \"ar\",\n  \"image\": {\n    \"width\": 640,\n    \"height\": 541\n  },\n  \"detections\": [\n    {\n      \"classId\": 0,\n      \"className\": \"ain\",\n      \"confidence\": 0.9308061003684998,\n      \"boundingBox\": [\n        139.61563110351562,\n        172.80422973632812,\n        618.3838500976562,\n        473.068115234375\n      ]\n    }\n  ],\n  \"timingMs\": {\n    \"decode\": 4.7212999779731035,\n    \"inference\": 104.78789999615401,\n    \"total\": 109.59509998792782\n  }\n}"
+        }
+      ]
+    }
+  ]
+}

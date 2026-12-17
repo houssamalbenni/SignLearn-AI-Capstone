@@ -1,0 +1,266 @@
+[
+  {
+    "path": "assets/signs/arabic/user-chart/alif.png",
+    "sha256": "ef17fa422c6a635b5ae85002f40b4d088af43e31f92ad7f1e18bfa47ca642b88",
+    "bytes": 89957,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/ayn.png",
+    "sha256": "3b34fe5c9ba6f3101e30997b2bfc186b8c2f694c066b1010afdff861be29c240",
+    "bytes": 101905,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/baa.png",
+    "sha256": "407404bd2087fb57d5b6aa3525bfbe1f135fef77f8bb73b3444505d1b88b4277",
+    "bytes": 102310,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/daad.png",
+    "sha256": "fee6bdad297a1d4c543c6d35a4b47298fc4f6a891d58feb21583d1a5f86f647b",
+    "bytes": 140717,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/dal.png",
+    "sha256": "884bb010f733dc0f43f0fbb8eb4bbb430baa075c6595474666f54f4a53420bb2",
+    "bytes": 122542,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/dhal.png",
+    "sha256": "fe4be6b383e7006abbba96301693fe88769d4a2d6f1c8f02d85182259b847d88",
+    "bytes": 123106,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/faa.png",
+    "sha256": "49386bee8bb21493716bfef5721eac59688696bc597b716a55bcade2944f48a6",
+    "bytes": 144509,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/ghayn.png",
+    "sha256": "c3f5c06ac5178d2bc6b0cf289926010b17565c6b5e319deb43b93cfbbf407408",
+    "bytes": 104786,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/haa-final.png",
+    "sha256": "c3431e6b9981bbeb95d32d8f9ecd2a7b8fdae3a141efdb061af3797b90d74f2c",
+    "bytes": 152311,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/haa.png",
+    "sha256": "5c4ba54891927a130fcbe0576fe46baea8d2d59284f044382a7f06a798379ab0",
+    "bytes": 107160,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/jeem.png",
+    "sha256": "987588ef128b1bb1a9d0e44970d83ad4fec194d4f477a9037a7783ccdad2d9ed",
+    "bytes": 130450,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/kaf.png",
+    "sha256": "7a16f2d0cdf01085aedd4c92e81f039723aee94972bd6c097318b95c62890805",
+    "bytes": 116288,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/khaa.png",
+    "sha256": "8c5d89a2a63b6763e9a57a2ce2c66d6332e249917cfcc560c7834235fde2b105",
+    "bytes": 113353,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/lam.png",
+    "sha256": "89a408bf315c755bd542086b71713d9ac91be2497d718da69404e1fa4df7ef6b",
+    "bytes": 126627,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/meem.png",
+    "sha256": "dc83ffdda25c910b65decb46a01d5f1d07b5578204fb7e63912ba187a761f294",
+    "bytes": 114998,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/noon.png",
+    "sha256": "2350cd9110d429081b75ed4f84b2aeb3e667fa870c750539ef90155e06272467",
+    "bytes": 133428,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/qaf.png",
+    "sha256": "1d279f96bf25874ec0eb1ae721428a7c22bb9e6650aa9e48708747d6f5f7b1ea",
+    "bytes": 129295,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/raa.png",
+    "sha256": "45c49a4db2543eea5462468445b8ab89295aff8cb24797d0fc9ed9f6665e6079",
+    "bytes": 114474,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/saad.png",
+    "sha256": "7ccb72e8d02e801d643dcc358b862b92b3d4e38c29683cce9ceb7b0a64f18a6a",
+    "bytes": 111284,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/seen.png",
+    "sha256": "0e98890e3e53b780d47ebf10054da75dc91903e90cb6e3a4aa74e3d74ee57183",
+    "bytes": 105879,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/sheen.png",
+    "sha256": "0ca19eabf09dbee9facffc6bdf4a82715f55889dd4dea9b53987da35e0000e4a",
+    "bytes": 119670,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/taa.png",
+    "sha256": "675a90974bcc8108c89d183cec9c19e9d7e9e007f51725df0a393743386591d4",
+    "bytes": 107391,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/tah.png",
+    "sha256": "8864ea65e56617fc81eabc2facda670e1509be4f83b4a5523ac629438eaa1bef",
+    "bytes": 107589,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/thaa.png",
+    "sha256": "b504c7399254f005158f33df27a7b2ede801b88a1fcc243f9a8b9f8a1c18d2fc",
+    "bytes": 111201,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/waw.png",
+    "sha256": "d96bde3f47172903b9650a7aef8f7c101d7dd077aa3ca48dca63aaa11fabe0be",
+    "bytes": 134327,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/yaa.png",
+    "sha256": "1060246aef6f2e6e2ceaa60eeb33a5e5fbd59edffa5bf553703854006a5e5300",
+    "bytes": 142356,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/zah.png",
+    "sha256": "8097faf6d489dbcd4a81bf2b74544d2b094216899ec650b0387811fbf0afbe71",
+    "bytes": 102585,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "assets/signs/arabic/user-chart/zay.png",
+    "sha256": "96f54860635bf05df8dcba1c618ab1043ac1053da0f580bc18ac6b8bdb295caa",
+    "bytes": 123284,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "tests/fixtures/private/correct_1.jpg",
+    "sha256": "4a36c8f68069032a5c612094b8eb0cd074e21ac9a640191760fe5c1a61e5adb3",
+    "bytes": 79076,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "tests/fixtures/private/correct_2.jpg",
+    "sha256": "340f33e149561111ba394c6760f97d61ae7fed0a7aa02309d579ef0d22f2b492",
+    "bytes": 52495,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "tests/fixtures/private/correct_3.jpg",
+    "sha256": "25f804851a6f91ea45f60ee2d4e94461a23d5756119de177547f73c116c9afcb",
+    "bytes": 51146,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "tests/fixtures/private/correct_4.jpg",
+    "sha256": "a0d8e7823c25bc80fb776ccbcc7046587e32110eb1a73f3b40ad9cb86dbd85dd",
+    "bytes": 59534,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "tests/fixtures/private/correct_5.jpg",
+    "sha256": "b847fcd789639e96ff3bb044da4d62ac9eb2bc6387a409a180ae53b55ba6091a",
+    "bytes": 104662,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "tests/fixtures/private/english-f.jpg",
+    "sha256": "0d8cf0b8fd3784edd930a35882bd3059325e210938dcb98699f7cfe0459c934d",
+    "bytes": 15258,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "tests/fixtures/private/wrong_1.jpg",
+    "sha256": "77b55d7d2f99d43a1d3ec15e195dd55aec5ec30e713e44fffc25e20b71371a1e",
+    "bytes": 34049,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "tests/fixtures/private/wrong_2.jpg",
+    "sha256": "8b14f26d1a9b59c45425c9a9919d9973c3b25c52cc7ca0f23aef8f8bc030b910",
+    "bytes": 78390,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "tests/fixtures/private/wrong_3.jpg",
+    "sha256": "469ec6478699eab5add572b3e6bbf722a1e30dc6921bc87e78c5096fdb4f552f",
+    "bytes": 63319,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "tests/fixtures/private/wrong_4.jpg",
+    "sha256": "60e1647b0ed4bbdd7e1fefde0f2bbd8ab8ad1cb022adbec726224952af7e1430",
+    "bytes": 70419,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "tests/fixtures/private/wrong_5.jpg",
+    "sha256": "d219a40364f86724c9317bbe463dd246328027d7ad620cf1f122357c55f956ae",
+    "bytes": 66001,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": ".runtime/camera/hand-loop.y4m",
+    "sha256": "1c8d16d7bfdbad53510f6541fd716d219de2f0422f9d6ea95dc670fb30a1c173",
+    "bytes": 73729003,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": ".runtime/camera/english-development-f.y4m",
+    "sha256": "4fe61a86780f12fb1cb529e4d3250453ac7340733292c22332aca3941f0fdeab",
+    "bytes": 6075313,
+    "purpose": "Local-only reference or authorized development fixture; not a public redistribution grant"
+  },
+  {
+    "path": "tests/fixtures/private/two-historical-copies.png",
+    "sha256": "ecf715352768e24e09911d0028638c3a26eecc100dd2014721cf67d467c14515",
+    "bytes": 263386,
+    "purpose": "Authorized generated browser regression fixture; not ground truth or public redistribution grant"
+  },
+  {
+    "path": "tests/fixtures/private/empty.png",
+    "sha256": "c1dc0d4e7469f7f173c09848e3e1665b52ca4b701e47610bb76541ed1fc71a8b",
+    "bytes": 583,
+    "purpose": "Authorized generated browser regression fixture; not ground truth or public redistribution grant"
+  },
+  {
+    "path": "tests/fixtures/private/orientation6.jpg",
+    "sha256": "c0781059f7c429682daaa1148ba0faf8be76ae86fa89decb536e34ec68d7e537",
+    "bytes": 78892,
+    "purpose": "Authorized generated browser regression fixture; not ground truth or public redistribution grant"
+  }
+]

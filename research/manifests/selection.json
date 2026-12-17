@@ -1,0 +1,561 @@
+{
+  "target_training_images": 6000,
+  "actual_training_images": 5902,
+  "available_by_class": {
+    "A": 690,
+    "B": 299,
+    "C": 687,
+    "D": 301,
+    "E": 628,
+    "F": 349,
+    "G": 688,
+    "H": 512,
+    "I": 359,
+    "K": 501,
+    "L": 600,
+    "M": 651,
+    "N": 684,
+    "O": 695,
+    "P": 606,
+    "Q": 655,
+    "R": 579,
+    "S": 507,
+    "T": 498,
+    "U": 428,
+    "V": 152,
+    "W": 502,
+    "X": 661,
+    "Y": 691
+  },
+  "selected_by_class": {
+    "A": 250,
+    "B": 250,
+    "C": 250,
+    "D": 250,
+    "E": 250,
+    "F": 250,
+    "G": 250,
+    "H": 250,
+    "I": 250,
+    "K": 250,
+    "L": 250,
+    "M": 250,
+    "N": 250,
+    "O": 250,
+    "P": 250,
+    "Q": 250,
+    "R": 250,
+    "S": 250,
+    "T": 250,
+    "U": 250,
+    "V": 152,
+    "W": 250,
+    "X": 250,
+    "Y": 250
+  },
+  "shortages": {
+    "V": 98
+  },
+  "validation_images": 480,
+  "validation_boundary_flags": 186,
+  "development_images": 240,
+  "development_boundary_flags": 94,
+  "development_disjoint_both_validation_sets": true,
+  "development_contains_original24": true,
+  "source_diversity": {
+    "A": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 34,
+        "P2": 39,
+        "P3": 34,
+        "P4": 34,
+        "P5": 34,
+        "P6": 40,
+        "P7": 35
+      },
+      "available_components": 20,
+      "selected_components": 20
+    },
+    "B": {
+      "available_source_tokens": [
+        "P1",
+        "P4",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 72,
+        "P4": 72,
+        "P6": 48,
+        "P7": 58
+      },
+      "available_components": 8,
+      "selected_components": 8
+    },
+    "C": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 35,
+        "P2": 35,
+        "P3": 37,
+        "P4": 34,
+        "P5": 35,
+        "P6": 40,
+        "P7": 34
+      },
+      "available_components": 17,
+      "selected_components": 17
+    },
+    "D": {
+      "available_source_tokens": [
+        "P1",
+        "P4",
+        "P5",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 83,
+        "P4": 83,
+        "P5": 82,
+        "P7": 2
+      },
+      "available_components": 5,
+      "selected_components": 5
+    },
+    "E": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 35,
+        "P2": 35,
+        "P3": 37,
+        "P4": 35,
+        "P5": 36,
+        "P6": 34,
+        "P7": 38
+      },
+      "available_components": 14,
+      "selected_components": 14
+    },
+    "F": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 53,
+        "P2": 21,
+        "P4": 52,
+        "P5": 19,
+        "P6": 53,
+        "P7": 52
+      },
+      "available_components": 7,
+      "selected_components": 7
+    },
+    "G": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 36,
+        "P2": 35,
+        "P3": 40,
+        "P4": 35,
+        "P5": 34,
+        "P6": 36,
+        "P7": 34
+      },
+      "available_components": 15,
+      "selected_components": 15
+    },
+    "H": {
+      "available_source_tokens": [
+        "P1",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 44,
+        "P3": 46,
+        "P4": 44,
+        "P5": 44,
+        "P6": 29,
+        "P7": 43
+      },
+      "available_components": 8,
+      "selected_components": 8
+    },
+    "I": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 65,
+        "P2": 33,
+        "P3": 26,
+        "P4": 63,
+        "P7": 63
+      },
+      "available_components": 6,
+      "selected_components": 6
+    },
+    "K": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 48,
+        "P2": 47,
+        "P3": 6,
+        "P4": 47,
+        "P5": 47,
+        "P6": 48,
+        "P7": 7
+      },
+      "available_components": 8,
+      "selected_components": 8
+    },
+    "L": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 41,
+        "P2": 39,
+        "P3": 43,
+        "P4": 4,
+        "P5": 40,
+        "P6": 44,
+        "P7": 39
+      },
+      "available_components": 18,
+      "selected_components": 18
+    },
+    "M": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 38,
+        "P2": 35,
+        "P3": 38,
+        "P4": 35,
+        "P5": 34,
+        "P6": 36,
+        "P7": 34
+      },
+      "available_components": 15,
+      "selected_components": 15
+    },
+    "N": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 38,
+        "P2": 35,
+        "P3": 35,
+        "P4": 37,
+        "P5": 34,
+        "P6": 37,
+        "P7": 34
+      },
+      "available_components": 16,
+      "selected_components": 16
+    },
+    "O": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 36,
+        "P2": 36,
+        "P3": 37,
+        "P4": 35,
+        "P5": 35,
+        "P6": 36,
+        "P7": 35
+      },
+      "available_components": 10,
+      "selected_components": 10
+    },
+    "P": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 36,
+        "P2": 35,
+        "P3": 39,
+        "P4": 35,
+        "P5": 35,
+        "P6": 35,
+        "P7": 35
+      },
+      "available_components": 11,
+      "selected_components": 11
+    },
+    "Q": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 36,
+        "P2": 36,
+        "P3": 35,
+        "P4": 35,
+        "P5": 36,
+        "P6": 37,
+        "P7": 35
+      },
+      "available_components": 10,
+      "selected_components": 10
+    },
+    "R": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 35,
+        "P2": 35,
+        "P3": 42,
+        "P4": 35,
+        "P5": 35,
+        "P6": 34,
+        "P7": 34
+      },
+      "available_components": 14,
+      "selected_components": 14
+    },
+    "S": {
+      "available_source_tokens": [
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P2": 48,
+        "P3": 51,
+        "P4": 47,
+        "P5": 47,
+        "P6": 49,
+        "P7": 8
+      },
+      "available_components": 12,
+      "selected_components": 12
+    },
+    "T": {
+      "available_source_tokens": [
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "selected_source_tokens": {
+        "P2": 49,
+        "P3": 53,
+        "P4": 49,
+        "P5": 49,
+        "P6": 50
+      },
+      "available_components": 11,
+      "selected_components": 11
+    },
+    "U": {
+      "available_source_tokens": [
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P2": 3,
+        "P3": 52,
+        "P4": 51,
+        "P5": 40,
+        "P6": 52,
+        "P7": 52
+      },
+      "available_components": 8,
+      "selected_components": 8
+    },
+    "V": {
+      "available_source_tokens": [
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "selected_source_tokens": {
+        "P2": 51,
+        "P3": 1,
+        "P4": 100
+      },
+      "available_components": 3,
+      "selected_components": 3
+    },
+    "W": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 43,
+        "P2": 43,
+        "P3": 32,
+        "P5": 43,
+        "P6": 47,
+        "P7": 42
+      },
+      "available_components": 15,
+      "selected_components": 15
+    },
+    "X": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 35,
+        "P2": 35,
+        "P3": 39,
+        "P4": 34,
+        "P5": 34,
+        "P6": 39,
+        "P7": 34
+      },
+      "available_components": 18,
+      "selected_components": 18
+    },
+    "Y": {
+      "available_source_tokens": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "selected_source_tokens": {
+        "P1": 34,
+        "P2": 34,
+        "P3": 35,
+        "P4": 34,
+        "P5": 36,
+        "P6": 44,
+        "P7": 33
+      },
+      "available_components": 21,
+      "selected_components": 21
+    }
+  },
+  "seed": 11302,
+  "class_order": "ABCDEFGHIKLMNOPQRSTUVWXY",
+  "verified_signer_independence": false,
+  "final_tests_accessed": false
+}

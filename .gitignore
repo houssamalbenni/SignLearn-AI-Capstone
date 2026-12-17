@@ -1,0 +1,70 @@
+﻿# Local dependencies and machine-specific configuration
+node_modules/
+.venv/
+.venv-*/
+.tools/
+.runtime/
+.vscode/
+.idea/
+**/.env
+**/.env.*
+!**/.env.example
+*.local
+# Generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage/
+dist/
+.vite/
+test-results/
+playwright-report/
+frontend/results/
+backend/results/
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+# Private research, downloaded datasets and historical archives
+team_package/
+external_research/
+english_research/
+validation/
+raw/
+datasets/
+runs/
+archives/
+SignLearn_Archive/
+*.zip
+*.7z
+*.tar
+*.gz
+*.pdf
+# Model binaries are provisioned from an authorized offline bundle.
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+*.whl
+# Rights not cleared for public redistribution; private setup supplies these.
+assets/signs/arabic/user-chart/
+tests/fixtures/private/
+# Keep only the curated screenshots, not review output collections.
+docs/ui-review/
+
+# Historical one-off migration scripts are retained locally pending external archival.
+scripts/maintenance/
+# Superseded one-off capture/review tools remain recoverable locally; not public tooling.
+frontend/tools/
+frontend/playwright.audit.config.ts
+frontend/playwright.educational-preview.config.ts
+
+# Internal submission checklists remain local; public docs are topic based.
+docs/GITHUB_READINESS_REPORT.md
+docs/PROJECT_STATUS.md
+docs/DEVELOPMENT_PLAN.md

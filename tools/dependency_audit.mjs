@@ -1,0 +1,9 @@
+﻿/** Actual TS module resolution; reports reachability, never deletes unreferenced files. */
+import ts from '../frontend/node_modules/typescript/lib/typescript.js'
+import fs from 'node:fs'
+import path from 'node:path'
+const root=path.resolve(import.meta.dirname,'..'),front=path.join(root,'frontend'),config=ts.readConfigFile(path.join(front,'tsconfig.json'),ts.sys.readFile),options=ts.parseJsonConfigFileContent(config.config,ts.sys,front).options
+const seen=new Set(),edges=[],unresolved=[]
+function visit(file){file=path.resolve(file);if(seen.has(file)||!fs.existsSync(file))return;seen.add(file);if(!/\.(tsx?|jsx?|json)$/.test(file))return;const text=fs.readFileSync(file,'utf8');for(const imp of ts.preProcessFile(text,true,true).importedFiles){const spec=imp.fileName;if(!spec.startsWith('.'))continue;const resolved=ts.resolveModuleName(spec,file,options,ts.sys).resolvedModule?.resolvedFileName??path.resolve(path.dirname(file),spec);edges.push({from:path.relative(root,file),specifier:spec,to:path.relative(root,resolved)});if(fs.existsSync(resolved))visit(resolved);else if(!spec.includes('virtual:'))unresolved.push({file,spec})}}
+visit(path.join(front,'src/main.tsx'));const application=[...seen].map(p=>path.relative(root,p));for(const entry of ['vite.config.ts','preview-plugin.ts'])visit(path.join(front,entry));const tests=[];function scan(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){if(e.isDirectory())scan(path.join(dir,e.name));else if(/\.(test|spec)\.tsx?$/.test(e.name))tests.push(path.join(dir,e.name))}}scan(path.join(front,'src'));scan(path.join(front,'e2e'));for(const p of tests)visit(p)
+console.log(JSON.stringify({applicationModules:application,allResolvedModules:[...seen].map(p=>path.relative(root,p)),edges,unresolved,note:'Includes literal static/dynamic imports, tests and Vite plugin. External runtime model and asset registries are separately audited. Unreachable does not imply unnecessary.'},null,2))

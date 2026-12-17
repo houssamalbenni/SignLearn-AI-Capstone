@@ -1,0 +1,6 @@
+# Install the Phase 1 profile first. Additional server/test dependencies only:
+fastapi==0.168.0
+uvicorn==0.56.0
+pydantic-settings==2.16.4
+python-multipart==0.0.34
+httpx==0.29.0

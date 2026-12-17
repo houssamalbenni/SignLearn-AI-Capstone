@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "task": "static-ASL-24",
+  "numeric_id_scope": "shared fixed 24-class experiment order; not existing Arabic or educational mappings",
+  "classes": [
+    {
+      "id": 0,
+      "name": "A",
+      "content_id": "letter.english.a"
+    },
+    {
+      "id": 1,
+      "name": "B",
+      "content_id": "letter.english.b"
+    },
+    {
+      "id": 2,
+      "name": "C",
+      "content_id": "letter.english.c"
+    },
+    {
+      "id": 3,
+      "name": "D",
+      "content_id": "letter.english.d"
+    },
+    {
+      "id": 4,
+      "name": "E",
+      "content_id": "letter.english.e"
+    },
+    {
+      "id": 5,
+      "name": "F",
+      "content_id": "letter.english.f"
+    },
+    {
+      "id": 6,
+      "name": "G",
+      "content_id": "letter.english.g"
+    },
+    {
+      "id": 7,
+      "name": "H",
+      "content_id": "letter.english.h"
+    },
+    {
+      "id": 8,
+      "name": "I",
+      "content_id": "letter.english.i"
+    },
+    {
+      "id": 9,
+      "name": "K",
+      "content_id": "letter.english.k"
+    },
+    {
+      "id": 10,
+      "name": "L",
+      "content_id": "letter.english.l"
+    },
+    {
+      "id": 11,
+      "name": "M",
+      "content_id": "letter.english.m"
+    },
+    {
+      "id": 12,
+      "name": "N",
+      "content_id": "letter.english.n"
+    },
+    {
+      "id": 13,
+      "name": "O",
+      "content_id": "letter.english.o"
+    },
+    {
+      "id": 14,
+      "name": "P",
+      "content_id": "letter.english.p"
+    },
+    {
+      "id": 15,
+      "name": "Q",
+      "content_id": "letter.english.q"
+    },
+    {
+      "id": 16,
+      "name": "R",
+      "content_id": "letter.english.r"
+    },
+    {
+      "id": 17,
+      "name": "S",
+      "content_id": "letter.english.s"
+    },
+    {
+      "id": 18,
+      "name": "T",
+      "content_id": "letter.english.t"
+    },
+    {
+      "id": 19,
+      "name": "U",
+      "content_id": "letter.english.u"
+    },
+    {
+      "id": 20,
+      "name": "V",
+      "content_id": "letter.english.v"
+    },
+    {
+      "id": 21,
+      "name": "W",
+      "content_id": "letter.english.w"
+    },
+    {
+      "id": 22,
+      "name": "X",
+      "content_id": "letter.english.x"
+    },
+    {
+      "id": 23,
+      "name": "Y",
+      "content_id": "letter.english.y"
+    }
+  ],
+  "excluded_dynamic_letters": [
+    "J",
+    "Z"
+  ],
+  "dynamic_stills_not_motion_truth": true,
+  "educational_approved": false
+}

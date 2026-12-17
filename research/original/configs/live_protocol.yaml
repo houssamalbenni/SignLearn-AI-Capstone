@@ -1,0 +1,15 @@
+# Live webcam test protocol (plan Section 5).  FREEZE THIS FILE before collecting data and
+# do not retrain on the clips afterwards.  Its hash is stored on every row of
+# reports/live_test.csv so a changed protocol is visible.
+people_min: 5            # >= 5 people who appear in no dataset
+repeats: 2               # each person signs every letter twice ...
+conditions:              # ... in each lighting condition
+  - bright
+  - dim
+hold_frames: 8           # prediction must hold this many frames in a row
+timeout_s: 8             # seconds allowed per letter
+conf: 0.4
+target_per_person: 0.80  # planning target from the plan
+# Robustness conditions (record as free-text labels with --hand/--distance/--background/--skin):
+#   hand: left | right ; distance: 0.5m | 1m | 1.5m ; background: plain | cluttered
+# Letters are taken from configs/classes.yaml in order.

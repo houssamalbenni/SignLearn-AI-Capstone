@@ -1,0 +1,42 @@
+[
+  {
+    "id": "arabic-yolov8n",
+    "path": "models/arabic/yolov8n.pt",
+    "sha256": "5029239fc91b46bf012a97f6dbfef032b561b1d8d559a40da38b15c1341b2898",
+    "bytes": 6485226,
+    "original_path": "external_research/sama_evaluation/extracted/content/sama_final/yolov8n_train/weights/best.pt",
+    "provenance": "Sama research package; original authorship retained in research provenance",
+    "redistribution": "Owner permission and upstream licensing must be established; binaries excluded from proposed Git contents",
+    "runtime": true
+  },
+  {
+    "id": "arabic-yolo11s-main",
+    "path": "models/arabic/yolo11s.pt",
+    "sha256": "c4c91e1b8a82254a96667dfb8ff71c6678e89e44c4185c8d21a6422f53eb2ce4",
+    "bytes": 19166106,
+    "original_path": "external_research/sama_evaluation/extracted/content/sama_final/yolo11s_train/weights/best.pt",
+    "provenance": "Sama research package; original authorship retained in research provenance",
+    "redistribution": "Owner permission and upstream licensing must be established; binaries excluded from proposed Git contents",
+    "runtime": true
+  },
+  {
+    "id": "english-asl-yolov8n",
+    "path": "models/english/yolov8n-medium.pt",
+    "sha256": "fb675e4234bc6376bade88b342bf3d9cf82da0e7b6fea07e5bf1fda2daae051f",
+    "bytes": 6472995,
+    "original_path": "english_research/quick_test/phase11_3b/run/weights/best.pt",
+    "provenance": "SignLearn Phase 11.3B; development-only pseudo-box evaluation",
+    "redistribution": "Owner permission and upstream licensing must be established; binaries excluded from proposed Git contents",
+    "runtime": true
+  },
+  {
+    "id": "arabic-original-yolo11s",
+    "path": "models/arabic/original-yolo11s.pt",
+    "sha256": "0cf299d1eca0a6be53e0c2caa85545b492d998add7314a28699c19da405bf314",
+    "bytes": 19166746,
+    "original_path": "team_package/models/yolo_v11s_best.pt",
+    "provenance": "Original team_package research backup; optional real-model regression tests",
+    "redistribution": "Owner permission and upstream licensing must be established; binaries excluded from proposed Git contents",
+    "runtime": false
+  }
+]

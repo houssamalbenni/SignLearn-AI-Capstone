@@ -1,0 +1,23 @@
+{
+  "models": [
+    {
+      "id": "arabic-yolo11s-main",
+      "modelVersion": "sha256:c4c91e1b8a82254a96667dfb8ff71c6678e89e44c4185c8d21a6422f53eb2ce4",
+      "adapter": "yolo",
+      "languages": [
+        "ar"
+      ],
+      "inputModality": "image",
+      "classCount": 32,
+      "ready": true,
+      "educationalReady": false,
+      "unavailableReason": null,
+      "capabilities": {
+        "rawDetection": true,
+        "handPresence": false,
+        "educationalGrading": false,
+        "motion": false
+      }
+    }
+  ]
+}

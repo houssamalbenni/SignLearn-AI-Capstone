@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "letter.english.a",
+    "alphabetId": "alphabet.english",
+    "slug": "a",
+    "character": "A",
+    "lowercase": "a",
+    "order": 1,
+    "name": {
+      "ar": "إيه",
+      "en": "Ay"
+    },
+    "searchAliases": [
+      "a"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.b",
+    "alphabetId": "alphabet.english",
+    "slug": "b",
+    "character": "B",
+    "lowercase": "b",
+    "order": 2,
+    "name": {
+      "ar": "بي",
+      "en": "Bee"
+    },
+    "searchAliases": [
+      "b"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.c",
+    "alphabetId": "alphabet.english",
+    "slug": "c",
+    "character": "C",
+    "lowercase": "c",
+    "order": 3,
+    "name": {
+      "ar": "سي",
+      "en": "Cee"
+    },
+    "searchAliases": [
+      "c"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.d",
+    "alphabetId": "alphabet.english",
+    "slug": "d",
+    "character": "D",
+    "lowercase": "d",
+    "order": 4,
+    "name": {
+      "ar": "دي",
+      "en": "Dee"
+    },
+    "searchAliases": [
+      "d"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.e",
+    "alphabetId": "alphabet.english",
+    "slug": "e",
+    "character": "E",
+    "lowercase": "e",
+    "order": 5,
+    "name": {
+      "ar": "إي",
+      "en": "Ee"
+    },
+    "searchAliases": [
+      "e"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.f",
+    "alphabetId": "alphabet.english",
+    "slug": "f",
+    "character": "F",
+    "lowercase": "f",
+    "order": 6,
+    "name": {
+      "ar": "إف",
+      "en": "Ef"
+    },
+    "searchAliases": [
+      "f"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.g",
+    "alphabetId": "alphabet.english",
+    "slug": "g",
+    "character": "G",
+    "lowercase": "g",
+    "order": 7,
+    "name": {
+      "ar": "جي",
+      "en": "Gee"
+    },
+    "searchAliases": [
+      "g"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.h",
+    "alphabetId": "alphabet.english",
+    "slug": "h",
+    "character": "H",
+    "lowercase": "h",
+    "order": 8,
+    "name": {
+      "ar": "إتش",
+      "en": "Aitch"
+    },
+    "searchAliases": [
+      "h"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.i",
+    "alphabetId": "alphabet.english",
+    "slug": "i",
+    "character": "I",
+    "lowercase": "i",
+    "order": 9,
+    "name": {
+      "ar": "آي",
+      "en": "Eye"
+    },
+    "searchAliases": [
+      "i"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.j",
+    "alphabetId": "alphabet.english",
+    "slug": "j",
+    "character": "J",
+    "lowercase": "j",
+    "order": 10,
+    "name": {
+      "ar": "جاي",
+      "en": "Jay"
+    },
+    "searchAliases": [
+      "j"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": "motion",
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.k",
+    "alphabetId": "alphabet.english",
+    "slug": "k",
+    "character": "K",
+    "lowercase": "k",
+    "order": 11,
+    "name": {
+      "ar": "كاي",
+      "en": "Kay"
+    },
+    "searchAliases": [
+      "k"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.l",
+    "alphabetId": "alphabet.english",
+    "slug": "l",
+    "character": "L",
+    "lowercase": "l",
+    "order": 12,
+    "name": {
+      "ar": "إل",
+      "en": "El"
+    },
+    "searchAliases": [
+      "l"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.m",
+    "alphabetId": "alphabet.english",
+    "slug": "m",
+    "character": "M",
+    "lowercase": "m",
+    "order": 13,
+    "name": {
+      "ar": "إم",
+      "en": "Em"
+    },
+    "searchAliases": [
+      "m"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.n",
+    "alphabetId": "alphabet.english",
+    "slug": "n",
+    "character": "N",
+    "lowercase": "n",
+    "order": 14,
+    "name": {
+      "ar": "إن",
+      "en": "En"
+    },
+    "searchAliases": [
+      "n"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.o",
+    "alphabetId": "alphabet.english",
+    "slug": "o",
+    "character": "O",
+    "lowercase": "o",
+    "order": 15,
+    "name": {
+      "ar": "أو",
+      "en": "Oh"
+    },
+    "searchAliases": [
+      "o"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.p",
+    "alphabetId": "alphabet.english",
+    "slug": "p",
+    "character": "P",
+    "lowercase": "p",
+    "order": 16,
+    "name": {
+      "ar": "بي",
+      "en": "Pee"
+    },
+    "searchAliases": [
+      "p"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.q",
+    "alphabetId": "alphabet.english",
+    "slug": "q",
+    "character": "Q",
+    "lowercase": "q",
+    "order": 17,
+    "name": {
+      "ar": "كيو",
+      "en": "Cue"
+    },
+    "searchAliases": [
+      "q"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.r",
+    "alphabetId": "alphabet.english",
+    "slug": "r",
+    "character": "R",
+    "lowercase": "r",
+    "order": 18,
+    "name": {
+      "ar": "آر",
+      "en": "Ar"
+    },
+    "searchAliases": [
+      "r"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.s",
+    "alphabetId": "alphabet.english",
+    "slug": "s",
+    "character": "S",
+    "lowercase": "s",
+    "order": 19,
+    "name": {
+      "ar": "إس",
+      "en": "Ess"
+    },
+    "searchAliases": [
+      "s"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.t",
+    "alphabetId": "alphabet.english",
+    "slug": "t",
+    "character": "T",
+    "lowercase": "t",
+    "order": 20,
+    "name": {
+      "ar": "تي",
+      "en": "Tee"
+    },
+    "searchAliases": [
+      "t"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.u",
+    "alphabetId": "alphabet.english",
+    "slug": "u",
+    "character": "U",
+    "lowercase": "u",
+    "order": 21,
+    "name": {
+      "ar": "يو",
+      "en": "You"
+    },
+    "searchAliases": [
+      "u"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.v",
+    "alphabetId": "alphabet.english",
+    "slug": "v",
+    "character": "V",
+    "lowercase": "v",
+    "order": 22,
+    "name": {
+      "ar": "في",
+      "en": "Vee"
+    },
+    "searchAliases": [
+      "v"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.w",
+    "alphabetId": "alphabet.english",
+    "slug": "w",
+    "character": "W",
+    "lowercase": "w",
+    "order": 23,
+    "name": {
+      "ar": "دبليو",
+      "en": "Double-u"
+    },
+    "searchAliases": [
+      "w"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.x",
+    "alphabetId": "alphabet.english",
+    "slug": "x",
+    "character": "X",
+    "lowercase": "x",
+    "order": 24,
+    "name": {
+      "ar": "إكس",
+      "en": "Ex"
+    },
+    "searchAliases": [
+      "x"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.y",
+    "alphabetId": "alphabet.english",
+    "slug": "y",
+    "character": "Y",
+    "lowercase": "y",
+    "order": 25,
+    "name": {
+      "ar": "واي",
+      "en": "Why"
+    },
+    "searchAliases": [
+      "y"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.english.z",
+    "alphabetId": "alphabet.english",
+    "slug": "z",
+    "character": "Z",
+    "lowercase": "z",
+    "order": 26,
+    "name": {
+      "ar": "زد / زي",
+      "en": "Zed / Zee"
+    },
+    "searchAliases": [
+      "z"
+    ],
+    "signLanguageSystemId": "american-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": "motion",
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0000/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "candidate",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "candidate",
+      "video": "candidate",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  }
+]

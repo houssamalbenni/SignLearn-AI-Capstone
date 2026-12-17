@@ -1,0 +1,12 @@
+{
+  "id": "alphabet.english",
+  "slug": "english",
+  "language": "en",
+  "title": {
+    "en": "English Alphabet",
+    "ar": "الأبجدية الإنجليزية"
+  },
+  "count": 26,
+  "signLanguageSystemId": "american-sign-language",
+  "systemStatus": "confirmed"
+}

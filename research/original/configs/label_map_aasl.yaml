@@ -1,0 +1,37 @@
+# Verified by comparing hand crops of every ambiguous pair from both datasets (2026-12-06).
+# ArSL21L 'ya' has no AASL counterpart (different sign) so it is simply not scored on AASL.
+# Still worth a review by an Arabic signer (plan Section 5).
+dataset: aasl
+confirmed: true
+map:
+  Ain: ain
+  Al: al
+  Alef: aleff
+  Beh: bb
+  Dad: dhad
+  Dal: dal
+  Feh: fa
+  Ghain: ghain
+  Hah: haa
+  Heh: ha
+  Jeem: jeem
+  Kaf: kaaf
+  Khah: khaa
+  Laa: la
+  Lam: laam
+  Meem: meem
+  Noon: nun
+  Qaf: gaaf
+  Reh: ra
+  Sad: saad
+  Seen: seen
+  Sheen: sheen
+  Tah: taa
+  Teh: ta
+  Teh_Marbuta: toot
+  Thal: thal
+  Theh: thaa
+  Waw: waw
+  Yeh: yaa
+  Zah: dha
+  Zain: zay

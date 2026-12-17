@@ -1,0 +1,6 @@
+{
+  "checkpoint": "models/english/yolov8n-medium.pt",
+  "sha256": "fb675e4234bc6376bade88b342bf3d9cf82da0e7b6fea07e5bf1fda2daae051f",
+  "selection": "Existing Medium retained: new model does not improve agreement, macro F1 and coverage together",
+  "experimental": true
+}

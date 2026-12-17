@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 1,
+  "lessons": [
+    {
+      "id": "lesson.arabic.01",
+      "slug": "lesson-1",
+      "alphabetId": "alphabet.arabic",
+      "order": 1,
+      "title": {
+        "en": "Letters ا · ب · ت · ث",
+        "ar": "الحروف ا · ب · ت · ث"
+      },
+      "description": {
+        "en": "Learn these hand signs through visual study, recall, matching and optional camera practice.",
+        "ar": "تعلّم إشارات اليد بالملاحظة والتذكّر والمطابقة والتدريب الاختياري بالكاميرا."
+      },
+      "letterIds": [
+        "letter.arabic.alif",
+        "letter.arabic.baa",
+        "letter.arabic.taa",
+        "letter.arabic.thaa"
+      ],
+      "objectives": [
+        {
+          "en": "Recognize the hand illustration and identify its reference letter.",
+          "ar": "تمييز رسم إشارة اليد ومعرفة الحرف المقابل له."
+        },
+        {
+          "en": "Recall and select the sign, practice optionally, and review visual-reference mistakes.",
+          "ar": "تذكّر الإشارة واختيارها، والتدرّب اختياريًا، ومراجعة أخطاء مطابقة المراجع البصرية."
+        }
+      ],
+      "contentAvailability": "derived",
+      "requiredMedia": [
+        {
+          "letterId": "letter.arabic.alif",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.baa",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.taa",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.thaa",
+          "kind": "image-or-video"
+        }
+      ],
+      "prerequisiteIds": [],
+      "practice": {
+        "mode": "experimental-arabic"
+      },
+      "futureQuizId": null,
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null
+      }
+    },
+    {
+      "id": "lesson.arabic.02",
+      "slug": "lesson-2",
+      "alphabetId": "alphabet.arabic",
+      "order": 2,
+      "title": {
+        "en": "Letters ج · ح · خ · د",
+        "ar": "الحروف ج · ح · خ · د"
+      },
+      "description": {
+        "en": "Learn these hand signs through visual study, recall, matching and optional camera practice.",
+        "ar": "تعلّم إشارات اليد بالملاحظة والتذكّر والمطابقة والتدريب الاختياري بالكاميرا."
+      },
+      "letterIds": [
+        "letter.arabic.jeem",
+        "letter.arabic.haa",
+        "letter.arabic.khaa",
+        "letter.arabic.dal"
+      ],
+      "objectives": [
+        {
+          "en": "Recognize the hand illustration and identify its reference letter.",
+          "ar": "تمييز رسم إشارة اليد ومعرفة الحرف المقابل له."
+        },
+        {
+          "en": "Recall and select the sign, practice optionally, and review visual-reference mistakes.",
+          "ar": "تذكّر الإشارة واختيارها، والتدرّب اختياريًا، ومراجعة أخطاء مطابقة المراجع البصرية."
+        }
+      ],
+      "contentAvailability": "derived",
+      "requiredMedia": [
+        {
+          "letterId": "letter.arabic.jeem",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.haa",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.khaa",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.dal",
+          "kind": "image-or-video"
+        }
+      ],
+      "prerequisiteIds": [],
+      "practice": {
+        "mode": "experimental-arabic"
+      },
+      "futureQuizId": null,
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null
+      }
+    },
+    {
+      "id": "lesson.arabic.03",
+      "slug": "lesson-3",
+      "alphabetId": "alphabet.arabic",
+      "order": 3,
+      "title": {
+        "en": "Letters ذ · ر · ز · س",
+        "ar": "الحروف ذ · ر · ز · س"
+      },
+      "description": {
+        "en": "Learn these hand signs through visual study, recall, matching and optional camera practice.",
+        "ar": "تعلّم إشارات اليد بالملاحظة والتذكّر والمطابقة والتدريب الاختياري بالكاميرا."
+      },
+      "letterIds": [
+        "letter.arabic.dhal",
+        "letter.arabic.raa",
+        "letter.arabic.zay",
+        "letter.arabic.seen"
+      ],
+      "objectives": [
+        {
+          "en": "Recognize the hand illustration and identify its reference letter.",
+          "ar": "تمييز رسم إشارة اليد ومعرفة الحرف المقابل له."
+        },
+        {
+          "en": "Recall and select the sign, practice optionally, and review visual-reference mistakes.",
+          "ar": "تذكّر الإشارة واختيارها، والتدرّب اختياريًا، ومراجعة أخطاء مطابقة المراجع البصرية."
+        }
+      ],
+      "contentAvailability": "derived",
+      "requiredMedia": [
+        {
+          "letterId": "letter.arabic.dhal",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.raa",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.zay",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.seen",
+          "kind": "image-or-video"
+        }
+      ],
+      "prerequisiteIds": [],
+      "practice": {
+        "mode": "experimental-arabic"
+      },
+      "futureQuizId": null,
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null
+      }
+    },
+    {
+      "id": "lesson.arabic.04",
+      "slug": "lesson-4",
+      "alphabetId": "alphabet.arabic",
+      "order": 4,
+      "title": {
+        "en": "Letters ش · ص · ض · ط",
+        "ar": "الحروف ش · ص · ض · ط"
+      },
+      "description": {
+        "en": "Learn these hand signs through visual study, recall, matching and optional camera practice.",
+        "ar": "تعلّم إشارات اليد بالملاحظة والتذكّر والمطابقة والتدريب الاختياري بالكاميرا."
+      },
+      "letterIds": [
+        "letter.arabic.sheen",
+        "letter.arabic.saad",
+        "letter.arabic.daad",
+        "letter.arabic.tah"
+      ],
+      "objectives": [
+        {
+          "en": "Recognize the hand illustration and identify its reference letter.",
+          "ar": "تمييز رسم إشارة اليد ومعرفة الحرف المقابل له."
+        },
+        {
+          "en": "Recall and select the sign, practice optionally, and review visual-reference mistakes.",
+          "ar": "تذكّر الإشارة واختيارها، والتدرّب اختياريًا، ومراجعة أخطاء مطابقة المراجع البصرية."
+        }
+      ],
+      "contentAvailability": "derived",
+      "requiredMedia": [
+        {
+          "letterId": "letter.arabic.sheen",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.saad",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.daad",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.tah",
+          "kind": "image-or-video"
+        }
+      ],
+      "prerequisiteIds": [],
+      "practice": {
+        "mode": "experimental-arabic"
+      },
+      "futureQuizId": null,
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null
+      }
+    },
+    {
+      "id": "lesson.arabic.05",
+      "slug": "lesson-5",
+      "alphabetId": "alphabet.arabic",
+      "order": 5,
+      "title": {
+        "en": "Letters ظ · ع · غ · ف",
+        "ar": "الحروف ظ · ع · غ · ف"
+      },
+      "description": {
+        "en": "Learn these hand signs through visual study, recall, matching and optional camera practice.",
+        "ar": "تعلّم إشارات اليد بالملاحظة والتذكّر والمطابقة والتدريب الاختياري بالكاميرا."
+      },
+      "letterIds": [
+        "letter.arabic.zah",
+        "letter.arabic.ayn",
+        "letter.arabic.ghayn",
+        "letter.arabic.faa"
+      ],
+      "objectives": [
+        {
+          "en": "Recognize the hand illustration and identify its reference letter.",
+          "ar": "تمييز رسم إشارة اليد ومعرفة الحرف المقابل له."
+        },
+        {
+          "en": "Recall and select the sign, practice optionally, and review visual-reference mistakes.",
+          "ar": "تذكّر الإشارة واختيارها، والتدرّب اختياريًا، ومراجعة أخطاء مطابقة المراجع البصرية."
+        }
+      ],
+      "contentAvailability": "derived",
+      "requiredMedia": [
+        {
+          "letterId": "letter.arabic.zah",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.ayn",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.ghayn",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.faa",
+          "kind": "image-or-video"
+        }
+      ],
+      "prerequisiteIds": [],
+      "practice": {
+        "mode": "experimental-arabic"
+      },
+      "futureQuizId": null,
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null
+      }
+    },
+    {
+      "id": "lesson.arabic.06",
+      "slug": "lesson-6",
+      "alphabetId": "alphabet.arabic",
+      "order": 6,
+      "title": {
+        "en": "Letters ق · ك · ل · م",
+        "ar": "الحروف ق · ك · ل · م"
+      },
+      "description": {
+        "en": "Learn these hand signs through visual study, recall, matching and optional camera practice.",
+        "ar": "تعلّم إشارات اليد بالملاحظة والتذكّر والمطابقة والتدريب الاختياري بالكاميرا."
+      },
+      "letterIds": [
+        "letter.arabic.qaf",
+        "letter.arabic.kaf",
+        "letter.arabic.lam",
+        "letter.arabic.meem"
+      ],
+      "objectives": [
+        {
+          "en": "Recognize the hand illustration and identify its reference letter.",
+          "ar": "تمييز رسم إشارة اليد ومعرفة الحرف المقابل له."
+        },
+        {
+          "en": "Recall and select the sign, practice optionally, and review visual-reference mistakes.",
+          "ar": "تذكّر الإشارة واختيارها، والتدرّب اختياريًا، ومراجعة أخطاء مطابقة المراجع البصرية."
+        }
+      ],
+      "contentAvailability": "derived",
+      "requiredMedia": [
+        {
+          "letterId": "letter.arabic.qaf",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.kaf",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.lam",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.meem",
+          "kind": "image-or-video"
+        }
+      ],
+      "prerequisiteIds": [],
+      "practice": {
+        "mode": "experimental-arabic"
+      },
+      "futureQuizId": null,
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null
+      }
+    },
+    {
+      "id": "lesson.arabic.07",
+      "slug": "lesson-7",
+      "alphabetId": "alphabet.arabic",
+      "order": 7,
+      "title": {
+        "en": "Letters ن · ه · و · ي",
+        "ar": "الحروف ن · ه · و · ي"
+      },
+      "description": {
+        "en": "Learn these hand signs through visual study, recall, matching and optional camera practice.",
+        "ar": "تعلّم إشارات اليد بالملاحظة والتذكّر والمطابقة والتدريب الاختياري بالكاميرا."
+      },
+      "letterIds": [
+        "letter.arabic.noon",
+        "letter.arabic.haa-final",
+        "letter.arabic.waw",
+        "letter.arabic.yaa"
+      ],
+      "objectives": [
+        {
+          "en": "Recognize the hand illustration and identify its reference letter.",
+          "ar": "تمييز رسم إشارة اليد ومعرفة الحرف المقابل له."
+        },
+        {
+          "en": "Recall and select the sign, practice optionally, and review visual-reference mistakes.",
+          "ar": "تذكّر الإشارة واختيارها، والتدرّب اختياريًا، ومراجعة أخطاء مطابقة المراجع البصرية."
+        }
+      ],
+      "contentAvailability": "derived",
+      "requiredMedia": [
+        {
+          "letterId": "letter.arabic.noon",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.haa-final",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.waw",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.arabic.yaa",
+          "kind": "image-or-video"
+        }
+      ],
+      "prerequisiteIds": [],
+      "practice": {
+        "mode": "experimental-arabic"
+      },
+      "futureQuizId": null,
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null
+      }
+    },
+    {
+      "id": "lesson.english.01",
+      "slug": "lesson-1",
+      "alphabetId": "alphabet.english",
+      "order": 1,
+      "title": {
+        "en": "Letters A · B · C · D",
+        "ar": "الحروف A · B · C · D"
+      },
+      "description": {
+        "en": "Learn these hand signs through visual study, recall, matching and optional camera practice.",
+        "ar": "تعلّم إشارات اليد بالملاحظة والتذكّر والمطابقة والتدريب الاختياري بالكاميرا."
+      },
+      "letterIds": [
+        "letter.english.a",
+        "letter.english.b",
+        "letter.english.c",
+        "letter.english.d"
+      ],
+      "objectives": [
+        {
+          "en": "Recognize the hand illustration and identify its reference letter.",
+          "ar": "تمييز رسم إشارة اليد ومعرفة الحرف المقابل له."
+        },
+        {
+          "en": "Recall and select the sign, practice optionally, and review visual-reference mistakes.",
+          "ar": "تذكّر الإشارة واختيارها، والتدرّب اختياريًا، ومراجعة أخطاء مطابقة المراجع البصرية."
+        }
+      ],
+      "contentAvailability": "derived",
+      "requiredMedia": [
+        {
+          "letterId": "letter.english.a",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.b",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.c",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.d",
+          "kind": "image-or-video"
+        }
+      ],
+      "prerequisiteIds": [],
+      "practice": null,
+      "futureQuizId": null,
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null
+      }
+    },
+    {
+      "id": "lesson.english.02",
+      "slug": "lesson-2",
+      "alphabetId": "alphabet.english",
+      "order": 2,
+      "title": {
+        "en": "Letters E · F · G · H",
+        "ar": "الحروف E · F · G · H"
+      },
+      "description": {
+        "en": "Learn these hand signs through visual study, recall, matching and optional camera practice.",
+        "ar": "تعلّم إشارات اليد بالملاحظة والتذكّر والمطابقة والتدريب الاختياري بالكاميرا."
+      },
+      "letterIds": [
+        "letter.english.e",
+        "letter.english.f",
+        "letter.english.g",
+        "letter.english.h"
+      ],
+      "objectives": [
+        {
+          "en": "Recognize the hand illustration and identify its reference letter.",
+          "ar": "تمييز رسم إشارة اليد ومعرفة الحرف المقابل له."
+        },
+        {
+          "en": "Recall and select the sign, practice optionally, and review visual-reference mistakes.",
+          "ar": "تذكّر الإشارة واختيارها، والتدرّب اختياريًا، ومراجعة أخطاء مطابقة المراجع البصرية."
+        }
+      ],
+      "contentAvailability": "derived",
+      "requiredMedia": [
+        {
+          "letterId": "letter.english.e",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.f",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.g",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.h",
+          "kind": "image-or-video"
+        }
+      ],
+      "prerequisiteIds": [],
+      "practice": null,
+      "futureQuizId": null,
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null
+      }
+    },
+    {
+      "id": "lesson.english.03",
+      "slug": "lesson-3",
+      "alphabetId": "alphabet.english",
+      "order": 3,
+      "title": {
+        "en": "Letters I · J · K · L",
+        "ar": "الحروف I · J · K · L"
+      },
+      "description": {
+        "en": "Learn these hand signs through visual study, recall, matching and optional camera practice.",
+        "ar": "تعلّم إشارات اليد بالملاحظة والتذكّر والمطابقة والتدريب الاختياري بالكاميرا."
+      },
+      "letterIds": [
+        "letter.english.i",
+        "letter.english.j",
+        "letter.english.k",
+        "letter.english.l"
+      ],
+      "objectives": [
+        {
+          "en": "Recognize the hand illustration and identify its reference letter.",
+          "ar": "تمييز رسم إشارة اليد ومعرفة الحرف المقابل له."
+        },
+        {
+          "en": "Recall and select the sign, practice optionally, and review visual-reference mistakes.",
+          "ar": "تذكّر الإشارة واختيارها، والتدرّب اختياريًا، ومراجعة أخطاء مطابقة المراجع البصرية."
+        }
+      ],
+      "contentAvailability": "derived",
+      "requiredMedia": [
+        {
+          "letterId": "letter.english.i",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.j",
+          "kind": "video"
+        },
+        {
+          "letterId": "letter.english.k",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.l",
+          "kind": "image-or-video"
+        }
+      ],
+      "prerequisiteIds": [],
+      "practice": null,
+      "futureQuizId": null,
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null
+      }
+    },
+    {
+      "id": "lesson.english.04",
+      "slug": "lesson-4",
+      "alphabetId": "alphabet.english",
+      "order": 4,
+      "title": {
+        "en": "Letters M · N · O · P",
+        "ar": "الحروف M · N · O · P"
+      },
+      "description": {
+        "en": "Learn these hand signs through visual study, recall, matching and optional camera practice.",
+        "ar": "تعلّم إشارات اليد بالملاحظة والتذكّر والمطابقة والتدريب الاختياري بالكاميرا."
+      },
+      "letterIds": [
+        "letter.english.m",
+        "letter.english.n",
+        "letter.english.o",
+        "letter.english.p"
+      ],
+      "objectives": [
+        {
+          "en": "Recognize the hand illustration and identify its reference letter.",
+          "ar": "تمييز رسم إشارة اليد ومعرفة الحرف المقابل له."
+        },
+        {
+          "en": "Recall and select the sign, practice optionally, and review visual-reference mistakes.",
+          "ar": "تذكّر الإشارة واختيارها، والتدرّب اختياريًا، ومراجعة أخطاء مطابقة المراجع البصرية."
+        }
+      ],
+      "contentAvailability": "derived",
+      "requiredMedia": [
+        {
+          "letterId": "letter.english.m",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.n",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.o",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.p",
+          "kind": "image-or-video"
+        }
+      ],
+      "prerequisiteIds": [],
+      "practice": null,
+      "futureQuizId": null,
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null
+      }
+    },
+    {
+      "id": "lesson.english.05",
+      "slug": "lesson-5",
+      "alphabetId": "alphabet.english",
+      "order": 5,
+      "title": {
+        "en": "Letters Q · R · S · T",
+        "ar": "الحروف Q · R · S · T"
+      },
+      "description": {
+        "en": "Learn these hand signs through visual study, recall, matching and optional camera practice.",
+        "ar": "تعلّم إشارات اليد بالملاحظة والتذكّر والمطابقة والتدريب الاختياري بالكاميرا."
+      },
+      "letterIds": [
+        "letter.english.q",
+        "letter.english.r",
+        "letter.english.s",
+        "letter.english.t"
+      ],
+      "objectives": [
+        {
+          "en": "Recognize the hand illustration and identify its reference letter.",
+          "ar": "تمييز رسم إشارة اليد ومعرفة الحرف المقابل له."
+        },
+        {
+          "en": "Recall and select the sign, practice optionally, and review visual-reference mistakes.",
+          "ar": "تذكّر الإشارة واختيارها، والتدرّب اختياريًا، ومراجعة أخطاء مطابقة المراجع البصرية."
+        }
+      ],
+      "contentAvailability": "derived",
+      "requiredMedia": [
+        {
+          "letterId": "letter.english.q",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.r",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.s",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.t",
+          "kind": "image-or-video"
+        }
+      ],
+      "prerequisiteIds": [],
+      "practice": null,
+      "futureQuizId": null,
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null
+      }
+    },
+    {
+      "id": "lesson.english.06",
+      "slug": "lesson-6",
+      "alphabetId": "alphabet.english",
+      "order": 6,
+      "title": {
+        "en": "Letters U · V · W · X",
+        "ar": "الحروف U · V · W · X"
+      },
+      "description": {
+        "en": "Learn these hand signs through visual study, recall, matching and optional camera practice.",
+        "ar": "تعلّم إشارات اليد بالملاحظة والتذكّر والمطابقة والتدريب الاختياري بالكاميرا."
+      },
+      "letterIds": [
+        "letter.english.u",
+        "letter.english.v",
+        "letter.english.w",
+        "letter.english.x"
+      ],
+      "objectives": [
+        {
+          "en": "Recognize the hand illustration and identify its reference letter.",
+          "ar": "تمييز رسم إشارة اليد ومعرفة الحرف المقابل له."
+        },
+        {
+          "en": "Recall and select the sign, practice optionally, and review visual-reference mistakes.",
+          "ar": "تذكّر الإشارة واختيارها، والتدرّب اختياريًا، ومراجعة أخطاء مطابقة المراجع البصرية."
+        }
+      ],
+      "contentAvailability": "derived",
+      "requiredMedia": [
+        {
+          "letterId": "letter.english.u",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.v",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.w",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.x",
+          "kind": "image-or-video"
+        }
+      ],
+      "prerequisiteIds": [],
+      "practice": null,
+      "futureQuizId": null,
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null
+      }
+    },
+    {
+      "id": "lesson.english.07",
+      "slug": "lesson-7",
+      "alphabetId": "alphabet.english",
+      "order": 7,
+      "title": {
+        "en": "Letters Y · Z",
+        "ar": "الحروف Y · Z"
+      },
+      "description": {
+        "en": "Learn these hand signs through visual study, recall, matching and optional camera practice.",
+        "ar": "تعلّم إشارات اليد بالملاحظة والتذكّر والمطابقة والتدريب الاختياري بالكاميرا."
+      },
+      "letterIds": [
+        "letter.english.y",
+        "letter.english.z"
+      ],
+      "objectives": [
+        {
+          "en": "Recognize the hand illustration and identify its reference letter.",
+          "ar": "تمييز رسم إشارة اليد ومعرفة الحرف المقابل له."
+        },
+        {
+          "en": "Recall and select the sign, practice optionally, and review visual-reference mistakes.",
+          "ar": "تذكّر الإشارة واختيارها، والتدرّب اختياريًا، ومراجعة أخطاء مطابقة المراجع البصرية."
+        }
+      ],
+      "contentAvailability": "derived",
+      "requiredMedia": [
+        {
+          "letterId": "letter.english.y",
+          "kind": "image-or-video"
+        },
+        {
+          "letterId": "letter.english.z",
+          "kind": "video"
+        }
+      ],
+      "prerequisiteIds": [],
+      "practice": null,
+      "futureQuizId": null,
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null
+      }
+    }
+  ]
+}

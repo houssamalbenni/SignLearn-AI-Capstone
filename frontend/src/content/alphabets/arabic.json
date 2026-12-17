@@ -1,0 +1,12 @@
+{
+  "id": "alphabet.arabic",
+  "slug": "arabic",
+  "language": "ar",
+  "title": {
+    "en": "Arabic Alphabet",
+    "ar": "الأبجدية العربية"
+  },
+  "count": 28,
+  "signLanguageSystemId": "lebanese-sign-language",
+  "systemStatus": "confirmed"
+}

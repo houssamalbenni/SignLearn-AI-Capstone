@@ -1,0 +1,35 @@
+dataset: arsl21l
+confirmed: true
+map:
+  ain: ain
+  al: al
+  aleff: aleff
+  bb: bb
+  dal: dal
+  dha: dha
+  dhad: dhad
+  fa: fa
+  gaaf: gaaf
+  ghain: ghain
+  ha: ha
+  haa: haa
+  jeem: jeem
+  kaaf: kaaf
+  khaa: khaa
+  la: la
+  laam: laam
+  meem: meem
+  nun: nun
+  ra: ra
+  saad: saad
+  seen: seen
+  sheen: sheen
+  ta: ta
+  taa: taa
+  thaa: thaa
+  thal: thal
+  toot: toot
+  waw: waw
+  ya: ya
+  yaa: yaa
+  zay: zay

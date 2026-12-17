@@ -1,0 +1,1349 @@
+{
+  "model": "YOLOv8n Medium",
+  "pretrained_source_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "maximum_epochs": 15,
+  "epochs_completed": 8,
+  "early_stopped": true,
+  "patience": 5,
+  "train_images": 5902,
+  "validation_images": 480,
+  "imgsz": 320,
+  "batch": 4,
+  "workers": 2,
+  "seed": 11302,
+  "amp_enabled": true,
+  "training_call_seconds": 1501.693716400012,
+  "peak_allocated_bytes": 329538048,
+  "peak_reserved_bytes": 350224384,
+  "best_sha256": "fb675e4234bc6376bade88b342bf3d9cf82da0e7b6fea07e5bf1fda2daae051f",
+  "last_sha256": "830140122ab650b2385f43c287290e8e1edc50364cb926d181d082ad5cd23ca3",
+  "quick_checkpoints_unchanged": true,
+  "final_tests_accessed": false,
+  "epoch_progress": [
+    {
+      "epoch": 1,
+      "maximum_epochs": 15,
+      "elapsed_seconds": 217.7290054000332,
+      "epoch_including_validation_seconds": 217.7290054000332,
+      "estimated_remaining_seconds_if_all_epochs": 3048.206075600465,
+      "early_stopping_may_finish_earlier": true,
+      "metrics": {
+        "metrics/precision(B)": 0.65634,
+        "metrics/recall(B)": 0.74282,
+        "metrics/mAP50(B)": 0.83824,
+        "metrics/mAP50-95(B)": 0.6914,
+        "val/box_loss": 0.78583,
+        "val/cls_loss": 1.35882,
+        "val/dfl_loss": 1.09764
+      }
+    },
+    {
+      "epoch": 2,
+      "maximum_epochs": 15,
+      "elapsed_seconds": 398.460525100003,
+      "epoch_including_validation_seconds": 180.7315196999698,
+      "estimated_remaining_seconds_if_all_epochs": 2589.9934131500195,
+      "early_stopping_may_finish_earlier": true,
+      "metrics": {
+        "metrics/precision(B)": 0.75552,
+        "metrics/recall(B)": 0.76415,
+        "metrics/mAP50(B)": 0.78999,
+        "metrics/mAP50-95(B)": 0.66678,
+        "val/box_loss": 0.75383,
+        "val/cls_loss": 1.30538,
+        "val/dfl_loss": 1.06941
+      }
+    },
+    {
+      "epoch": 3,
+      "maximum_epochs": 15,
+      "elapsed_seconds": 582.8769479999901,
+      "epoch_including_validation_seconds": 184.41642289998708,
+      "estimated_remaining_seconds_if_all_epochs": 2212.997074799845,
+      "early_stopping_may_finish_earlier": true,
+      "metrics": {
+        "metrics/precision(B)": 0.77538,
+        "metrics/recall(B)": 0.79366,
+        "metrics/mAP50(B)": 0.83774,
+        "metrics/mAP50-95(B)": 0.71042,
+        "val/box_loss": 0.74049,
+        "val/cls_loss": 1.01616,
+        "val/dfl_loss": 1.04283
+      }
+    },
+    {
+      "epoch": 4,
+      "maximum_epochs": 15,
+      "elapsed_seconds": 761.3618637000327,
+      "epoch_including_validation_seconds": 178.48491570004262,
+      "estimated_remaining_seconds_if_all_epochs": 1988.0467166996677,
+      "early_stopping_may_finish_earlier": true,
+      "metrics": {
+        "metrics/precision(B)": 0.90294,
+        "metrics/recall(B)": 0.67261,
+        "metrics/mAP50(B)": 0.8009,
+        "metrics/mAP50-95(B)": 0.67146,
+        "val/box_loss": 0.75505,
+        "val/cls_loss": 1.32762,
+        "val/dfl_loss": 1.05552
+      }
+    },
+    {
+      "epoch": 5,
+      "maximum_epochs": 15,
+      "elapsed_seconds": 940.16356060002,
+      "epoch_including_validation_seconds": 178.8016968999873,
+      "estimated_remaining_seconds_if_all_epochs": 1788.016968999873,
+      "early_stopping_may_finish_earlier": true,
+      "metrics": {
+        "metrics/precision(B)": 0.77937,
+        "metrics/recall(B)": 0.79094,
+        "metrics/mAP50(B)": 0.80484,
+        "metrics/mAP50-95(B)": 0.67111,
+        "val/box_loss": 0.76251,
+        "val/cls_loss": 1.24475,
+        "val/dfl_loss": 1.07361
+      }
+    },
+    {
+      "epoch": 6,
+      "maximum_epochs": 15,
+      "elapsed_seconds": 1128.999141599983,
+      "epoch_including_validation_seconds": 188.83558099996299,
+      "estimated_remaining_seconds_if_all_epochs": 1609.2152720998856,
+      "early_stopping_may_finish_earlier": true,
+      "metrics": {
+        "metrics/precision(B)": 0.78661,
+        "metrics/recall(B)": 0.73919,
+        "metrics/mAP50(B)": 0.82505,
+        "metrics/mAP50-95(B)": 0.69635,
+        "val/box_loss": 0.75785,
+        "val/cls_loss": 1.24514,
+        "val/dfl_loss": 1.07134
+      }
+    },
+    {
+      "epoch": 7,
+      "maximum_epochs": 15,
+      "elapsed_seconds": 1311.8671901000198,
+      "epoch_including_validation_seconds": 182.86804850003682,
+      "estimated_remaining_seconds_if_all_epochs": 1462.9443880002946,
+      "early_stopping_may_finish_earlier": true,
+      "metrics": {
+        "metrics/precision(B)": 0.72985,
+        "metrics/recall(B)": 0.70873,
+        "metrics/mAP50(B)": 0.79666,
+        "metrics/mAP50-95(B)": 0.66101,
+        "val/box_loss": 0.76929,
+        "val/cls_loss": 1.43994,
+        "val/dfl_loss": 1.07101
+      }
+    },
+    {
+      "epoch": 8,
+      "maximum_epochs": 15,
+      "elapsed_seconds": 1494.395877700008,
+      "epoch_including_validation_seconds": 182.5286875999882,
+      "estimated_remaining_seconds_if_all_epochs": 1280.0763395002577,
+      "early_stopping_may_finish_earlier": true,
+      "metrics": {
+        "metrics/precision(B)": 0.72999,
+        "metrics/recall(B)": 0.78786,
+        "metrics/mAP50(B)": 0.80109,
+        "metrics/mAP50-95(B)": 0.68526,
+        "val/box_loss": 0.70758,
+        "val/cls_loss": 1.22562,
+        "val/dfl_loss": 1.03516
+      }
+    }
+  ],
+  "gpu_monitor": [
+    {
+      "utc": 1797444681.127518,
+      "utilization_memory_temperature": "4, 103, 44"
+    },
+    {
+      "utc": 1797444686.267583,
+      "utilization_memory_temperature": "0, 109, 45"
+    },
+    {
+      "utc": 1797444691.3928337,
+      "utilization_memory_temperature": "0, 109, 43"
+    },
+    {
+      "utc": 1797444696.456356,
+      "utilization_memory_temperature": "0, 109, 43"
+    },
+    {
+      "utc": 1797444701.530931,
+      "utilization_memory_temperature": "0, 119, 43"
+    },
+    {
+      "utc": 1797444706.6034658,
+      "utilization_memory_temperature": "80, 299, 50"
+    },
+    {
+      "utc": 1797444711.6715386,
+      "utilization_memory_temperature": "76, 299, 52"
+    },
+    {
+      "utc": 1797444716.725488,
+      "utilization_memory_temperature": "74, 299, 53"
+    },
+    {
+      "utc": 1797444721.795041,
+      "utilization_memory_temperature": "76, 309, 54"
+    },
+    {
+      "utc": 1797444726.8591735,
+      "utilization_memory_temperature": "74, 309, 55"
+    },
+    {
+      "utc": 1797444731.9292915,
+      "utilization_memory_temperature": "78, 309, 56"
+    },
+    {
+      "utc": 1797444736.9969394,
+      "utilization_memory_temperature": "75, 309, 56"
+    },
+    {
+      "utc": 1797444742.0597928,
+      "utilization_memory_temperature": "73, 309, 56"
+    },
+    {
+      "utc": 1797444747.1249545,
+      "utilization_memory_temperature": "75, 309, 56"
+    },
+    {
+      "utc": 1797444752.1990116,
+      "utilization_memory_temperature": "71, 309, 57"
+    },
+    {
+      "utc": 1797444757.2577193,
+      "utilization_memory_temperature": "74, 309, 57"
+    },
+    {
+      "utc": 1797444762.3131247,
+      "utilization_memory_temperature": "74, 309, 58"
+    },
+    {
+      "utc": 1797444767.3952458,
+      "utilization_memory_temperature": "74, 309, 58"
+    },
+    {
+      "utc": 1797444772.4564908,
+      "utilization_memory_temperature": "76, 309, 59"
+    },
+    {
+      "utc": 1797444777.524456,
+      "utilization_memory_temperature": "57, 309, 58"
+    },
+    {
+      "utc": 1797444782.6160488,
+      "utilization_memory_temperature": "66, 309, 59"
+    },
+    {
+      "utc": 1797444787.6925519,
+      "utilization_memory_temperature": "60, 309, 59"
+    },
+    {
+      "utc": 1797444792.7616334,
+      "utilization_memory_temperature": "69, 309, 59"
+    },
+    {
+      "utc": 1797444797.8529906,
+      "utilization_memory_temperature": "49, 309, 59"
+    },
+    {
+      "utc": 1797444802.9268184,
+      "utilization_memory_temperature": "61, 309, 59"
+    },
+    {
+      "utc": 1797444808.0124083,
+      "utilization_memory_temperature": "63, 309, 59"
+    },
+    {
+      "utc": 1797444813.0850332,
+      "utilization_memory_temperature": "68, 309, 60"
+    },
+    {
+      "utc": 1797444818.1592228,
+      "utilization_memory_temperature": "66, 309, 60"
+    },
+    {
+      "utc": 1797444823.2350929,
+      "utilization_memory_temperature": "75, 309, 59"
+    },
+    {
+      "utc": 1797444828.3018627,
+      "utilization_memory_temperature": "72, 309, 60"
+    },
+    {
+      "utc": 1797444833.3835766,
+      "utilization_memory_temperature": "66, 309, 60"
+    },
+    {
+      "utc": 1797444838.4816635,
+      "utilization_memory_temperature": "75, 309, 60"
+    },
+    {
+      "utc": 1797444843.5575967,
+      "utilization_memory_temperature": "76, 309, 61"
+    },
+    {
+      "utc": 1797444848.6287124,
+      "utilization_memory_temperature": "67, 309, 60"
+    },
+    {
+      "utc": 1797444853.736057,
+      "utilization_memory_temperature": "77, 309, 61"
+    },
+    {
+      "utc": 1797444858.7924056,
+      "utilization_memory_temperature": "72, 309, 61"
+    },
+    {
+      "utc": 1797444863.8581994,
+      "utilization_memory_temperature": "74, 309, 61"
+    },
+    {
+      "utc": 1797444868.9318593,
+      "utilization_memory_temperature": "72, 309, 61"
+    },
+    {
+      "utc": 1797444874.0450587,
+      "utilization_memory_temperature": "64, 309, 61"
+    },
+    {
+      "utc": 1797444879.1138737,
+      "utilization_memory_temperature": "0, 309, 55"
+    },
+    {
+      "utc": 1797444884.214599,
+      "utilization_memory_temperature": "0, 309, 52"
+    },
+    {
+      "utc": 1797444889.2869213,
+      "utilization_memory_temperature": "0, 309, 51"
+    },
+    {
+      "utc": 1797444894.3569586,
+      "utilization_memory_temperature": "46, 311, 58"
+    },
+    {
+      "utc": 1797444899.434851,
+      "utilization_memory_temperature": "1, 359, 58"
+    },
+    {
+      "utc": 1797444904.5159307,
+      "utilization_memory_temperature": "75, 359, 60"
+    },
+    {
+      "utc": 1797444909.5800414,
+      "utilization_memory_temperature": "72, 359, 60"
+    },
+    {
+      "utc": 1797444914.6524196,
+      "utilization_memory_temperature": "76, 359, 61"
+    },
+    {
+      "utc": 1797444919.7163541,
+      "utilization_memory_temperature": "72, 359, 61"
+    },
+    {
+      "utc": 1797444924.781866,
+      "utilization_memory_temperature": "74, 359, 61"
+    },
+    {
+      "utc": 1797444929.9007525,
+      "utilization_memory_temperature": "63, 359, 60"
+    },
+    {
+      "utc": 1797444934.9619894,
+      "utilization_memory_temperature": "70, 359, 61"
+    },
+    {
+      "utc": 1797444940.0358028,
+      "utilization_memory_temperature": "74, 359, 61"
+    },
+    {
+      "utc": 1797444945.092272,
+      "utilization_memory_temperature": "71, 359, 62"
+    },
+    {
+      "utc": 1797444950.1573856,
+      "utilization_memory_temperature": "72, 359, 62"
+    },
+    {
+      "utc": 1797444955.236337,
+      "utilization_memory_temperature": "74, 359, 62"
+    },
+    {
+      "utc": 1797444960.3218098,
+      "utilization_memory_temperature": "73, 359, 62"
+    },
+    {
+      "utc": 1797444965.387836,
+      "utilization_memory_temperature": "70, 359, 62"
+    },
+    {
+      "utc": 1797444970.4511783,
+      "utilization_memory_temperature": "77, 359, 63"
+    },
+    {
+      "utc": 1797444975.5251744,
+      "utilization_memory_temperature": "69, 359, 62"
+    },
+    {
+      "utc": 1797444980.6306202,
+      "utilization_memory_temperature": "74, 359, 63"
+    },
+    {
+      "utc": 1797444985.6970963,
+      "utilization_memory_temperature": "76, 359, 62"
+    },
+    {
+      "utc": 1797444990.764949,
+      "utilization_memory_temperature": "75, 359, 63"
+    },
+    {
+      "utc": 1797444995.8365235,
+      "utilization_memory_temperature": "73, 359, 63"
+    },
+    {
+      "utc": 1797445000.9542668,
+      "utilization_memory_temperature": "69, 359, 62"
+    },
+    {
+      "utc": 1797445006.0264878,
+      "utilization_memory_temperature": "66, 359, 63"
+    },
+    {
+      "utc": 1797445011.0903294,
+      "utilization_memory_temperature": "69, 359, 62"
+    },
+    {
+      "utc": 1797445016.1632326,
+      "utilization_memory_temperature": "73, 359, 63"
+    },
+    {
+      "utc": 1797445021.2568102,
+      "utilization_memory_temperature": "64, 359, 63"
+    },
+    {
+      "utc": 1797445026.3392243,
+      "utilization_memory_temperature": "72, 359, 63"
+    },
+    {
+      "utc": 1797445031.4375646,
+      "utilization_memory_temperature": "66, 359, 63"
+    },
+    {
+      "utc": 1797445036.4996529,
+      "utilization_memory_temperature": "72, 359, 63"
+    },
+    {
+      "utc": 1797445041.5916717,
+      "utilization_memory_temperature": "76, 359, 63"
+    },
+    {
+      "utc": 1797445046.6566474,
+      "utilization_memory_temperature": "72, 359, 63"
+    },
+    {
+      "utc": 1797445051.7417877,
+      "utilization_memory_temperature": "67, 359, 63"
+    },
+    {
+      "utc": 1797445056.8185852,
+      "utilization_memory_temperature": "67, 359, 63"
+    },
+    {
+      "utc": 1797445061.918159,
+      "utilization_memory_temperature": "75, 359, 63"
+    },
+    {
+      "utc": 1797445066.9900472,
+      "utilization_memory_temperature": "73, 359, 63"
+    },
+    {
+      "utc": 1797445072.1064224,
+      "utilization_memory_temperature": "60, 359, 62"
+    },
+    {
+      "utc": 1797445077.2581282,
+      "utilization_memory_temperature": "42, 359, 62"
+    },
+    {
+      "utc": 1797445082.3547316,
+      "utilization_memory_temperature": "60, 387, 63"
+    },
+    {
+      "utc": 1797445087.4345703,
+      "utilization_memory_temperature": "62, 387, 63"
+    },
+    {
+      "utc": 1797445092.5132856,
+      "utilization_memory_temperature": "71, 387, 63"
+    },
+    {
+      "utc": 1797445097.5856318,
+      "utilization_memory_temperature": "76, 387, 63"
+    },
+    {
+      "utc": 1797445102.678281,
+      "utilization_memory_temperature": "63, 387, 63"
+    },
+    {
+      "utc": 1797445107.755646,
+      "utilization_memory_temperature": "37, 387, 63"
+    },
+    {
+      "utc": 1797445112.827497,
+      "utilization_memory_temperature": "68, 387, 64"
+    },
+    {
+      "utc": 1797445117.926575,
+      "utilization_memory_temperature": "63, 387, 63"
+    },
+    {
+      "utc": 1797445123.0179043,
+      "utilization_memory_temperature": "71, 387, 64"
+    },
+    {
+      "utc": 1797445128.1003532,
+      "utilization_memory_temperature": "67, 387, 63"
+    },
+    {
+      "utc": 1797445133.2158766,
+      "utilization_memory_temperature": "61, 387, 63"
+    },
+    {
+      "utc": 1797445138.3090425,
+      "utilization_memory_temperature": "66, 387, 64"
+    },
+    {
+      "utc": 1797445143.3805163,
+      "utilization_memory_temperature": "75, 387, 64"
+    },
+    {
+      "utc": 1797445148.478627,
+      "utilization_memory_temperature": "69, 387, 63"
+    },
+    {
+      "utc": 1797445153.5528207,
+      "utilization_memory_temperature": "74, 387, 64"
+    },
+    {
+      "utc": 1797445158.630105,
+      "utilization_memory_temperature": "63, 387, 63"
+    },
+    {
+      "utc": 1797445163.7120147,
+      "utilization_memory_temperature": "75, 387, 64"
+    },
+    {
+      "utc": 1797445168.7775097,
+      "utilization_memory_temperature": "74, 387, 64"
+    },
+    {
+      "utc": 1797445173.8686218,
+      "utilization_memory_temperature": "70, 387, 64"
+    },
+    {
+      "utc": 1797445178.9241,
+      "utilization_memory_temperature": "75, 387, 64"
+    },
+    {
+      "utc": 1797445184.0186715,
+      "utilization_memory_temperature": "77, 387, 64"
+    },
+    {
+      "utc": 1797445189.0880742,
+      "utilization_memory_temperature": "73, 387, 64"
+    },
+    {
+      "utc": 1797445194.153442,
+      "utilization_memory_temperature": "70, 387, 64"
+    },
+    {
+      "utc": 1797445199.2216227,
+      "utilization_memory_temperature": "76, 387, 64"
+    },
+    {
+      "utc": 1797445204.2917626,
+      "utilization_memory_temperature": "75, 387, 64"
+    },
+    {
+      "utc": 1797445209.3902426,
+      "utilization_memory_temperature": "72, 387, 64"
+    },
+    {
+      "utc": 1797445214.492043,
+      "utilization_memory_temperature": "71, 387, 64"
+    },
+    {
+      "utc": 1797445219.5554368,
+      "utilization_memory_temperature": "72, 387, 64"
+    },
+    {
+      "utc": 1797445224.6275024,
+      "utilization_memory_temperature": "62, 387, 64"
+    },
+    {
+      "utc": 1797445229.7097435,
+      "utilization_memory_temperature": "72, 387, 64"
+    },
+    {
+      "utc": 1797445234.7841215,
+      "utilization_memory_temperature": "72, 387, 64"
+    },
+    {
+      "utc": 1797445239.852017,
+      "utilization_memory_temperature": "75, 387, 64"
+    },
+    {
+      "utc": 1797445244.9251566,
+      "utilization_memory_temperature": "65, 387, 64"
+    },
+    {
+      "utc": 1797445249.9932678,
+      "utilization_memory_temperature": "70, 387, 65"
+    },
+    {
+      "utc": 1797445255.0643086,
+      "utilization_memory_temperature": "66, 387, 64"
+    },
+    {
+      "utc": 1797445260.156984,
+      "utilization_memory_temperature": "52, 387, 63"
+    },
+    {
+      "utc": 1797445265.2190282,
+      "utilization_memory_temperature": "55, 387, 64"
+    },
+    {
+      "utc": 1797445270.2974815,
+      "utilization_memory_temperature": "63, 387, 64"
+    },
+    {
+      "utc": 1797445275.3627598,
+      "utilization_memory_temperature": "74, 387, 64"
+    },
+    {
+      "utc": 1797445280.427905,
+      "utilization_memory_temperature": "68, 387, 65"
+    },
+    {
+      "utc": 1797445285.522532,
+      "utilization_memory_temperature": "59, 387, 64"
+    },
+    {
+      "utc": 1797445290.5865877,
+      "utilization_memory_temperature": "72, 387, 65"
+    },
+    {
+      "utc": 1797445295.6567464,
+      "utilization_memory_temperature": "72, 387, 64"
+    },
+    {
+      "utc": 1797445300.7318275,
+      "utilization_memory_temperature": "71, 387, 64"
+    },
+    {
+      "utc": 1797445305.807299,
+      "utilization_memory_temperature": "70, 387, 64"
+    },
+    {
+      "utc": 1797445310.8930857,
+      "utilization_memory_temperature": "74, 387, 64"
+    },
+    {
+      "utc": 1797445315.9877114,
+      "utilization_memory_temperature": "74, 387, 65"
+    },
+    {
+      "utc": 1797445321.0680325,
+      "utilization_memory_temperature": "74, 387, 64"
+    },
+    {
+      "utc": 1797445326.1503808,
+      "utilization_memory_temperature": "71, 387, 64"
+    },
+    {
+      "utc": 1797445331.2249084,
+      "utilization_memory_temperature": "66, 387, 64"
+    },
+    {
+      "utc": 1797445336.325397,
+      "utilization_memory_temperature": "72, 387, 64"
+    },
+    {
+      "utc": 1797445341.3864808,
+      "utilization_memory_temperature": "73, 387, 64"
+    },
+    {
+      "utc": 1797445346.4516864,
+      "utilization_memory_temperature": "74, 387, 65"
+    },
+    {
+      "utc": 1797445351.5238929,
+      "utilization_memory_temperature": "64, 387, 64"
+    },
+    {
+      "utc": 1797445356.6075492,
+      "utilization_memory_temperature": "74, 387, 64"
+    },
+    {
+      "utc": 1797445361.6940157,
+      "utilization_memory_temperature": "49, 387, 64"
+    },
+    {
+      "utc": 1797445366.7861323,
+      "utilization_memory_temperature": "60, 387, 65"
+    },
+    {
+      "utc": 1797445371.8602786,
+      "utilization_memory_temperature": "75, 387, 65"
+    },
+    {
+      "utc": 1797445376.9338472,
+      "utilization_memory_temperature": "68, 387, 65"
+    },
+    {
+      "utc": 1797445382.0202744,
+      "utilization_memory_temperature": "62, 387, 65"
+    },
+    {
+      "utc": 1797445387.0916972,
+      "utilization_memory_temperature": "66, 387, 65"
+    },
+    {
+      "utc": 1797445392.1684835,
+      "utilization_memory_temperature": "74, 387, 65"
+    },
+    {
+      "utc": 1797445397.2521932,
+      "utilization_memory_temperature": "73, 387, 65"
+    },
+    {
+      "utc": 1797445402.3344653,
+      "utilization_memory_temperature": "74, 387, 65"
+    },
+    {
+      "utc": 1797445407.7599525,
+      "utilization_memory_temperature": "64, 387, 65"
+    },
+    {
+      "utc": 1797445412.8405464,
+      "utilization_memory_temperature": "66, 387, 66"
+    },
+    {
+      "utc": 1797445417.939816,
+      "utilization_memory_temperature": "72, 387, 65"
+    },
+    {
+      "utc": 1797445423.0293577,
+      "utilization_memory_temperature": "77, 387, 65"
+    },
+    {
+      "utc": 1797445428.113035,
+      "utilization_memory_temperature": "74, 387, 65"
+    },
+    {
+      "utc": 1797445433.5729926,
+      "utilization_memory_temperature": "67, 387, 65"
+    },
+    {
+      "utc": 1797445438.6601436,
+      "utilization_memory_temperature": "57, 387, 65"
+    },
+    {
+      "utc": 1797445443.7420752,
+      "utilization_memory_temperature": "65, 415, 65"
+    },
+    {
+      "utc": 1797445448.8260772,
+      "utilization_memory_temperature": "72, 415, 65"
+    },
+    {
+      "utc": 1797445453.894287,
+      "utilization_memory_temperature": "71, 415, 65"
+    },
+    {
+      "utc": 1797445458.9734712,
+      "utilization_memory_temperature": "74, 415, 65"
+    },
+    {
+      "utc": 1797445464.060137,
+      "utilization_memory_temperature": "72, 415, 65"
+    },
+    {
+      "utc": 1797445469.594975,
+      "utilization_memory_temperature": "70, 415, 64"
+    },
+    {
+      "utc": 1797445474.6799593,
+      "utilization_memory_temperature": "68, 415, 65"
+    },
+    {
+      "utc": 1797445479.7505403,
+      "utilization_memory_temperature": "72, 415, 66"
+    },
+    {
+      "utc": 1797445484.8297534,
+      "utilization_memory_temperature": "71, 415, 66"
+    },
+    {
+      "utc": 1797445489.90827,
+      "utilization_memory_temperature": "72, 415, 65"
+    },
+    {
+      "utc": 1797445494.9701316,
+      "utilization_memory_temperature": "66, 415, 66"
+    },
+    {
+      "utc": 1797445500.088377,
+      "utilization_memory_temperature": "62, 415, 65"
+    },
+    {
+      "utc": 1797445505.15092,
+      "utilization_memory_temperature": "71, 415, 65"
+    },
+    {
+      "utc": 1797445510.3824654,
+      "utilization_memory_temperature": "75, 415, 65"
+    },
+    {
+      "utc": 1797445515.4610622,
+      "utilization_memory_temperature": "66, 415, 65"
+    },
+    {
+      "utc": 1797445520.5468795,
+      "utilization_memory_temperature": "71, 415, 66"
+    },
+    {
+      "utc": 1797445525.6238024,
+      "utilization_memory_temperature": "75, 415, 66"
+    },
+    {
+      "utc": 1797445530.6953568,
+      "utilization_memory_temperature": "74, 415, 65"
+    },
+    {
+      "utc": 1797445535.7697139,
+      "utilization_memory_temperature": "73, 415, 66"
+    },
+    {
+      "utc": 1797445540.8245893,
+      "utilization_memory_temperature": "73, 415, 66"
+    },
+    {
+      "utc": 1797445545.8907378,
+      "utilization_memory_temperature": "63, 415, 65"
+    },
+    {
+      "utc": 1797445550.9632053,
+      "utilization_memory_temperature": "75, 415, 66"
+    },
+    {
+      "utc": 1797445556.0281074,
+      "utilization_memory_temperature": "74, 415, 66"
+    },
+    {
+      "utc": 1797445561.1258411,
+      "utilization_memory_temperature": "73, 415, 65"
+    },
+    {
+      "utc": 1797445566.2010212,
+      "utilization_memory_temperature": "71, 415, 65"
+    },
+    {
+      "utc": 1797445571.2827852,
+      "utilization_memory_temperature": "77, 415, 66"
+    },
+    {
+      "utc": 1797445576.3816926,
+      "utilization_memory_temperature": "74, 415, 65"
+    },
+    {
+      "utc": 1797445581.4544077,
+      "utilization_memory_temperature": "73, 415, 65"
+    },
+    {
+      "utc": 1797445586.5198429,
+      "utilization_memory_temperature": "68, 415, 66"
+    },
+    {
+      "utc": 1797445591.5974143,
+      "utilization_memory_temperature": "56, 415, 65"
+    },
+    {
+      "utc": 1797445596.682841,
+      "utilization_memory_temperature": "74, 415, 65"
+    },
+    {
+      "utc": 1797445601.7713082,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797445606.8383992,
+      "utilization_memory_temperature": "74, 415, 65"
+    },
+    {
+      "utc": 1797445611.9164083,
+      "utilization_memory_temperature": "68, 415, 66"
+    },
+    {
+      "utc": 1797445616.992816,
+      "utilization_memory_temperature": "57, 415, 65"
+    },
+    {
+      "utc": 1797445622.0863392,
+      "utilization_memory_temperature": "0, 415, 62"
+    },
+    {
+      "utc": 1797445627.1514156,
+      "utilization_memory_temperature": "0, 415, 56"
+    },
+    {
+      "utc": 1797445632.2249084,
+      "utilization_memory_temperature": "68, 415, 62"
+    },
+    {
+      "utc": 1797445637.3081577,
+      "utilization_memory_temperature": "65, 415, 63"
+    },
+    {
+      "utc": 1797445642.4259963,
+      "utilization_memory_temperature": "60, 415, 64"
+    },
+    {
+      "utc": 1797445647.4770064,
+      "utilization_memory_temperature": "73, 415, 64"
+    },
+    {
+      "utc": 1797445652.5751166,
+      "utilization_memory_temperature": "66, 415, 64"
+    },
+    {
+      "utc": 1797445657.6499572,
+      "utilization_memory_temperature": "71, 415, 64"
+    },
+    {
+      "utc": 1797445662.7266138,
+      "utilization_memory_temperature": "69, 415, 64"
+    },
+    {
+      "utc": 1797445667.7955747,
+      "utilization_memory_temperature": "71, 415, 65"
+    },
+    {
+      "utc": 1797445672.894086,
+      "utilization_memory_temperature": "65, 415, 65"
+    },
+    {
+      "utc": 1797445677.979227,
+      "utilization_memory_temperature": "72, 415, 65"
+    },
+    {
+      "utc": 1797445683.0508952,
+      "utilization_memory_temperature": "70, 415, 65"
+    },
+    {
+      "utc": 1797445688.1448035,
+      "utilization_memory_temperature": "67, 415, 65"
+    },
+    {
+      "utc": 1797445693.228855,
+      "utilization_memory_temperature": "68, 415, 65"
+    },
+    {
+      "utc": 1797445698.3158805,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797445703.3936846,
+      "utilization_memory_temperature": "71, 415, 64"
+    },
+    {
+      "utc": 1797445708.4670835,
+      "utilization_memory_temperature": "71, 415, 64"
+    },
+    {
+      "utc": 1797445713.5513723,
+      "utilization_memory_temperature": "74, 415, 65"
+    },
+    {
+      "utc": 1797445718.639029,
+      "utilization_memory_temperature": "66, 415, 65"
+    },
+    {
+      "utc": 1797445723.6959739,
+      "utilization_memory_temperature": "72, 415, 65"
+    },
+    {
+      "utc": 1797445728.7865212,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797445733.8602924,
+      "utilization_memory_temperature": "73, 415, 65"
+    },
+    {
+      "utc": 1797445738.92486,
+      "utilization_memory_temperature": "71, 415, 65"
+    },
+    {
+      "utc": 1797445743.9988499,
+      "utilization_memory_temperature": "68, 415, 65"
+    },
+    {
+      "utc": 1797445749.0960917,
+      "utilization_memory_temperature": "66, 415, 65"
+    },
+    {
+      "utc": 1797445754.1692297,
+      "utilization_memory_temperature": "71, 415, 65"
+    },
+    {
+      "utc": 1797445759.236059,
+      "utilization_memory_temperature": "66, 415, 65"
+    },
+    {
+      "utc": 1797445764.3134785,
+      "utilization_memory_temperature": "65, 415, 65"
+    },
+    {
+      "utc": 1797445769.3909378,
+      "utilization_memory_temperature": "63, 415, 64"
+    },
+    {
+      "utc": 1797445774.456138,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797445779.5814025,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797445784.655498,
+      "utilization_memory_temperature": "62, 415, 65"
+    },
+    {
+      "utc": 1797445789.7267103,
+      "utilization_memory_temperature": "67, 415, 65"
+    },
+    {
+      "utc": 1797445794.7919388,
+      "utilization_memory_temperature": "72, 415, 66"
+    },
+    {
+      "utc": 1797445799.8662655,
+      "utilization_memory_temperature": "68, 415, 65"
+    },
+    {
+      "utc": 1797445804.9638767,
+      "utilization_memory_temperature": "62, 415, 64"
+    },
+    {
+      "utc": 1797445810.0291412,
+      "utilization_memory_temperature": "58, 415, 62"
+    },
+    {
+      "utc": 1797445815.094299,
+      "utilization_memory_temperature": "67, 415, 65"
+    },
+    {
+      "utc": 1797445820.1676326,
+      "utilization_memory_temperature": "73, 415, 65"
+    },
+    {
+      "utc": 1797445825.246619,
+      "utilization_memory_temperature": "60, 415, 65"
+    },
+    {
+      "utc": 1797445830.3142238,
+      "utilization_memory_temperature": "70, 415, 65"
+    },
+    {
+      "utc": 1797445835.387229,
+      "utilization_memory_temperature": "76, 415, 65"
+    },
+    {
+      "utc": 1797445840.456583,
+      "utilization_memory_temperature": "66, 415, 65"
+    },
+    {
+      "utc": 1797445845.5383127,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797445850.6120927,
+      "utilization_memory_temperature": "64, 415, 65"
+    },
+    {
+      "utc": 1797445855.6949694,
+      "utilization_memory_temperature": "73, 415, 65"
+    },
+    {
+      "utc": 1797445861.1024554,
+      "utilization_memory_temperature": "70, 415, 65"
+    },
+    {
+      "utc": 1797445866.161212,
+      "utilization_memory_temperature": "74, 415, 65"
+    },
+    {
+      "utc": 1797445871.2253807,
+      "utilization_memory_temperature": "71, 415, 65"
+    },
+    {
+      "utc": 1797445876.309373,
+      "utilization_memory_temperature": "70, 415, 65"
+    },
+    {
+      "utc": 1797445881.3800719,
+      "utilization_memory_temperature": "74, 415, 65"
+    },
+    {
+      "utc": 1797445886.4463818,
+      "utilization_memory_temperature": "72, 415, 65"
+    },
+    {
+      "utc": 1797445891.5242102,
+      "utilization_memory_temperature": "73, 415, 65"
+    },
+    {
+      "utc": 1797445896.6101282,
+      "utilization_memory_temperature": "67, 415, 65"
+    },
+    {
+      "utc": 1797445901.6865342,
+      "utilization_memory_temperature": "70, 415, 65"
+    },
+    {
+      "utc": 1797445906.753977,
+      "utilization_memory_temperature": "64, 415, 64"
+    },
+    {
+      "utc": 1797445911.8419845,
+      "utilization_memory_temperature": "71, 415, 65"
+    },
+    {
+      "utc": 1797445917.341096,
+      "utilization_memory_temperature": "68, 415, 65"
+    },
+    {
+      "utc": 1797445922.4219794,
+      "utilization_memory_temperature": "63, 415, 65"
+    },
+    {
+      "utc": 1797445927.5044768,
+      "utilization_memory_temperature": "70, 415, 65"
+    },
+    {
+      "utc": 1797445932.7481072,
+      "utilization_memory_temperature": "64, 415, 65"
+    },
+    {
+      "utc": 1797445937.9038515,
+      "utilization_memory_temperature": "66, 415, 65"
+    },
+    {
+      "utc": 1797445942.9642498,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797445948.0546668,
+      "utilization_memory_temperature": "72, 415, 65"
+    },
+    {
+      "utc": 1797445953.3494785,
+      "utilization_memory_temperature": "68, 415, 65"
+    },
+    {
+      "utc": 1797445958.4310298,
+      "utilization_memory_temperature": "73, 415, 65"
+    },
+    {
+      "utc": 1797445963.5044,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797445968.56427,
+      "utilization_memory_temperature": "73, 415, 65"
+    },
+    {
+      "utc": 1797445973.624175,
+      "utilization_memory_temperature": "72, 415, 65"
+    },
+    {
+      "utc": 1797445978.6932795,
+      "utilization_memory_temperature": "70, 415, 65"
+    },
+    {
+      "utc": 1797445983.7571247,
+      "utilization_memory_temperature": "72, 415, 65"
+    },
+    {
+      "utc": 1797445988.8732107,
+      "utilization_memory_temperature": "50, 415, 64"
+    },
+    {
+      "utc": 1797445994.0144618,
+      "utilization_memory_temperature": "66, 415, 64"
+    },
+    {
+      "utc": 1797445999.091761,
+      "utilization_memory_temperature": "65, 415, 65"
+    },
+    {
+      "utc": 1797446004.170743,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797446009.2607589,
+      "utilization_memory_temperature": "70, 415, 65"
+    },
+    {
+      "utc": 1797446014.3338532,
+      "utilization_memory_temperature": "63, 415, 65"
+    },
+    {
+      "utc": 1797446019.428214,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797446024.5767696,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797446029.654771,
+      "utilization_memory_temperature": "71, 415, 65"
+    },
+    {
+      "utc": 1797446034.7069597,
+      "utilization_memory_temperature": "74, 415, 65"
+    },
+    {
+      "utc": 1797446039.811588,
+      "utilization_memory_temperature": "68, 415, 65"
+    },
+    {
+      "utc": 1797446044.8818467,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797446049.959592,
+      "utilization_memory_temperature": "70, 415, 65"
+    },
+    {
+      "utc": 1797446055.0248833,
+      "utilization_memory_temperature": "71, 415, 65"
+    },
+    {
+      "utc": 1797446060.0921311,
+      "utilization_memory_temperature": "73, 415, 65"
+    },
+    {
+      "utc": 1797446065.1984897,
+      "utilization_memory_temperature": "70, 415, 65"
+    },
+    {
+      "utc": 1797446070.295498,
+      "utilization_memory_temperature": "66, 415, 65"
+    },
+    {
+      "utc": 1797446075.360695,
+      "utilization_memory_temperature": "70, 415, 65"
+    },
+    {
+      "utc": 1797446080.434044,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797446085.5201175,
+      "utilization_memory_temperature": "63, 415, 64"
+    },
+    {
+      "utc": 1797446090.5838017,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797446095.6581593,
+      "utilization_memory_temperature": "73, 415, 65"
+    },
+    {
+      "utc": 1797446100.7202659,
+      "utilization_memory_temperature": "67, 415, 65"
+    },
+    {
+      "utc": 1797446105.7864573,
+      "utilization_memory_temperature": "67, 415, 65"
+    },
+    {
+      "utc": 1797446110.8629272,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797446115.929223,
+      "utilization_memory_temperature": "70, 415, 65"
+    },
+    {
+      "utc": 1797446120.990561,
+      "utilization_memory_temperature": "75, 415, 65"
+    },
+    {
+      "utc": 1797446126.057618,
+      "utilization_memory_temperature": "77, 415, 65"
+    },
+    {
+      "utc": 1797446131.124867,
+      "utilization_memory_temperature": "74, 415, 65"
+    },
+    {
+      "utc": 1797446136.187994,
+      "utilization_memory_temperature": "70, 415, 66"
+    },
+    {
+      "utc": 1797446141.2531712,
+      "utilization_memory_temperature": "68, 415, 65"
+    },
+    {
+      "utc": 1797446146.3508441,
+      "utilization_memory_temperature": "67, 415, 65"
+    },
+    {
+      "utc": 1797446151.4158115,
+      "utilization_memory_temperature": "67, 415, 65"
+    },
+    {
+      "utc": 1797446156.4925334,
+      "utilization_memory_temperature": "71, 415, 65"
+    },
+    {
+      "utc": 1797446161.5605686,
+      "utilization_memory_temperature": "69, 415, 65"
+    },
+    {
+      "utc": 1797446166.6543837,
+      "utilization_memory_temperature": "67, 415, 65"
+    },
+    {
+      "utc": 1797446171.7161505,
+      "utilization_memory_temperature": "56, 415, 65"
+    },
+    {
+      "utc": 1797446176.794939,
+      "utilization_memory_temperature": "30, 415, 64"
+    },
+    {
+      "utc": 1797446181.8806586,
+      "utilization_memory_temperature": "35, 285, 62"
+    }
+  ],
+  "torch": "2.6.0+cu124",
+  "ultralytics": "8.4.228",
+  "progress_note": "SDK final_eval emitted an extra callback with temporary epoch9; original raw events retained separately, final epoch count confirmed by results.csv is8. No extra training epoch ran."
+}

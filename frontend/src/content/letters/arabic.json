@@ -1,0 +1,1193 @@
+[
+  {
+    "id": "letter.arabic.alif",
+    "alphabetId": "alphabet.arabic",
+    "slug": "alif",
+    "character": "ا",
+    "lowercase": null,
+    "order": 1,
+    "name": {
+      "ar": "ألف",
+      "en": "Alif"
+    },
+    "searchAliases": [
+      "أ",
+      "إ",
+      "آ",
+      "الف",
+      "alef",
+      "aleff"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.baa",
+    "alphabetId": "alphabet.arabic",
+    "slug": "baa",
+    "character": "ب",
+    "lowercase": null,
+    "order": 2,
+    "name": {
+      "ar": "باء",
+      "en": "Baa"
+    },
+    "searchAliases": [
+      "ba",
+      "beh"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.taa",
+    "alphabetId": "alphabet.arabic",
+    "slug": "taa",
+    "character": "ت",
+    "lowercase": null,
+    "order": 3,
+    "name": {
+      "ar": "تاء",
+      "en": "Taa"
+    },
+    "searchAliases": [
+      "ta",
+      "teh"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.thaa",
+    "alphabetId": "alphabet.arabic",
+    "slug": "thaa",
+    "character": "ث",
+    "lowercase": null,
+    "order": 4,
+    "name": {
+      "ar": "ثاء",
+      "en": "Thaa"
+    },
+    "searchAliases": [
+      "tha",
+      "theh"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.jeem",
+    "alphabetId": "alphabet.arabic",
+    "slug": "jeem",
+    "character": "ج",
+    "lowercase": null,
+    "order": 5,
+    "name": {
+      "ar": "جيم",
+      "en": "Jeem"
+    },
+    "searchAliases": [
+      "jim"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.haa",
+    "alphabetId": "alphabet.arabic",
+    "slug": "haa",
+    "character": "ح",
+    "lowercase": null,
+    "order": 6,
+    "name": {
+      "ar": "حاء",
+      "en": "Haa"
+    },
+    "searchAliases": [
+      "ha",
+      "hah"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.khaa",
+    "alphabetId": "alphabet.arabic",
+    "slug": "khaa",
+    "character": "خ",
+    "lowercase": null,
+    "order": 7,
+    "name": {
+      "ar": "خاء",
+      "en": "Khaa"
+    },
+    "searchAliases": [
+      "kha",
+      "khah"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.dal",
+    "alphabetId": "alphabet.arabic",
+    "slug": "dal",
+    "character": "د",
+    "lowercase": null,
+    "order": 8,
+    "name": {
+      "ar": "دال",
+      "en": "Dal"
+    },
+    "searchAliases": [],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.dhal",
+    "alphabetId": "alphabet.arabic",
+    "slug": "dhal",
+    "character": "ذ",
+    "lowercase": null,
+    "order": 9,
+    "name": {
+      "ar": "ذال",
+      "en": "Dhal"
+    },
+    "searchAliases": [
+      "thal",
+      "dhāl"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.raa",
+    "alphabetId": "alphabet.arabic",
+    "slug": "raa",
+    "character": "ر",
+    "lowercase": null,
+    "order": 10,
+    "name": {
+      "ar": "راء",
+      "en": "Raa"
+    },
+    "searchAliases": [
+      "ra",
+      "reh"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.zay",
+    "alphabetId": "alphabet.arabic",
+    "slug": "zay",
+    "character": "ز",
+    "lowercase": null,
+    "order": 11,
+    "name": {
+      "ar": "زاي",
+      "en": "Zay"
+    },
+    "searchAliases": [
+      "zain",
+      "zayn"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.seen",
+    "alphabetId": "alphabet.arabic",
+    "slug": "seen",
+    "character": "س",
+    "lowercase": null,
+    "order": 12,
+    "name": {
+      "ar": "سين",
+      "en": "Seen"
+    },
+    "searchAliases": [
+      "sin"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.sheen",
+    "alphabetId": "alphabet.arabic",
+    "slug": "sheen",
+    "character": "ش",
+    "lowercase": null,
+    "order": 13,
+    "name": {
+      "ar": "شين",
+      "en": "Sheen"
+    },
+    "searchAliases": [
+      "shin"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.saad",
+    "alphabetId": "alphabet.arabic",
+    "slug": "saad",
+    "character": "ص",
+    "lowercase": null,
+    "order": 14,
+    "name": {
+      "ar": "صاد",
+      "en": "Saad"
+    },
+    "searchAliases": [
+      "sad"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.daad",
+    "alphabetId": "alphabet.arabic",
+    "slug": "daad",
+    "character": "ض",
+    "lowercase": null,
+    "order": 15,
+    "name": {
+      "ar": "ضاد",
+      "en": "Daad"
+    },
+    "searchAliases": [
+      "dad",
+      "dhad"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.tah",
+    "alphabetId": "alphabet.arabic",
+    "slug": "tah",
+    "character": "ط",
+    "lowercase": null,
+    "order": 16,
+    "name": {
+      "ar": "طاء",
+      "en": "Tah"
+    },
+    "searchAliases": [
+      "ṭāʾ"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.zah",
+    "alphabetId": "alphabet.arabic",
+    "slug": "zah",
+    "character": "ظ",
+    "lowercase": null,
+    "order": 17,
+    "name": {
+      "ar": "ظاء",
+      "en": "Zah"
+    },
+    "searchAliases": [
+      "dha",
+      "ẓāʾ"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.ayn",
+    "alphabetId": "alphabet.arabic",
+    "slug": "ayn",
+    "character": "ع",
+    "lowercase": null,
+    "order": 18,
+    "name": {
+      "ar": "عين",
+      "en": "Ayn"
+    },
+    "searchAliases": [
+      "ain"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.ghayn",
+    "alphabetId": "alphabet.arabic",
+    "slug": "ghayn",
+    "character": "غ",
+    "lowercase": null,
+    "order": 19,
+    "name": {
+      "ar": "غين",
+      "en": "Ghayn"
+    },
+    "searchAliases": [
+      "ghain"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.faa",
+    "alphabetId": "alphabet.arabic",
+    "slug": "faa",
+    "character": "ف",
+    "lowercase": null,
+    "order": 20,
+    "name": {
+      "ar": "فاء",
+      "en": "Faa"
+    },
+    "searchAliases": [
+      "fa",
+      "feh"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.qaf",
+    "alphabetId": "alphabet.arabic",
+    "slug": "qaf",
+    "character": "ق",
+    "lowercase": null,
+    "order": 21,
+    "name": {
+      "ar": "قاف",
+      "en": "Qaf"
+    },
+    "searchAliases": [
+      "qaaf",
+      "gaaf"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.kaf",
+    "alphabetId": "alphabet.arabic",
+    "slug": "kaf",
+    "character": "ك",
+    "lowercase": null,
+    "order": 22,
+    "name": {
+      "ar": "كاف",
+      "en": "Kaf"
+    },
+    "searchAliases": [
+      "kaaf"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.lam",
+    "alphabetId": "alphabet.arabic",
+    "slug": "lam",
+    "character": "ل",
+    "lowercase": null,
+    "order": 23,
+    "name": {
+      "ar": "لام",
+      "en": "Lam"
+    },
+    "searchAliases": [
+      "laam"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.meem",
+    "alphabetId": "alphabet.arabic",
+    "slug": "meem",
+    "character": "م",
+    "lowercase": null,
+    "order": 24,
+    "name": {
+      "ar": "ميم",
+      "en": "Meem"
+    },
+    "searchAliases": [
+      "mim"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.noon",
+    "alphabetId": "alphabet.arabic",
+    "slug": "noon",
+    "character": "ن",
+    "lowercase": null,
+    "order": 25,
+    "name": {
+      "ar": "نون",
+      "en": "Noon"
+    },
+    "searchAliases": [
+      "nun"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.haa-final",
+    "alphabetId": "alphabet.arabic",
+    "slug": "haa-final",
+    "character": "ه",
+    "lowercase": null,
+    "order": 26,
+    "name": {
+      "ar": "هاء",
+      "en": "Haa (heh)"
+    },
+    "searchAliases": [
+      "heh",
+      "ha"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.waw",
+    "alphabetId": "alphabet.arabic",
+    "slug": "waw",
+    "character": "و",
+    "lowercase": null,
+    "order": 27,
+    "name": {
+      "ar": "واو",
+      "en": "Waw"
+    },
+    "searchAliases": [],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  },
+  {
+    "id": "letter.arabic.yaa",
+    "alphabetId": "alphabet.arabic",
+    "slug": "yaa",
+    "character": "ي",
+    "lowercase": null,
+    "order": 28,
+    "name": {
+      "ar": "ياء",
+      "en": "Yaa"
+    },
+    "searchAliases": [
+      "ya",
+      "yeh"
+    ],
+    "signLanguageSystemId": "lebanese-sign-language",
+    "contentAvailability": "written-only",
+    "image": null,
+    "video": null,
+    "movement": null,
+    "instructions": null,
+    "commonMistakes": null,
+    "source": {
+      "kind": "written-alphabet",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/nameslist/0600/",
+      "note": {
+        "en": "Written-letter metadata only; not a sign reference. Names/transliterations compiled for SignLearn.",
+        "ar": "بيانات الحروف المكتوبة فقط، وليست مرجعاً للإشارات. أُعدّت الأسماء والنقل الصوتي للمشروع."
+      }
+    },
+    "licenseStatus": "not-applicable",
+    "review": {
+      "status": "missing",
+      "reviewer": null,
+      "date": null
+    },
+    "contentStatus": {
+      "image": "missing",
+      "video": "missing",
+      "instructions": "missing",
+      "commonMistakes": "missing"
+    }
+  }
+]
