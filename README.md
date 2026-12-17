@@ -1,4 +1,4 @@
-﻿# SignLearn AI
+# SignLearn AI
 
 **Samsung Innovation Campus – AI Capstone Project**
 
@@ -40,14 +40,24 @@ English J/Z require movement and are excluded from static recognition. The Engli
 ## System architecture
 
 ```mermaid
-flowchart LR
-  Browser[React feature modules] --> Repositories[Async repository interfaces]
-  Repositories --> Content[Static educational content]
-  Repositories --> Progress[Versioned LocalStorage]
-  Browser --> REST[FastAPI REST API]
-  REST --> Service[Bounded inference service]
-  Service --> Adapters[Replaceable model adapters]
-  Adapters --> Models[Arabic and English YOLO models]
+flowchart TD
+  Webcam[Single consented webcam stream] --> Frames[Fresh frames only]
+  Frames --> YOLO[FastAPI bounded YOLO adapters]
+  Frames --> MediaPipe[Local MediaPipe worker: 21 landmarks]
+  YOLO --> Mapping[Original classes and verified lexical mapping]
+  Mapping --> Feedback[Experimental feedback engine]
+  MediaPipe --> Handshape[Right-hand English handshape validation]
+  MediaPipe --> Motion[J/Z trajectory capture and gated DTW prototype]
+  Handshape --> Feedback
+  Motion --> Preview[Trajectory visualization: no J/Z classification]
+  Feedback --> States[TRUE / FALSE / TRY AGAIN: no verified mastery]
+  Handshape --> Differences[Structured measured differences]
+  Differences --> Rules[Arabic / English rule-based tips]
+  Differences -. optional .-> Ollama[Backend loopback-only Ollama adapter]
+  Ollama --> Phrasing[Constrained wording only; no correctness decision]
+  Phrasing --> Rules
+  React[React educational pages] --> Repositories[Async repository interfaces]
+  Repositories --> Local[Static content and local browser progress]
 ```
 
 The frontend uses feature-based architecture; the backend is a modular monolith. Recognition adapters and asynchronous content repositories support future models and API storage without rewriting pages. See [architecture](docs/ARCHITECTURE.md).
@@ -75,7 +85,9 @@ Verified development versions: **Python 3.12.10**, **Node.js 22.19.0**, npm 10+.
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --extra-index-url https://download.pytorch.org/whl/cpu -r backend/requirements.lock
 npm --prefix frontend ci
-Copy-Item .env.example backend/.env
+# Provision the pinned SDK and official 7.8 MB landmark model; requires internet once.
+.\.venv\Scripts\python.exe -B tools/setup_mediapipe.py --download-model
+Copy-Item backend/.env.example backend/.env
 Copy-Item frontend/.env.example frontend/.env
 ```
 
@@ -115,6 +127,12 @@ Endpoints: `GET /health`, `GET /ready`, `GET /api/v1/models`, `GET /api/v1/class
 
 See [API contract](docs/API_CONTRACT.md) and [Postman collection](postman/SignLearn_Backend.postman_collection.json). Predictions contain original class identities, confidence, image dimensions, pixel bounding boxes and timing. `no_detection` does not prove that no hand is present.
 
+## Experimental mentor features
+
+See [mentor implementation and evidence](docs/MENTOR_REQUIREMENTS_IMPLEMENTATION.md) for source references, supported letters, demonstrations and limitations. Right-hand English A, B, C, D, F, K, L, V, W and Y have development-calibrated experimental templates. Arabic and left-hand handshape correctness remain unsupported. J/Z provide temporal capture and visualization, with semantic classification disabled.
+
+`POST /api/v1/corrections` accepts only a target ID, language and bounded numerical differences. Deterministic bilingual rules work without a model or key. Optional local Ollama is not activated by installation; it can only select approved wording, never grade a sign. No camera images are sent to an LLM.
+
 ## Tests and production build
 
 ```powershell
@@ -133,7 +151,7 @@ See [testing](docs/TESTING.md) and [executed results](docs/TEST_RESULTS.md). Aut
 ## Current limitations
 
 - Arabic signing conventions and reconstructed illustrations require qualified educational review; Lebanese equivalence is unverified.
-- Static English recognition excludes J/Z; confidence and visual quiz scores are not certified signing proficiency.
+- Static English recognition excludes J/Z; their temporal prototype does not classify signs. Confidence, experimental TRUE and visual quiz scores are not certified signing proficiency.
 - Clean-label independent accuracy evaluation remains outstanding. Historical pseudo-box metrics are provisional.
 - Inference deadlines can occur under CPU contention. Camera performance depends on hardware and load.
 - Full local recognition requires privately provisioned weights; one Arabic reference is intentionally omitted from public distribution.
@@ -154,4 +172,4 @@ Developed for Samsung Innovation Campus. Original research authorship, including
 
 English illustrations are recorded as public-domain WPClipart/Wikimedia works. Arabic reconstructions are adaptations with recorded ArSL21L CC BY 4.0 attribution; modifications and per-item sources are documented in [asset sources](docs/ASSET_SOURCES.md). The user-supplied chart has unresolved redistribution rights and is **not included**. Approval metadata remains unchanged.
 
-No project-wide software license has been selected; no new license grant is implied. Third-party components, including Ultralytics, retain their own upstream licenses. Dependencies and private trained checkpoints are not vendored. Obtain appropriate permissions before redistributing restricted material or deploying a derivative system.
+No project-wide software license has been selected; no new license grant is implied. Third-party components, including Ultralytics, retain their own upstream licenses. Private trained checkpoints and the Google landmark model binary are not vendored. The pinned MediaPipe SDK is installed through npm; its Apache-2.0 notice is retained. A hash-checked setup utility provisions local runtime files separately. Obtain appropriate permissions before redistributing restricted material or deploying a derivative system.

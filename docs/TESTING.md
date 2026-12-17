@@ -22,3 +22,9 @@ Virtual-camera tests require the authorized `.runtime/camera/hand-loop.y4m` fixt
 Mocks, historical annotated report images and provisional English development data do not establish independent recognition accuracy. No final test dataset or new training is used for UI/repository verification. Physical webcam testing remains manual: press Start, grant permission, inspect actual feedback, pause/resume and Stop; verify the browser camera indicator stops. Sound is optional and visual feedback remains complete with sound disabled.
 
 Production build success is a packaging check, not content approval. Candidate illustration delivery is a local-development feature; production retains existing educational approval gates.
+
+## Mentor prototype tests
+
+Public unit tests use explicitly synthetic hand coordinates and aggregate template descriptors; they do not replace physical gesture validation. `tools/mentor_live_validation.mjs` requires owner-provided authorized Y4M fixtures in ignored `.runtime/phase12/inputs/` and fails rather than using a physical camera. Calibration and benchmarks similarly require private authorized data and are opt-in. See MENTOR_REQUIREMENTS_IMPLEMENTATION.md for exact evidence categories and limitations.
+
+Before using the skeleton on a clean checkout, run `python tools/setup_mediapipe.py --download-model` after npm ci, or supply an authorized local model through `--model-source`. The setup utility never requests a camera.

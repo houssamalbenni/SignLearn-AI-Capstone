@@ -12,7 +12,7 @@ it('records confirmed systems independently from content and all unverified AI m
  expect(c.alphabets.map(a=>a.signLanguageSystemId)).toEqual(['lebanese-sign-language','american-sign-language'])
  expect(c.alphabets.every(a=>a.systemStatus==='confirmed')).toBe(true)
  expect(c.letters.every(l=>l.review.status!=='approved')).toBe(true)
- expect(c.mappings.every(m=>!m.recognitionAvailable&&m.status==='unmapped')).toBe(true)
+ expect(c.mappings.every(m=>!m.recognitionAvailable&&m.status==='proposed'&&m.classes.length===1&&!!m.evidenceSource)).toBe(true)
  expect(c.letters.filter(l=>l.movement==='motion').map(l=>l.slug)).toEqual(['j','z'])
 })
 it.each(['missing','candidate','under-review','approved','rejected'] as ReviewStatus[])('gates %s media independently of target confirmation',status=>{

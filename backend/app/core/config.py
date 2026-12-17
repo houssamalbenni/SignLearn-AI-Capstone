@@ -16,6 +16,21 @@ class ModelOptions(BaseModel):
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_prefix='SIGNLEARN_', env_file=ROOT/'backend/.env', extra='forbid')
+    correction_provider: Literal['rules','ollama'] = 'rules'
+    correction_ollama_url: str = 'http://127.0.0.1:11434'
+    correction_ollama_model: str = Field(default='',pattern=r'^[a-zA-Z0-9_.:/-]{0,100}$')
+    correction_timeout: float = Field(default=3,gt=0,le=10)
+
+    @field_validator('correction_ollama_url')
+    @classmethod
+    def local_correction_url(cls,value):
+        from urllib.parse import urlsplit
+        url=urlsplit(value)
+        _=url.port  # Reject malformed/out-of-range ports during configuration validation.
+        if url.scheme!='http' or url.hostname not in ('127.0.0.1','localhost','::1') or url.username or url.password or url.query or url.fragment or url.path not in ('','/'):
+            raise ValueError('Correction provider must be a local HTTP service')
+        return value.rstrip('/')
+
     checkpoint: Path = ROOT/'models/arabic/original-yolo11s.pt'
     model_directory: Path = ROOT/'models'
     enabled_models: list[str] = ['arabic-yolo11s-main', 'arabic-yolov8n', 'english-asl-yolov8n']

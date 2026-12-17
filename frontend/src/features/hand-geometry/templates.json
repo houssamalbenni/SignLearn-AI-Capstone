@@ -1,0 +1,1745 @@
+{
+  "version": 1,
+  "featureVersion": 2,
+  "distanceSpace": "aspect-corrected image plane / wrist-middle-MCP length",
+  "templates": [
+    {
+      "letterId": "letter.arabic.alif",
+      "handedness": "Right",
+      "referenceCount": 2,
+      "features": [
+        0.984744391966099,
+        0.9310654028267937,
+        0.9306289200739091,
+        0.4595129083213153,
+        0.49372374131147134,
+        0.6907056308537196,
+        0.4870797690333658,
+        0.40127742167366043,
+        0.8206475495941793,
+        0.6398088352890252,
+        0.5430014473084652,
+        0.7567794084887243,
+        0.6377281527465788,
+        0.5446716908934212,
+        0.7563951217534843,
+        2.542217170580715,
+        3.1366233065277163,
+        3.7426227744552705,
+        4.3906529648637616,
+        0.5995528330012574,
+        1.2115279403427737,
+        1.8766350662945825,
+        0.612351619814919,
+        1.2811147014899913,
+        0.6724053290495552
+      ],
+      "tolerances": [
+        0.065,
+        0.11767554266453667,
+        0.065,
+        0.3599373637824409,
+        0.5168107472104756,
+        0.23811737253931503,
+        0.21891641509704843,
+        0.065,
+        0.24091006118041058,
+        0.0918326376876542,
+        0.11295016542029618,
+        0.065,
+        0.2663339298022611,
+        0.2497443140253621,
+        0.065,
+        0.2251194651815911,
+        0.2956622121126069,
+        0.6873117559169761,
+        0.8620923326577778,
+        0.065,
+        0.44667973624733226,
+        0.5768065672449706,
+        0.38116440734401497,
+        0.5003695654192033,
+        0.1083014703386882
+      ],
+      "radius": 0.1335470040769629,
+      "roll": -2.5391659187540387,
+      "rollTolerance": 0.4600712620943237,
+      "references": [
+        {
+          "sha256": "8c9b1e6c76158ceb90b520b4a9883b5254b6b9e0640848428cd99277a6d6f359",
+          "source": "content_candidates\\phase10-2\\arabic\\alif-0-source.jpg"
+        },
+        {
+          "sha256": "0bf28119643a74ff663e5298817e6c7a5bd1c31f33954b1a59fbd3260e941784",
+          "source": "content_candidates\\phase10-2\\arabic\\alif-4-source.jpg"
+        }
+      ],
+      "status": "experimental-development-calibration",
+      "independentlyValidated": false
+    },
+    {
+      "letterId": "letter.arabic.baa",
+      "handedness": "Right",
+      "referenceCount": 2,
+      "features": [
+        0.8310848801814006,
+        0.7854670190716391,
+        0.7182595768832658,
+        0.9645789005121305,
+        0.9530752566975247,
+        0.8452852604005534,
+        0.5944541012214921,
+        0.646272465631526,
+        0.5053166843803856,
+        0.4898456460644672,
+        0.4991279593924315,
+        0.6735402297738751,
+        0.6018174255462455,
+        0.6295945421345028,
+        0.6001503263408712,
+        1.4038328758358924,
+        0.08055240553281032,
+        0.1649907918010882,
+        0.38140218393990566,
+        1.392942669263825,
+        1.5613440788529809,
+        1.7221805824308167,
+        0.21422396628263135,
+        0.4401287811825264,
+        0.23488205042372817
+      ],
+      "tolerances": [
+        0.16588048637503333,
+        0.065,
+        0.19590700817864548,
+        0.065,
+        0.065,
+        0.065,
+        0.36813652838402466,
+        0.11807981689697561,
+        0.1504644874965589,
+        0.1539969068789399,
+        0.065,
+        0.14403240452702198,
+        0.3582322003686488,
+        0.07448640196880174,
+        0.20635578042072766,
+        0.16108051468728424,
+        0.065,
+        0.11272616056679749,
+        0.065,
+        0.26195592147733826,
+        0.065,
+        0.0906811303682592,
+        0.16237738884624314,
+        0.10230032173507081,
+        0.065
+      ],
+      "radius": 0.075,
+      "roll": -1.546187838911666,
+      "rollTolerance": 0.45,
+      "references": [
+        {
+          "sha256": "0e3465b866582aa7ddf6151cba0f065a31da3f16c642fc0b1a3b0a005588f7a0",
+          "source": "content_candidates\\phase10-2\\arabic\\baa-0-source.jpg"
+        },
+        {
+          "sha256": "9320d2cea021dc3342b1a60d104362fe47aaed9098cb92b2e7c91205cca0a404",
+          "source": "content_candidates\\phase10-2\\arabic\\baa-4-source.jpg"
+        }
+      ],
+      "status": "experimental-development-calibration",
+      "independentlyValidated": false
+    },
+    {
+      "letterId": "letter.english.b",
+      "handedness": "Right",
+      "referenceCount": 6,
+      "features": [
+        0.8204853650653767,
+        0.7496041837232291,
+        0.7561003155538923,
+        0.900049425926337,
+        0.9485061861970153,
+        0.7268333019803832,
+        0.9716552070732021,
+        0.8713102176449532,
+        0.939218877942812,
+        0.9894393944465242,
+        0.9277399352335338,
+        0.9522079500508699,
+        0.9921318996192038,
+        0.9398952817485927,
+        0.9578815277727835,
+        0.7697035862700734,
+        0.8403615306694284,
+        0.7826660449816935,
+        0.5736258697049885,
+        0.30674664548245745,
+        0.4873003198178938,
+        0.6593498646654093,
+        0.22278600060472295,
+        0.4992866573858804,
+        0.31354305776820257
+      ],
+      "tolerances": [
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.07035734670783683,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065
+      ],
+      "radius": 0.075,
+      "roll": -1.4710855231640978,
+      "rollTolerance": 0.45,
+      "references": [
+        {
+          "sha256": "16da11137631419dc36a5618ea8d11b117b0708bc868b85be71c2c59686a953f",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/B/P8_B_746.jpg"
+        },
+        {
+          "sha256": "6757e5ae53208216af1b49a28b508e26699471ffa8ed8e11d30b7edd68f50ef2",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/B/P8_B_717.jpg"
+        },
+        {
+          "sha256": "976b6bbdc1d037229c2fbdf7f1e05b3c58a21092e902c8e4bad17447e095e555",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/B/P8_B_702.jpg"
+        },
+        {
+          "sha256": "4cc7787f65d4c94797c6cdafaefa97b1c2e7864143753b36fc5fa18cb37dcc27",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/B/P8_B_712.jpg"
+        },
+        {
+          "sha256": "bb039542ce7ba7e5f309de90f108d9cf4e82471d3cb20909f615112dca02cafd",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/B/P8_B_750.jpg"
+        },
+        {
+          "sha256": "f760f14bdf4d7560b7171427ed6e90bbb61136739e71e6e28396881488f612a8",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/B/P8_B_729.jpg"
+        }
+      ],
+      "status": "experimental-development-calibration",
+      "independentlyValidated": false
+    },
+    {
+      "letterId": "letter.english.c",
+      "handedness": "Right",
+      "referenceCount": 6,
+      "features": [
+        0.992537103144539,
+        0.9315348508121677,
+        0.9520260955314259,
+        0.8775535588609941,
+        0.8516722693578005,
+        0.752686290777814,
+        0.8817858972000945,
+        0.7421555004957484,
+        0.8925731174329852,
+        0.8548197451057371,
+        0.7270009985205311,
+        0.8510010652480828,
+        0.9321543120072218,
+        0.9050870068292795,
+        0.8002207774446886,
+        0.3785728082884199,
+        0.3704841723501862,
+        0.42995687260815074,
+        0.4938838201318734,
+        0.017765340505656618,
+        0.04413679436103674,
+        0.13340996358049273,
+        0.06405438876290769,
+        0.15870010503579507,
+        0.09973149281995382
+      ],
+      "tolerances": [
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065
+      ],
+      "radius": 0.075,
+      "roll": -1.313575198179935,
+      "rollTolerance": 0.45,
+      "references": [
+        {
+          "sha256": "1b2a55c4b1c351071fde124a8464c7050de193fca9de16029480012bb382d764",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/C/P8_C_760.jpg"
+        },
+        {
+          "sha256": "6baecc978a5bb72abd794090ac1edabe16ea4d7957a64ddd24375a0e6fa92aba",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/C/P8_C_748.jpg"
+        },
+        {
+          "sha256": "d41eada8b4ce073d78371c3a0e7a90c4c7e16ce701e6fa68d2c7d1107f26bd4f",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/C/P8_C_704.jpg"
+        },
+        {
+          "sha256": "40557b3476e7f23d67e9275454e2df424ecc12c8d69248e2bde9bdd54621ac1e",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/C/P8_C_710.jpg"
+        },
+        {
+          "sha256": "a946512887ebf240765c503452fe05075b649845e3c7951ae90516d59b3814e7",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/C/P8_C_730.jpg"
+        },
+        {
+          "sha256": "d48eccb04df84bf484e023fb5467397934b4956e5ec557fe3864b7e0aa3cb018",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/C/P8_C_788.jpg"
+        }
+      ],
+      "status": "experimental-development-calibration",
+      "independentlyValidated": false
+    },
+    {
+      "letterId": "letter.english.f",
+      "handedness": "Right",
+      "referenceCount": 6,
+      "features": [
+        0.8266038157913098,
+        0.8458511392433209,
+        0.6761615992768046,
+        0.7690582476198891,
+        0.6964626585920115,
+        0.7982887386759561,
+        0.9782459350237678,
+        0.8438696812171569,
+        0.9064126440869015,
+        0.9890999332411252,
+        0.8984424124179733,
+        0.9737928620114905,
+        0.9672448743215942,
+        0.9352711318230253,
+        0.8669545871199902,
+        0.17205859961972886,
+        1.2874035165992526,
+        1.3065096603309119,
+        1.2547932175771603,
+        1.177404632906895,
+        1.177147497018535,
+        1.1003857656995357,
+        0.214921549838827,
+        0.5399077416349045,
+        0.34056406945218
+      ],
+      "tolerances": [
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.06786271105615915,
+        0.07991690554677333,
+        0.065,
+        0.07208485747792681,
+        0.065,
+        0.065,
+        0.065,
+        0.065
+      ],
+      "radius": 0.075,
+      "roll": -1.2216641901491119,
+      "rollTolerance": 0.45,
+      "references": [
+        {
+          "sha256": "0d8cf0b8fd3784edd930a35882bd3059325e210938dcb98699f7cfe0459c934d",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/F/P8_F_762.jpg"
+        },
+        {
+          "sha256": "509ebc90db420b62ec0a123b902c1e221a67a7ebf515ab86bed01ae01207dee6",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/F/P8_F_779.jpg"
+        },
+        {
+          "sha256": "ceba6a8c4a8cbbc2d37b63fa1251e9a555ff2903f664a271905052a25fd2fbd6",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/F/P8_F_744.jpg"
+        },
+        {
+          "sha256": "a576133ba9a8e5356f6a6547598e7ea6fcc70fae4173d19da0d8de9af1d05a4c",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/F/P8_F_702.jpg"
+        },
+        {
+          "sha256": "29484cbb57a20eaac1c5302a4e4f0e0efbbee77a557bd7ead48638d4975ac69d",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/F/P8_F_710.jpg"
+        },
+        {
+          "sha256": "54bfaa57a51e5c2c470136f7266306f24d96bf160887fea227967e72a3ef6f9b",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/F/P8_F_721.jpg"
+        }
+      ],
+      "status": "experimental-development-calibration",
+      "independentlyValidated": false
+    },
+    {
+      "letterId": "letter.english.l",
+      "handedness": "Right",
+      "referenceCount": 6,
+      "features": [
+        0.9859116866130025,
+        0.9333436901756313,
+        0.9139831706823551,
+        0.9493898338455844,
+        0.9719178843165296,
+        0.8058929625135669,
+        0.379208457749865,
+        0.4502750098398416,
+        0.6256026536222941,
+        0.49039263106644104,
+        0.4775073322635315,
+        0.7049966770662501,
+        0.47227996859072685,
+        0.5561849520154885,
+        0.6091334105731465,
+        1.4648743750823654,
+        1.3094350355297366,
+        1.5611204060494694,
+        1.8212010527886653,
+        1.2783683729240223,
+        1.4161071029626195,
+        1.4320715749651982,
+        0.25409969932006593,
+        0.5272528822672813,
+        0.30564352209822915
+      ],
+      "tolerances": [
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065
+      ],
+      "radius": 0.075,
+      "roll": -1.193335876832795,
+      "rollTolerance": 0.45,
+      "references": [
+        {
+          "sha256": "0dc4040ee104ccb62e02a8090ae81a65b2dc4dcc182e67a16017b1382b19dcd2",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/L/P8_L_728.jpg"
+        },
+        {
+          "sha256": "1d3ad221836f301af7cd18ca1e9a280b58876047cfd61207ef9ed58edc0bf671",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/L/P8_L_762.jpg"
+        },
+        {
+          "sha256": "ff136327dd5e0a359efdf0ca8fce237119ef57bb9f304b21b937f286a76d6da2",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/L/P8_L_793.jpg"
+        },
+        {
+          "sha256": "fcb1400b1f4a463d66b849c47737cde5da3351ae4da6d25a6481a4bfbfb0ef5f",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/L/P8_L_733.jpg"
+        },
+        {
+          "sha256": "dc55cdb7dd6bc099368449b927bf6578853202d80dffc49b830a8e5bc2d617d5",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/L/P8_L_725.jpg"
+        },
+        {
+          "sha256": "86734014f906dc925582660acfe66c830236350ef36ec595bb8e3311deecc9c6",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/L/P8_L_719.jpg"
+        }
+      ],
+      "status": "experimental-development-calibration",
+      "independentlyValidated": false
+    },
+    {
+      "letterId": "letter.english.v",
+      "handedness": "Right",
+      "referenceCount": 6,
+      "features": [
+        0.8404350572347836,
+        0.7941285256266062,
+        0.7220741530998225,
+        0.927551531284384,
+        0.9641950231269354,
+        0.7549100109243094,
+        0.9784037026073565,
+        0.8670575272264971,
+        0.9093676055289659,
+        0.6920962399211621,
+        0.5677325502133912,
+        0.8227009193367036,
+        0.7483331491818364,
+        0.6079211378701334,
+        0.7958948639780534,
+        1.0705113615993433,
+        1.1225890539795427,
+        0.236449588016516,
+        0.41767301304628635,
+        0.5604259690748563,
+        1.221879761441387,
+        1.4317963343959108,
+        1.3484660436147733,
+        1.5435507953668786,
+        0.21233321186058196
+      ],
+      "tolerances": [
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065,
+        0.065
+      ],
+      "radius": 0.075,
+      "roll": -1.5348820539074455,
+      "rollTolerance": 0.45,
+      "references": [
+        {
+          "sha256": "1824d6e2a29f380284bf8624f97547c0c2876c50e97a44abe2402984f5924d37",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/V/P8_V_778.jpg"
+        },
+        {
+          "sha256": "41448fa648cf2acb57657e0ba16c6c81caba587ed3e0d086c3726ef63752438c",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/V/P8_V_758.jpg"
+        },
+        {
+          "sha256": "8870bc5b17f5bef2ac09155bb956ae5c852e25ce196387e91e49ee1f6a83d565",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/V/P8_V_703.jpg"
+        },
+        {
+          "sha256": "3e2a7ff974bfc55d8328cce4f5597a8931dbe44a9d19db9daacf2f4136020ae4",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/V/P8_V_781.jpg"
+        },
+        {
+          "sha256": "79e2a0f5ea702798e585cbfd206aa0cad19587ae2368891593be51c66158f687",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/V/P8_V_785.jpg"
+        },
+        {
+          "sha256": "777cc1ef171af682629200777eb5ecd7f19cd8fca718995c22a446ca79d9f716",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/V/P8_V_720.jpg"
+        }
+      ],
+      "status": "experimental-development-calibration",
+      "independentlyValidated": false
+    },
+    {
+      "letterId": "letter.english.a",
+      "handedness": "Right",
+      "referenceCount": 26,
+      "features": [
+        0.9483615914932901,
+        0.8383830709346378,
+        0.9003141140614019,
+        0.355515153498587,
+        0.46365502802493497,
+        0.6719303327508895,
+        0.3171915574483476,
+        0.4911579028294451,
+        0.5576313936795455,
+        0.43135907919183214,
+        0.5268605320119548,
+        0.6261027654238498,
+        0.47097039541648233,
+        0.6086275405839033,
+        0.5199867017082462,
+        0.6880599231437665,
+        0.831329399839279,
+        1.0357510006445365,
+        1.1976376318666726,
+        0.21904119139959624,
+        0.43608408390594144,
+        0.6684247528630176,
+        0.23433808613825238,
+        0.45891586707977666,
+        0.22902991603429285
+      ],
+      "tolerances": [
+        0.04513612444478132,
+        0.0634668418791281,
+        0.0711031043643422,
+        0.1925289910646517,
+        0.08954923960475747,
+        0.17485862488875126,
+        0.16917202917352936,
+        0.08280496865315351,
+        0.15920052010881558,
+        0.16118230876368367,
+        0.053039155196326515,
+        0.1254511888313179,
+        0.15139329983710603,
+        0.06768351497753355,
+        0.15691525552516888,
+        0.16425728612086887,
+        0.13987660007010372,
+        0.10094071968694318,
+        0.12173450741131142,
+        0.05503134595054074,
+        0.08098053440302083,
+        0.19681738412470207,
+        0.06354934973139487,
+        0.1518690934192286,
+        0.10804823771494809
+      ],
+      "radius": 0.09702181796744018,
+      "roll": -1.4181222314037853,
+      "rollTolerance": 0.3872660791667333,
+      "featureMin": [
+        0.9032254670485088,
+        0.7933581751487976,
+        0.8325056340136757,
+        0.2441892023428201,
+        0.3839427986374451,
+        0.5330604960624719,
+        0.227345814682967,
+        0.4083529341762916,
+        0.3984308735707299,
+        0.3157898320413875,
+        0.4738213768156283,
+        0.5006515765925319,
+        0.34189716324175945,
+        0.5409440256063698,
+        0.36307144618307735,
+        0.5238026370228976,
+        0.7311702001225993,
+        0.9349663750979209,
+        1.0759031244553612,
+        0.1640098454490555,
+        0.3551035495029206,
+        0.47160736873831555,
+        0.17078873640685752,
+        0.30704677366054806,
+        0.15108437548302203
+      ],
+      "featureMax": [
+        0.988970461612826,
+        0.9018499128137659,
+        0.9714172184257441,
+        0.5480441445632387,
+        0.5532042676296924,
+        0.8467889576396408,
+        0.48636358662187695,
+        0.5462465454755181,
+        0.6599274145919235,
+        0.5925413879555158,
+        0.5621369510269739,
+        0.7147210880562062,
+        0.6223636952535884,
+        0.661182204188199,
+        0.6183788923961034,
+        0.7396711487070425,
+        0.9712059999093827,
+        1.1366917203314797,
+        1.2662329396783396,
+        0.2518401825181613,
+        0.48720230914712,
+        0.7474925109987233,
+        0.2500600660868166,
+        0.5467690879333036,
+        0.33707815374924094
+      ],
+      "thresholdMethod": "maximum observed train plus fixed first-six development calibration residual; no scaling/floor; separate-class calibration envelope gate; last-four development descriptor check",
+      "references": [
+        {
+          "sha256": "8b5520e7d19f800cad123f0c943fab4d647d099620c5a95a76401472e5fb5a75",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P1_A_9.jpg"
+        },
+        {
+          "sha256": "345a544a97d59f36bfb02bef2d7f2b32b167490271f52df94a067cc492c0fe2f",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P2_A_146.jpg"
+        },
+        {
+          "sha256": "3742998f09583e6f854a7a56cbf8ce29c2d4eae2c6b51391579afabb278f535d",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P3_A_297.jpg"
+        },
+        {
+          "sha256": "18103ee9378bc9a0f18e9bf166227e8715951df42f92699c287075205d50a1aa",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P4_A_369.jpg"
+        },
+        {
+          "sha256": "0bda436c3f4e364a85e223760ec4f15d106b52b6f28717ed6a94bd575248c224",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P5_A_413.jpg"
+        },
+        {
+          "sha256": "adb071b050c464b8a496ff5fc5285c89f4e07e3a2850ff1b02502b5246338103",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P6_A_525.jpg"
+        },
+        {
+          "sha256": "5c6b150541f62c058a51553728101ac1dce294534391b4af56e6be90dac96f64",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P7_A_666.jpg"
+        },
+        {
+          "sha256": "602e4a0c309c6a713ebe5dbb98dec6b93a588d863ddd360cebfebc4b23a31e7a",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P1_A_52.jpg"
+        },
+        {
+          "sha256": "8237d6e4c6bad8b53b1d3cdaa77a45d5c524ca6fd6378e30b0eba7c96f8a6bed",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P2_A_199.jpg"
+        },
+        {
+          "sha256": "4c4ee18ba2ea7a7a721defd536f823e9069d78e67edd5b7f287dc7831b0084bd",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P3_A_265.jpg"
+        },
+        {
+          "sha256": "f0038a76edaae4e5f8729fe3d494f09a4441eaf5bf89b0d25c5772b8e721d051",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P4_A_312.jpg"
+        },
+        {
+          "sha256": "5fcee5c2d19ea5445d35db06e283515088a00b566f575c367155dd55eb77ea1f",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P5_A_421.jpg"
+        },
+        {
+          "sha256": "876134ca19248a534f9e57d3a98116a4dcddb7d3e7467242ae1e3c0541e9c59b",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P6_A_599.jpg"
+        },
+        {
+          "sha256": "6ab7067b915fe52415dfbd2a191d8d867d88a7e7c349cd63d1483a2e307a2494",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P7_A_635.jpg"
+        },
+        {
+          "sha256": "34dc98bcbb94b2d00895eb70aabc97b4957b8fbfdc3cea075e2453d96b4e94c4",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P1_A_22.jpg"
+        },
+        {
+          "sha256": "bae8e56458bb3e10eb9c6cad97783ef296ff6893e152a255e9e902085780875c",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P2_A_198.jpg"
+        },
+        {
+          "sha256": "f44cf2b1484d596b2165e207d54ced8251d7113905b20c4fa9b079dcbd8376f9",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P3_A_216.jpg"
+        },
+        {
+          "sha256": "f6f03780e7889c8313033850d7e6bf629e2147fbdb4649aeb3964dfd5388c761",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P4_A_394.jpg"
+        },
+        {
+          "sha256": "a005a4295eb2a61b7a3e12a759f587707e62f19926fd914d884ea608f0b23060",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P5_A_458.jpg"
+        },
+        {
+          "sha256": "335cd217310c3b9ea2766da7a1dd8a840272ce6074f48e3ea98d00f1bdf4e046",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P6_A_513.jpg"
+        },
+        {
+          "sha256": "1cd0c5cbe585d4ed17d42b196ad9706038a1c0ce5c7ef76a06961c9763cc4119",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P8_A_783.jpg"
+        },
+        {
+          "sha256": "f6fc4399021935ee4087d7c573201e8e8a7ec295a80ae2df60d6cea2f29e8247",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P8_A_731.jpg"
+        },
+        {
+          "sha256": "dbf742fdcd1d75dfedc7eaeb9c9f23bd91e2f3e79f31ff9abbbf7791742d91a8",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P8_A_779.jpg"
+        },
+        {
+          "sha256": "604ef706db0b99f19d4d002f12a41e532964b25fbbf9a5836ee49903ddd01a9d",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P8_A_784.jpg"
+        },
+        {
+          "sha256": "d2338e9ee7a019e7d95e3a5b5b587031ec5a2fae5b872f061002cc62f15eaeff",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P8_A_723.jpg"
+        },
+        {
+          "sha256": "466b868a0d77f6e11fe83b67161b9989e340662ac80e01b2d5aece1e40d95746",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/A/P8_A_727.jpg"
+        }
+      ],
+      "sourceGroupCount": 8,
+      "reservedDevelopmentCount": 4,
+      "status": "experimental-development-calibration",
+      "independentlyValidated": false,
+      "nearestOtherTrainingDistance": 0.10497412428492006
+    },
+    {
+      "letterId": "letter.english.d",
+      "handedness": "Right",
+      "referenceCount": 26,
+      "features": [
+        0.8419555244722448,
+        0.8193434756398059,
+        0.7349785991848401,
+        0.9366238724462349,
+        0.9137792931378774,
+        0.8240951517232378,
+        0.6536540216283273,
+        0.5579398366399779,
+        0.8158032900243324,
+        0.5991129611529793,
+        0.5432381849242524,
+        0.7829688469498608,
+        0.6515847261850871,
+        0.6528168463175612,
+        0.7035107704319763,
+        0.9603948014697341,
+        0.11167100789819957,
+        0.23973355573839886,
+        0.38482181961100786,
+        0.9473154949887368,
+        1.0581209100012146,
+        1.1377809239139365,
+        0.18506014754627192,
+        0.3355984942767525,
+        0.15026540722487963
+      ],
+      "tolerances": [
+        0.08778057489411106,
+        0.06664915738281885,
+        0.10550095847845353,
+        0.03262304228851409,
+        0.04341409095129933,
+        0.09368476089904088,
+        0.08272446499035135,
+        0.04260436755618058,
+        0.12090419882703207,
+        0.15263326440801495,
+        0.0755224507315776,
+        0.07854635948238065,
+        0.12189091371736005,
+        0.07104020410983747,
+        0.08218588992533316,
+        0.20743189063534517,
+        0.12547934356078883,
+        0.17212163051790866,
+        0.21300783942911278,
+        0.19265056602424568,
+        0.2027771741451314,
+        0.130624821353035,
+        0.042111015865742146,
+        0.07316691327377844,
+        0.07302680855705718
+      ],
+      "radius": 0.09956126469922608,
+      "roll": -1.492284240971922,
+      "rollTolerance": 0.3218430497098812,
+      "featureMin": [
+        0.7921339130218513,
+        0.7526943182569871,
+        0.6822240091567526,
+        0.9040008301577208,
+        0.8916723927468969,
+        0.7304103908241969,
+        0.570929556637976,
+        0.5153354690837973,
+        0.6948990911973003,
+        0.5428997280879474,
+        0.4773275478858967,
+        0.7044224874674802,
+        0.6017357700461958,
+        0.5852922933306532,
+        0.6213248805066431,
+        0.7529629108343889,
+        0.05305999423906175,
+        0.12302729845255497,
+        0.1968858739516424,
+        0.8174749314885723,
+        0.946287436408113,
+        1.0071561025609015,
+        0.14294913168052978,
+        0.26243158100297403,
+        0.13443720069046888
+      ],
+      "featureMax": [
+        0.9297360993663558,
+        0.8420124980364635,
+        0.8404795576632936,
+        0.9664676413511432,
+        0.9571933840891768,
+        0.8653733618171242,
+        0.714381405403475,
+        0.5959998637825277,
+        0.8409181255927456,
+        0.7517462255609942,
+        0.61876063565583,
+        0.8440581846485342,
+        0.7734756399024472,
+        0.7238570504273987,
+        0.766671945549375,
+        1.1044410673617924,
+        0.23715035145898838,
+        0.4118551862563075,
+        0.5978296590401206,
+        1.1399660610129825,
+        1.260898084146346,
+        1.2629022854043352,
+        0.22548399598962016,
+        0.39699234960029317,
+        0.2232922157819368
+      ],
+      "thresholdMethod": "maximum observed train plus fixed first-six development calibration residual; no scaling/floor; separate-class calibration envelope gate; last-four development descriptor check",
+      "references": [
+        {
+          "sha256": "2d7a53d165915628406af31065919fd3cfb1fe5634768c75e2f8c62b9e032447",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P1_D_76.jpg"
+        },
+        {
+          "sha256": "6980de534269adf56ab3697eafdda0106701109b647c37a0665f836844b32ed7",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P4_D_304.jpg"
+        },
+        {
+          "sha256": "7b69b80b16c200da5302f5a78d47280bf785aa2022d6752984f26b521c4aa26c",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P5_D_418.jpg"
+        },
+        {
+          "sha256": "9d0b0742a12b98c9990bd13135c27408b9c43254185e5dbce3a273daec5fef97",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P7_D_643.jpg"
+        },
+        {
+          "sha256": "ddc5d7b1cb4d8c410ffa11057cade9f1b9503bdc276776ec44614962ea9fae15",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P1_D_74.jpg"
+        },
+        {
+          "sha256": "74963f5e053d3c0389593468c52ba17dee107b43fc6610364def438409ce4249",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P4_D_367.jpg"
+        },
+        {
+          "sha256": "acab757234c104f1e060e418b4b111e7226503695a21162d484cce7aa3c3947d",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P5_D_462.jpg"
+        },
+        {
+          "sha256": "e67bb25625b6134050a4c6e4722db59ab3d81bf0ce6f25ebadf4583f76390855",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P7_D_641.jpg"
+        },
+        {
+          "sha256": "18cc1062411412505039194ab47745023e4ea789087c73f9d454cc323392bfc0",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P1_D_48.jpg"
+        },
+        {
+          "sha256": "c84a6e6a25c7952a264f8f31bf0faca39283b4d1d052e5b87af7056e1fab76e1",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P4_D_352.jpg"
+        },
+        {
+          "sha256": "01774ad8c15ac313a996b376629bc95db9bb16821eb38e330abf13fac2e6f769",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P5_D_419.jpg"
+        },
+        {
+          "sha256": "08c83a05042f8621c145249c7e5bce94f8d65ae1c66c8dafe1adc4bf10204232",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P1_D_73.jpg"
+        },
+        {
+          "sha256": "00197ad76f00eb22d2d1f5c084668f570fa0d59d4c7855c6f177c5853b21b5e4",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P4_D_307.jpg"
+        },
+        {
+          "sha256": "36de2a05aba68c73aa2484b96908bc6e89e587ced85a94f9021621b914fffd2e",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P5_D_412.jpg"
+        },
+        {
+          "sha256": "8d5cd6b19d0e291d845c67dfdb6b99cfdfbeccf211fb60cd3d907baeb4508595",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P1_D_1.jpg"
+        },
+        {
+          "sha256": "1b70bbb6a69e0ab3b1959341b9e328de736b71d9f69248a70ffe77ac019b80fb",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P4_D_350.jpg"
+        },
+        {
+          "sha256": "1d0793b09411969b8824b9223e7dac47f4c01762d9f95df6ba9e07e06440546c",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P5_D_491.jpg"
+        },
+        {
+          "sha256": "ba9c2f838d57d807d869abd7dbfa7f9505efead5886264e4dfb6ecb6623a85e1",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P1_D_94.jpg"
+        },
+        {
+          "sha256": "dcf9f15847a91c2b7e3dca5f149b9b345bb3e993bc0012e2e4e9b06ab4b9d343",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P4_D_318.jpg"
+        },
+        {
+          "sha256": "25dcb8dfac23ba00ed4bc69f8a9e19eadddb2202736262fd0f8ee67c285bd008",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P5_D_445.jpg"
+        },
+        {
+          "sha256": "05793430688658d47c760c7f8656c6597fdc6dae0baa74d9cf6a658baa38d692",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P8_D_719.jpg"
+        },
+        {
+          "sha256": "bd90b9e490501e2758ca4df0da80193b5d9231bc9ca27a142f789852fd0f602f",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P8_D_767.jpg"
+        },
+        {
+          "sha256": "412d812416d156296a6f40cc1f9c40a2aad53870acc42f6e88ed4549490f8036",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P8_D_737.jpg"
+        },
+        {
+          "sha256": "dbe4a8fa69dbd92fce5bc989e4f6fca5848c9cc9e4558203289777958698c742",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P8_D_717.jpg"
+        },
+        {
+          "sha256": "bb4dc222fe0b449846d17566bec5e9593bc54280726a5c80a3b6770a67038e3e",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P8_D_751.jpg"
+        },
+        {
+          "sha256": "7748c2a1757f98a9fba3c9f6460fcf57ffb6507cf77fcf22a997202ae2020d43",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/D/P8_D_764.jpg"
+        }
+      ],
+      "sourceGroupCount": 5,
+      "reservedDevelopmentCount": 4,
+      "status": "experimental-development-calibration",
+      "independentlyValidated": false,
+      "nearestOtherTrainingDistance": 0.1162764698091453
+    },
+    {
+      "letterId": "letter.english.k",
+      "handedness": "Right",
+      "referenceCount": 26,
+      "features": [
+        0.9372053305265851,
+        0.8057141917964536,
+        0.8975969179297489,
+        0.9481921228513964,
+        0.9740721643328605,
+        0.7885382321127523,
+        0.9786561476095271,
+        0.864457615314163,
+        0.9694015272411672,
+        0.6443388849453965,
+        0.5436360039835048,
+        0.7917183763837017,
+        0.5961012962541435,
+        0.6200123398275064,
+        0.6453752095211169,
+        0.6051080816075004,
+        0.7233514460591786,
+        0.789932666230281,
+        0.897501284048529,
+        0.5296836359938157,
+        1.3825608428241525,
+        1.4871081289303234,
+        1.4066521658126705,
+        1.4501327904623473,
+        0.18438753998905794
+      ],
+      "tolerances": [
+        0.0683968247813539,
+        0.058976926321928635,
+        0.06539538514492471,
+        0.02781630617940578,
+        0.04959922889464441,
+        0.04833066751645998,
+        0.010057447752127024,
+        0.024084232233769542,
+        0.029581304500262195,
+        0.0827355218204735,
+        0.0606716212140711,
+        0.0697402858101811,
+        0.09856345700800073,
+        0.093050602672759,
+        0.050113691163917506,
+        0.17250507291428063,
+        0.1543315255188803,
+        0.1807003144721605,
+        0.1232984878451675,
+        0.23613731648294622,
+        0.1145583817490139,
+        0.11790753549223232,
+        0.12577922211944847,
+        0.1450278347358116,
+        0.03771325457066521
+      ],
+      "radius": 0.07239044391886205,
+      "roll": -1.485517160356927,
+      "rollTolerance": 0.2547754732574796,
+      "featureMin": [
+        0.8688085057452312,
+        0.746737265474525,
+        0.8338323051937833,
+        0.9203758166719906,
+        0.9244729354382161,
+        0.7611554100602338,
+        0.9685986998574001,
+        0.8403733830803934,
+        0.939820222740905,
+        0.6021547624094481,
+        0.501881851020787,
+        0.7219780905735206,
+        0.5106801580544726,
+        0.5269617371547474,
+        0.5952615183571994,
+        0.5187633254831687,
+        0.6000079978937595,
+        0.6092323517581205,
+        0.7742027962033615,
+        0.48660640358272106,
+        1.2779190142899945,
+        1.4437957216366148,
+        1.3046089752624388,
+        1.408007890209757,
+        0.14667428541839272
+      ],
+      "featureMax": [
+        0.9567580718327372,
+        0.8620259673481201,
+        0.9629923030746737,
+        0.9703216223259213,
+        0.9951046801231818,
+        0.8368688996292123,
+        0.9858872519289266,
+        0.8817160271295633,
+        0.9908771414767914,
+        0.72707440676587,
+        0.6043076251975759,
+        0.8607942389205658,
+        0.6946647532621443,
+        0.6959090126191287,
+        0.6738399420450575,
+        0.777613154521781,
+        0.8776829715780589,
+        0.9568622445803427,
+        1.0134180734558904,
+        0.765820952476762,
+        1.4971192245731664,
+        1.6050156644225557,
+        1.532431387932119,
+        1.595160625198159,
+        0.21875323537389224
+      ],
+      "thresholdMethod": "maximum observed train plus fixed first-six development calibration residual; no scaling/floor; separate-class calibration envelope gate; last-four development descriptor check",
+      "references": [
+        {
+          "sha256": "0366c1e33590ee3573ad656233779ccc34a30541a994e62f4bdab62cc468556a",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P1_K_76.jpg"
+        },
+        {
+          "sha256": "a8ea5990a7adeaa657234bacd2751c84c5c3a969b982f501f7ac23bee9be4c8f",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P2_K_166.jpg"
+        },
+        {
+          "sha256": "6aad8cd5f8705b13c6f9c2bdf71896dcf87f402083df5705cd80a26afb8a35f5",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P3_K_224.jpg"
+        },
+        {
+          "sha256": "5bb4bbb3ddd3d950ce3137e9d4b857fd743becba00faa8353a2f324b47f9f851",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P4_K_361.jpg"
+        },
+        {
+          "sha256": "a9e34300bf26a9dabff8636c4ecb51682ddd054e263c9735df108c5584bf7a91",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P5_K_459.jpg"
+        },
+        {
+          "sha256": "08387afd6e34097094d01d64026d0a8053c0cb11f84a29ae35443844a2785de3",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P6_K_577.jpg"
+        },
+        {
+          "sha256": "5619f4c130355cd7d6e180440cc1059308ca3938eb1fe46dcca338aea294fa11",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P7_K_604.jpg"
+        },
+        {
+          "sha256": "bff39558c5979f0eea8df9cd924c6619c406b30ff535e64c4d0d54e93b40b06b",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P1_K_47.jpg"
+        },
+        {
+          "sha256": "b3da021449a940a8362d335952dad9a561c089aaea4c507a9cc5ce2340a8172e",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P2_K_183.jpg"
+        },
+        {
+          "sha256": "9fcb9a79676c88345b514deb9c75bb2661be890b8ab48e93e444aa517efc432d",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P3_K_290.jpg"
+        },
+        {
+          "sha256": "7588513aa3cd0f7e6c25fb37fc8ad8f464fd36b567fcfd4289ec01acab665231",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P4_K_376.jpg"
+        },
+        {
+          "sha256": "6991e67da775fa2924fad127ca5b85fa7de42e7f7543fc6375d914efb33190f6",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P5_K_428.jpg"
+        },
+        {
+          "sha256": "c3fb1cb39554be454fc0f21ae86b47374620221623217200fa887cee030e1c08",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P6_K_546.jpg"
+        },
+        {
+          "sha256": "48d7f416fbb18d5ea64877fd446d80e04b6ccfc3f767085bf12cc30c2de57f96",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P7_K_601.jpg"
+        },
+        {
+          "sha256": "b350c818d1327518d7bd41fb1138dae1b33bc3da3e85c3817baed250182700c2",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P1_K_43.jpg"
+        },
+        {
+          "sha256": "a8a1c2a0a9d6fc309d5c2dfece2cd903812ecaca32530ea63fb900f6a16f3367",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P2_K_182.jpg"
+        },
+        {
+          "sha256": "ad2ccf7a79f36d36776b57301bbf50b3afc3af9325bc1d1469094c589b56cf89",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P3_K_204.jpg"
+        },
+        {
+          "sha256": "896788c495d18d302659fa70e2e691ca4e7340f251132014a81bce4088fe7436",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P4_K_345.jpg"
+        },
+        {
+          "sha256": "45beceb4d45c121ad11f9cf2bc230f6a440897ae60d90649c66ef19f6eae6f0e",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P5_K_413.jpg"
+        },
+        {
+          "sha256": "18074ce088088d53907ca1c19b87731974d86f819cc14024c63e6ed74173a034",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P6_K_523.jpg"
+        },
+        {
+          "sha256": "132dc9b519c3bb950c3e9487eb442cd6a4f25be69e3a68147487588bf782ecf5",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P8_K_767.jpg"
+        },
+        {
+          "sha256": "a4262bc67af255877e8907c2d5e14da6a8019774ca4fd1144456b88315c204a8",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P8_K_712.jpg"
+        },
+        {
+          "sha256": "3e355eedc74c5712db5d78a45cd74e9985d85db414414c9fd9a5db5977b7bd1b",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P8_K_716.jpg"
+        },
+        {
+          "sha256": "577ac9a3f01f04e7b6437b9556f1ca2bc0643a75f93bf84c94b816046c03fd86",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P8_K_736.jpg"
+        },
+        {
+          "sha256": "67cfbd66d7313ff9953690cc9e840dd6f222dd85bf3173f51466d78d9b1b5295",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P8_K_787.jpg"
+        },
+        {
+          "sha256": "b0bddec68351796a98527957f79a6d297a22782dc666611c51aa8a37e825da47",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/K/P8_K_707.jpg"
+        }
+      ],
+      "sourceGroupCount": 8,
+      "reservedDevelopmentCount": 4,
+      "status": "experimental-development-calibration",
+      "independentlyValidated": false,
+      "nearestOtherTrainingDistance": 0.10111048398446355
+    },
+    {
+      "letterId": "letter.english.w",
+      "handedness": "Right",
+      "referenceCount": 26,
+      "features": [
+        0.8952508610516825,
+        0.8356620318919332,
+        0.7748729773183354,
+        0.9826797765571418,
+        0.9365580651729396,
+        0.8657537971576559,
+        0.980283483118168,
+        0.8964774633619117,
+        0.947501598814217,
+        0.9825980352193147,
+        0.8919975766847583,
+        0.9552336106541341,
+        0.781268915080866,
+        0.6562975166128908,
+        0.8106110688545167,
+        1.1760140631629301,
+        1.0942105407917444,
+        0.963666691105969,
+        0.3010987929241043,
+        0.4862612635881307,
+        0.8510374058838022,
+        1.3153625341198243,
+        0.4412975939209064,
+        1.287826958959175,
+        1.235908771656178
+      ],
+      "tolerances": [
+        0.05328706865620014,
+        0.043873964017834055,
+        0.07819555049966098,
+        0.020879629810108602,
+        0.05905431022403973,
+        0.06570621207618832,
+        0.013974327568717193,
+        0.06651547098258392,
+        0.07208058745100576,
+        0.008345558971880274,
+        0.04003144572490058,
+        0.027336447220302706,
+        0.13766282637791527,
+        0.06905705654831795,
+        0.10593801384150836,
+        0.2511873672222583,
+        0.2642592903957359,
+        0.2503327779909452,
+        0.21074003145573628,
+        0.16819998134071795,
+        0.12220791248764551,
+        0.37167762440475305,
+        0.13695573829537505,
+        0.4440941971225334,
+        0.2621502854063271
+      ],
+      "radius": 0.153034791926048,
+      "roll": -1.528639557836387,
+      "rollTolerance": 0.2983569904360228,
+      "featureMin": [
+        0.8419637923954824,
+        0.7940333597992517,
+        0.7288385212160882,
+        0.9618001467470332,
+        0.8981358571119855,
+        0.8000475850814676,
+        0.9663091555494508,
+        0.8299619923793278,
+        0.8754210113632113,
+        0.975278185406924,
+        0.8730165122783671,
+        0.9360210756537146,
+        0.6436060887029508,
+        0.5872404600645729,
+        0.7046730550130084,
+        0.9248266959406718,
+        0.8307038728110319,
+        0.7133339131150238,
+        0.090358761468368,
+        0.31806128224741276,
+        0.733373007219553,
+        1.1545635619506307,
+        0.30434185562553134,
+        1.1218341195219912,
+        1.0049817191863215
+      ],
+      "featureMax": [
+        0.9218100984971713,
+        0.8795359959097673,
+        0.8530685278179964,
+        0.9940790444225389,
+        0.9956123753969793,
+        0.9231217655449767,
+        0.9883884127634874,
+        0.9385832094943236,
+        0.9792065206786885,
+        0.9909435941911949,
+        0.9320290224096589,
+        0.9825700578744369,
+        0.8241893641913016,
+        0.7160856031490203,
+        0.8702495500635493,
+        1.367561463540464,
+        1.3584698311874803,
+        1.0812662347049287,
+        0.43246196421149613,
+        0.5634097955970105,
+        0.9732453183714477,
+        1.6870401585245773,
+        0.5397857382235849,
+        1.7319211560817085,
+        1.4980590570625052
+      ],
+      "thresholdMethod": "maximum observed train plus fixed first-six development calibration residual; no scaling/floor; separate-class calibration envelope gate; last-four development descriptor check",
+      "references": [
+        {
+          "sha256": "b70edb556341537ab3a135ee72e05f76d00c753162ed2c3e9be207e350ce8b08",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P1_W_93.jpg"
+        },
+        {
+          "sha256": "1848b83e89281729dbf7ee101f5afc6017f3e69c0d1d66540bea1d82979ad6de",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P2_W_194.jpg"
+        },
+        {
+          "sha256": "5cbf6ce2d3e98bead5457452f8fd5b10c84c01a545aa0299372954103da6c62d",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P3_W_258.jpg"
+        },
+        {
+          "sha256": "b1eb1a616f1262b9e9451b04e84eecb312aa343885aeff9f2b00bff7f3df5cde",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P5_W_410.jpg"
+        },
+        {
+          "sha256": "73cb7614ddcfee247c2ea7df07b8977d7fed6d6a90a452c16414e2289977e31f",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P6_W_522.jpg"
+        },
+        {
+          "sha256": "f59a85ecf868680436ae19d69084b6e56f62f43fd7fa62f7c2dca6f573ea694b",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P7_W_651.jpg"
+        },
+        {
+          "sha256": "c4b8826107d1980f6eb004ce0e314ca1da173b59c4539899492f4dd2516fd771",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P1_W_63.jpg"
+        },
+        {
+          "sha256": "bec49b403c083e1985abdb71892bc5ac07bff364bfb807c8bed352930512f707",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P2_W_183.jpg"
+        },
+        {
+          "sha256": "a0dffb658a3da707056a0bb99aa6efaa99e02fae9a9c51b4efc0cea9466e56e0",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P3_W_246.jpg"
+        },
+        {
+          "sha256": "ffd69a480ae8e5b1028fdd73e24562eeb93a43c017413f4b268e8e45fd0f4f7f",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P5_W_489.jpg"
+        },
+        {
+          "sha256": "0ca644783545841d51d38b5cd10ef0cf49d4c95a7ebd66ed20d145bcd761275b",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P6_W_590.jpg"
+        },
+        {
+          "sha256": "58cc79ad63f695c64fbece1e8b61c92d0bc1ec27fa6ba0c2a2261b12017eb246",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P7_W_619.jpg"
+        },
+        {
+          "sha256": "b42f07e175a4259b7ca06cade9c18777462436767f787d1ddb1973c8ab18afea",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P1_W_41.jpg"
+        },
+        {
+          "sha256": "c28a1c7fdc33508a5dc34382fc1898833ad8a817654bfc8c60379da0b6a08451",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P2_W_195.jpg"
+        },
+        {
+          "sha256": "84dc18a1aa69f42d928c84edcbed211c50d680692306165ce843551440addde9",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P3_W_250.jpg"
+        },
+        {
+          "sha256": "af39e3cb03622b9a70b35eb2d78be3e2437625c1bec07d787d065ae81d3dd5c7",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P5_W_449.jpg"
+        },
+        {
+          "sha256": "b490448a0f19a6808b9348ceb5c25a68ae796bdd471b35b58796c64bb64447c1",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P6_W_504.jpg"
+        },
+        {
+          "sha256": "d8fc34ebfe2801a71864961d852986b6825fc948218f67319a4b3900f74f42aa",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P7_W_682.jpg"
+        },
+        {
+          "sha256": "a66c61867bef6e42539e70e28b53c77036da0b96d5f0452e4b4f1d224691e079",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P1_W_94.jpg"
+        },
+        {
+          "sha256": "1e3ff2d19a7e8516179c2f921450e72fd7a0f1f39bb0913f43a7cea1b94e65f7",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P2_W_188.jpg"
+        },
+        {
+          "sha256": "107c43c078fbcf690207805b779592bc141dfb226b6c36dbe528b36c0c69deea",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P8_W_723.jpg"
+        },
+        {
+          "sha256": "14ae3ed1b4a95c909493f05c16c10df4776eb898f0c3f04585ce6129c434cbee",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P8_W_786.jpg"
+        },
+        {
+          "sha256": "417abbef1f7a9a866f79cd71575a8ef49215b1da4d2f0674a12499eda01d0ace",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P8_W_728.jpg"
+        },
+        {
+          "sha256": "b67898231a46dc3f20e397d5fbc5bb36870b46071e7927733c610a1f0901b912",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P8_W_748.jpg"
+        },
+        {
+          "sha256": "f76331b0dddf5b03724cac5911c53c2c66c5883ed988b1606ed628b2692bfc32",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P8_W_724.jpg"
+        },
+        {
+          "sha256": "dace0cf6bea65b9bfc9e9c31ab15f52513ead15a5dee4632baf2db69e7255c7a",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/W/P8_W_758.jpg"
+        }
+      ],
+      "sourceGroupCount": 7,
+      "reservedDevelopmentCount": 4,
+      "status": "experimental-development-calibration",
+      "independentlyValidated": false,
+      "nearestOtherTrainingDistance": 0.2955892027802657
+    },
+    {
+      "letterId": "letter.english.y",
+      "handedness": "Right",
+      "referenceCount": 26,
+      "features": [
+        0.9730055542787355,
+        0.9204426189191351,
+        0.8767027266195868,
+        0.4852578353516444,
+        0.48147941363712515,
+        0.7251884538700066,
+        0.3882385263186061,
+        0.47704315158805627,
+        0.6162895885920037,
+        0.6487947033248664,
+        0.5754924321465699,
+        0.7523153951759892,
+        0.9816805968361972,
+        0.9112035625970132,
+        0.9330078690532513,
+        0.855146014869593,
+        1.1103335372727792,
+        1.2824021851716294,
+        1.6905462042612276,
+        0.23695512015542008,
+        0.4143885226390716,
+        1.2766796732061878,
+        0.17567669015175752,
+        1.2983812229027465,
+        1.248677523556251
+      ],
+      "tolerances": [
+        0.023910823465165043,
+        0.053003046009702626,
+        0.11386126760677218,
+        0.11528541464882514,
+        0.0772754077521684,
+        0.08426206787078994,
+        0.09996065510613045,
+        0.033298808217509634,
+        0.07874275042251577,
+        0.16743839198608335,
+        0.10403476637687831,
+        0.09662274212735622,
+        0.013365922640137695,
+        0.04764819356930727,
+        0.06044181303208285,
+        0.3768547358441724,
+        0.36628348546372713,
+        0.3847208491082692,
+        0.5537021574592649,
+        0.06239174809400344,
+        0.10920243460418111,
+        0.37490324487959725,
+        0.05379820048389597,
+        0.31070207430262875,
+        0.2648385854944083
+      ],
+      "radius": 0.17744138271787016,
+      "roll": -1.6315351240149585,
+      "rollTolerance": 0.16071875150963977,
+      "featureMin": [
+        0.9490947308135704,
+        0.8674395729094325,
+        0.7628414590128146,
+        0.36997242070281927,
+        0.45108857639066935,
+        0.6789142239730624,
+        0.28827787121247567,
+        0.44374434337054663,
+        0.5452079013834573,
+        0.4813563113387831,
+        0.47145766576969156,
+        0.6978522805070227,
+        0.9707393699508381,
+        0.8635553690277059,
+        0.8809822469242328,
+        0.6428934939582729,
+        0.8335138426664777,
+        0.9437048406366216,
+        1.2399251063572452,
+        0.1799134294001851,
+        0.3051860880348905,
+        1.1439702449328388,
+        0.12319162911970166,
+        1.0971128887607933,
+        0.9838389380618427
+      ],
+      "featureMax": [
+        0.9935591298933248,
+        0.937782675217539,
+        0.9669505145171509,
+        0.5986288762529262,
+        0.5587548213892936,
+        0.8094505217407966,
+        0.46876345648658474,
+        0.5071901651837015,
+        0.6950323390145194,
+        0.7310863734012982,
+        0.6134189179743886,
+        0.8489381373033454,
+        0.9950465194763349,
+        0.9429451991005303,
+        0.9934496820853341,
+        1.2320007507137654,
+        1.4766170227365063,
+        1.6671230342798986,
+        2.2442483617204925,
+        0.2993468682494235,
+        0.47351109064704155,
+        1.651582918085785,
+        0.2294748906356535,
+        1.6090832972053752,
+        1.4492050183939327
+      ],
+      "thresholdMethod": "maximum observed train plus fixed first-six development calibration residual; no scaling/floor; separate-class calibration envelope gate; last-four development descriptor check",
+      "references": [
+        {
+          "sha256": "f829a90a9750166281476c96dc2561655c852a038ebc2838137322d2fe4830f2",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P1_Y_95.jpg"
+        },
+        {
+          "sha256": "d8c78945b1d980331bdadbef42198305548ae3fb66fd33733bdf0483fd0cfe28",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P2_Y_185.jpg"
+        },
+        {
+          "sha256": "487a49cc3cf1018b55122a19efac6e9f15a0271d2075fb2ce93df9f2d230fa64",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P3_Y_227.jpg"
+        },
+        {
+          "sha256": "927a382da2750d8769dc9237b2611cbb00b48a9c62684c8f0221949b29768c79",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P4_Y_333.jpg"
+        },
+        {
+          "sha256": "ff980800e7338dae51d8174a931b5e16a468e1b3d6589a0f5a599234082ad6bd",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P5_Y_479.jpg"
+        },
+        {
+          "sha256": "b047005cc9b1327cbf7d83a66bf6506c36e794cf90695a47aa044a7d90e56a7c",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P6_Y_515.jpg"
+        },
+        {
+          "sha256": "905c8fa63dffec4ac4f751f33d4c55f4d66f72b50853870c432ec5346c0b6b93",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P7_Y_605.jpg"
+        },
+        {
+          "sha256": "ef1cf93d8d55def95ed11a17d6da33f5946451ec4c0e00c60a678ade9a849410",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P1_Y_41.jpg"
+        },
+        {
+          "sha256": "5d52f692317d364040f77dfeedce44abd920db2b5d774cd70ad87c70638ba77f",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P2_Y_117.jpg"
+        },
+        {
+          "sha256": "4435c001b0593789b9f369730011c0e08bd30d677243cab0d0b3d81e863995a8",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P3_Y_213.jpg"
+        },
+        {
+          "sha256": "78ce8aebf8f1265d71d5af5d5a4826c7493ba1c2389b23502622d6f332d30729",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P4_Y_339.jpg"
+        },
+        {
+          "sha256": "af5905106d11979c34f571b5cda352fea1c6faf3a6438b5be8da5967c582fb01",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P5_Y_447.jpg"
+        },
+        {
+          "sha256": "2cae1a71ef25ae377ded3899d982ab673195de16d75b14c02589bb894eed2634",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P6_Y_575.jpg"
+        },
+        {
+          "sha256": "1dff46efde42201d9d58bd68d1f2f977801e41cb61e0d32766ddc77f9b2df2be",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P7_Y_613.jpg"
+        },
+        {
+          "sha256": "80be693b5af5c4170f567c7c5a05be478c96e59b38f9caffaaa1b46e90c4ce65",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P1_Y_87.jpg"
+        },
+        {
+          "sha256": "da9e936283c39c2fbd7cdd60b513f7f9cfdafb3e53a99383ceb38d380ea41aaa",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P2_Y_160.jpg"
+        },
+        {
+          "sha256": "0794a09f7d746dee51decff1b7e4e0b1b13e0e6f93950c4110f534022652ba69",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P3_Y_270.jpg"
+        },
+        {
+          "sha256": "7e4bf065d0d82aeeb7d11318d5460ae349700b954eb6d1df53a12a469c3e9d4f",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P4_Y_352.jpg"
+        },
+        {
+          "sha256": "23994b86b251bf8757bab29679df5772d1eaae42879d6cd09a2548b4238f23e9",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P5_Y_494.jpg"
+        },
+        {
+          "sha256": "8ee13c4b05ceb7449148111a8c797cfd54ee2a897239454d7e2b14e8440fd161",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P6_Y_502.jpg"
+        },
+        {
+          "sha256": "08ef5ffcf2617409a6bc5ec9e2554ba7eeabec62db79244b885560d5345c3f74",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P8_Y_732.jpg"
+        },
+        {
+          "sha256": "2086ead17a53ad5ccbb90a743bdec36b59a9bf6e94b9448d0af84252bbc6b48e",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P8_Y_720.jpg"
+        },
+        {
+          "sha256": "4f19a2bcd3c070d493115e7ea728ebe37c7b3a0399c8e3eef6eefbce0bbfe40b",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P8_Y_724.jpg"
+        },
+        {
+          "sha256": "d3e238e305ecb9a062d0eed2665e2f751bfb515a37c113e8ee81b596a1d2c415",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P8_Y_788.jpg"
+        },
+        {
+          "sha256": "62c0592c665499bb9f3c2de1f379d3873a2f178b0a3b286be356ffc3f9a3f35b",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P8_Y_701.jpg"
+        },
+        {
+          "sha256": "a72143b46f9ea02c8393d10f3c288a1802d943ecee378fcc5f8cedae35f12397",
+          "source": "english_research/data/raw/asl_hg_v1/extracted/asl_dataset/Y/P8_Y_728.jpg"
+        }
+      ],
+      "sourceGroupCount": 8,
+      "reservedDevelopmentCount": 4,
+      "status": "experimental-development-calibration",
+      "independentlyValidated": false,
+      "nearestOtherTrainingDistance": 0.2741303911776741
+    }
+  ]
+}

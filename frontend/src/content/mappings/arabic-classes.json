@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "models": [
+    "arabic-yolov8n",
+    "arabic-yolo11s-main"
+  ],
+  "classes": [
+    {
+      "modelClassId": 0,
+      "originalClassName": "ain",
+      "arabicCharacter": "ع",
+      "transliteration": "Ayn",
+      "educationalLetterId": "letter.arabic.ayn",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 1,
+      "originalClassName": "al",
+      "arabicCharacter": "ال",
+      "transliteration": "Al",
+      "educationalLetterId": null,
+      "mappingStatus": "excluded",
+      "supported": false,
+      "reasonForExclusion": "Definite article; not one of the selected 28 single letters",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 2,
+      "originalClassName": "aleff",
+      "arabicCharacter": "ا",
+      "transliteration": "Alif",
+      "educationalLetterId": "letter.arabic.alif",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 3,
+      "originalClassName": "bb",
+      "arabicCharacter": "ب",
+      "transliteration": "Baa",
+      "educationalLetterId": "letter.arabic.baa",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 4,
+      "originalClassName": "dal",
+      "arabicCharacter": "د",
+      "transliteration": "Dal",
+      "educationalLetterId": "letter.arabic.dal",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 5,
+      "originalClassName": "dha",
+      "arabicCharacter": "ظ",
+      "transliteration": "Zah",
+      "educationalLetterId": "letter.arabic.zah",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 6,
+      "originalClassName": "dhad",
+      "arabicCharacter": "ض",
+      "transliteration": "Daad",
+      "educationalLetterId": "letter.arabic.daad",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 7,
+      "originalClassName": "fa",
+      "arabicCharacter": "ف",
+      "transliteration": "Faa",
+      "educationalLetterId": "letter.arabic.faa",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 8,
+      "originalClassName": "gaaf",
+      "arabicCharacter": "ق",
+      "transliteration": "Qaf",
+      "educationalLetterId": "letter.arabic.qaf",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 9,
+      "originalClassName": "ghain",
+      "arabicCharacter": "غ",
+      "transliteration": "Ghayn",
+      "educationalLetterId": "letter.arabic.ghayn",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 10,
+      "originalClassName": "ha",
+      "arabicCharacter": "ه",
+      "transliteration": "Haa (heh)",
+      "educationalLetterId": "letter.arabic.haa-final",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 11,
+      "originalClassName": "haa",
+      "arabicCharacter": "ح",
+      "transliteration": "Haa",
+      "educationalLetterId": "letter.arabic.haa",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 12,
+      "originalClassName": "jeem",
+      "arabicCharacter": "ج",
+      "transliteration": "Jeem",
+      "educationalLetterId": "letter.arabic.jeem",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 13,
+      "originalClassName": "kaaf",
+      "arabicCharacter": "ك",
+      "transliteration": "Kaf",
+      "educationalLetterId": "letter.arabic.kaf",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 14,
+      "originalClassName": "khaa",
+      "arabicCharacter": "خ",
+      "transliteration": "Khaa",
+      "educationalLetterId": "letter.arabic.khaa",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 15,
+      "originalClassName": "la",
+      "arabicCharacter": "لا",
+      "transliteration": "Lam Alif",
+      "educationalLetterId": null,
+      "mappingStatus": "excluded",
+      "supported": false,
+      "reasonForExclusion": "Ligature; outside the selected 28 single letters",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 16,
+      "originalClassName": "laam",
+      "arabicCharacter": "ل",
+      "transliteration": "Lam",
+      "educationalLetterId": "letter.arabic.lam",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 17,
+      "originalClassName": "meem",
+      "arabicCharacter": "م",
+      "transliteration": "Meem",
+      "educationalLetterId": "letter.arabic.meem",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 18,
+      "originalClassName": "nun",
+      "arabicCharacter": "ن",
+      "transliteration": "Noon",
+      "educationalLetterId": "letter.arabic.noon",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 19,
+      "originalClassName": "ra",
+      "arabicCharacter": "ر",
+      "transliteration": "Raa",
+      "educationalLetterId": "letter.arabic.raa",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 20,
+      "originalClassName": "saad",
+      "arabicCharacter": "ص",
+      "transliteration": "Saad",
+      "educationalLetterId": "letter.arabic.saad",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 21,
+      "originalClassName": "seen",
+      "arabicCharacter": "س",
+      "transliteration": "Seen",
+      "educationalLetterId": "letter.arabic.seen",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 22,
+      "originalClassName": "sheen",
+      "arabicCharacter": "ش",
+      "transliteration": "Sheen",
+      "educationalLetterId": "letter.arabic.sheen",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 23,
+      "originalClassName": "ta",
+      "arabicCharacter": "ت",
+      "transliteration": "Taa",
+      "educationalLetterId": "letter.arabic.taa",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 24,
+      "originalClassName": "taa",
+      "arabicCharacter": "ط",
+      "transliteration": "Tah",
+      "educationalLetterId": "letter.arabic.tah",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 25,
+      "originalClassName": "thaa",
+      "arabicCharacter": "ث",
+      "transliteration": "Thaa",
+      "educationalLetterId": "letter.arabic.thaa",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 26,
+      "originalClassName": "thal",
+      "arabicCharacter": "ذ",
+      "transliteration": "Dhal",
+      "educationalLetterId": "letter.arabic.dhal",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 27,
+      "originalClassName": "toot",
+      "arabicCharacter": "ة",
+      "transliteration": "Teh Marbuta",
+      "educationalLetterId": null,
+      "mappingStatus": "excluded",
+      "supported": false,
+      "reasonForExclusion": "Variant outside the selected 28 basic letters",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 28,
+      "originalClassName": "waw",
+      "arabicCharacter": "و",
+      "transliteration": "Waw",
+      "educationalLetterId": "letter.arabic.waw",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 29,
+      "originalClassName": "ya",
+      "arabicCharacter": "",
+      "transliteration": "Ya variant",
+      "educationalLetterId": null,
+      "mappingStatus": "excluded",
+      "supported": false,
+      "reasonForExclusion": "Distinct ArSL21L sign with no AASL counterpart; do not collapse into yaa without signer review",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 30,
+      "originalClassName": "yaa",
+      "arabicCharacter": "ي",
+      "transliteration": "Yaa",
+      "educationalLetterId": "letter.arabic.yaa",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    },
+    {
+      "modelClassId": 31,
+      "originalClassName": "zay",
+      "arabicCharacter": "ز",
+      "transliteration": "Zay",
+      "educationalLetterId": "letter.arabic.zay",
+      "mappingStatus": "documented-lexical",
+      "supported": true,
+      "reasonForExclusion": "",
+      "evidence": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved"
+    }
+  ]
+}

@@ -3,7 +3,7 @@ import tseslint from 'typescript-eslint'
 import hooks from 'eslint-plugin-react-hooks'
 import globals from 'globals'
 export default tseslint.config(
-  { ignores: ['dist/**', 'node_modules/**', 'test-results/**', 'playwright-report/**', 'results/**'] },
+  { ignores: ['dist/**', 'node_modules/**', 'test-results/**', 'playwright-report/**', 'results/**', 'public/mediapipe/vision_bundle.js', 'public/mediapipe/wasm/**'] },
   js.configs.recommended, ...tseslint.configs.recommended,
   { files: ['tools/**/*.mjs'], languageOptions: { globals: { ...globals.browser, ...globals.node } } },
   { files: ['**/*.{ts,tsx}'], languageOptions: { globals: { ...globals.browser, ...globals.node } },

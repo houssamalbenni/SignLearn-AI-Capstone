@@ -23,7 +23,7 @@ it('has exactly 54 unique ordered written letters, stable routes and no sign cla
   expect(c.letters.filter(l=>l.alphabetId==='alphabet.arabic').map(l=>l.character).join('')).toBe('ابتثجحخدذرزسشصضطظعغفقكلمنهوي')
   expect(c.letters.filter(l=>l.alphabetId==='alphabet.english').map(l=>l.character).join('')).toBe('ABCDEFGHIJKLMNOPQRSTUVWXYZ')
   expect(c.letters.every(l=>l.image===null&&l.video===null&&l.instructions===null&&!!l.signLanguageSystemId)).toBe(true)
-  expect(c.mappings).toHaveLength(56);expect(c.mappings.every(m=>m.status==='unmapped'&&!m.recognitionAvailable)).toBe(true)
+  expect(c.mappings).toHaveLength(56);expect(c.mappings.every(m=>m.status==='proposed'&&m.classes.length===1&&!!m.evidenceSource&&!m.recognitionAvailable)).toBe(true)
 })
 it.each(['duplicate','order','character','parent','slug','names','media','instructions','taxonomy','mapping','review','system','missing'] as const)('rejects invalid %s content at runtime',kind=>{
   const c=catalog(),l=c.letters[0]!

@@ -1,0 +1,109 @@
+﻿letterId,handedness,inspected,reliable,calibrationCount,developmentCount,sourceGroups,status,radius,nearestOtherTrainingDistance,compatibleDevelopmentDescriptors,reason,activeTemplateReferenceCount
+letter.arabic.alif,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,2
+letter.arabic.ayn,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.baa,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,2
+letter.arabic.daad,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.dal,Right,2,1,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.dhal,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.faa,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.ghayn,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.haa,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.haa-final,Right,2,1,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.jeem,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.kaf,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.khaa,Right,2,1,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.lam,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.meem,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.noon,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.qaf,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.raa,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.saad,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.seen,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.sheen,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.taa,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.tah,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.thaa,Right,2,1,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.waw,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.yaa,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.zah,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.arabic.zay,Right,2,2,0,0,0,unsupported,,,,Insufficient same-hand calibration and reserved development references.,0
+letter.english.a,Right,30,30,26,4,8,new-experimental,0.09702181796744018,0.10497412428492006,4,Observed training envelope separates inspected other-letter training descriptors and contains all reserved positive development descriptors; no physical correctness validation.,26
+letter.english.b,Right,30,30,26,4,5,existing-experimental,0.05631275722399366,0.16149127593137316,4,Existing experimental calibration retained; expanded distribution audit recorded.,6
+letter.english.c,Right,30,30,26,4,8,existing-experimental,0.10609499736677092,0.1428996804329247,4,Existing experimental calibration retained; expanded distribution audit recorded.,6
+letter.english.d,Right,30,30,26,4,5,new-experimental,0.09956126469922608,0.1162764698091453,4,Observed training envelope separates inspected other-letter training descriptors and contains all reserved positive development descriptors; no physical correctness validation.,26
+letter.english.e,Right,30,30,26,4,8,unsupported,0.07819217927892565,0.07980228743830144,3,Reserved development descriptors absent or outside training envelope; no threshold relaxation.,0
+letter.english.f,Right,30,30,26,4,7,existing-experimental,0.19265695070926184,0.21519466791490763,4,Existing experimental calibration retained; expanded distribution audit recorded.,6
+letter.english.g,Right,30,30,26,4,8,unsupported,0.3743203829576996,0.1120120951808992,4,Training descriptor envelope overlaps another source-labeled letter; no new TRUE template.,0
+letter.english.h,Right,30,30,26,4,7,unsupported,0.17926191911377218,0.05412124964545864,4,Training descriptor envelope overlaps another source-labeled letter; no new TRUE template.,0
+letter.english.i,Right,30,30,26,4,6,unsupported,0.17297187275046794,0.17697846937540843,3,Reserved development descriptors absent or outside training envelope; no threshold relaxation.,0
+letter.english.k,Right,30,30,26,4,8,new-experimental,0.07239044391886205,0.10111048398446355,4,Observed training envelope separates inspected other-letter training descriptors and contains all reserved positive development descriptors; no physical correctness validation.,26
+letter.english.l,Right,30,30,26,4,8,existing-experimental,0.15398195782010313,0.17083684539665045,4,Existing experimental calibration retained; expanded distribution audit recorded.,6
+letter.english.m,Right,30,30,26,4,8,unsupported,0.147076085604228,0.04589241805252945,4,Training descriptor envelope overlaps another source-labeled letter; no new TRUE template.,0
+letter.english.n,Right,30,30,26,4,8,unsupported,0.12375344848283369,0.044398658615566564,4,Training descriptor envelope overlaps another source-labeled letter; no new TRUE template.,0
+letter.english.o,Right,30,28,26,2,8,unsupported,0.0741208667245651,0.11313803537763076,2,Reserved development descriptors absent or outside training envelope; no threshold relaxation.,0
+letter.english.p,Right,30,23,23,0,8,unsupported,0.2635580982949919,0.13780697372351725,0,Training descriptor envelope overlaps another source-labeled letter; no new TRUE template.,0
+letter.english.q,Right,30,6,6,0,4,unsupported,0.20026947493823694,0.12853468318706143,0,Training descriptor envelope overlaps another source-labeled letter; no new TRUE template.,0
+letter.english.r,Right,30,30,26,4,8,unsupported,0.14862313136927205,0.06095568900080211,4,Training descriptor envelope overlaps another source-labeled letter; no new TRUE template.,0
+letter.english.s,Right,30,30,26,4,7,unsupported,0.10535057029058442,0.06565298404081588,4,Training descriptor envelope overlaps another source-labeled letter; no new TRUE template.,0
+letter.english.t,Right,30,30,26,4,6,unsupported,0.09948563361645316,0.06355530045993621,4,Training descriptor envelope overlaps another source-labeled letter; no new TRUE template.,0
+letter.english.u,Right,30,30,26,4,7,unsupported,0.1042020408260697,0.06613075292237768,4,Training descriptor envelope overlaps another source-labeled letter; no new TRUE template.,0
+letter.english.v,Right,30,30,26,4,4,existing-experimental,0.16054122061533252,0.10141675082928767,4,Existing experimental calibration retained; expanded distribution audit recorded.,6
+letter.english.w,Right,30,30,26,4,7,new-experimental,0.153034791926048,0.2955892027802657,4,Observed training envelope separates inspected other-letter training descriptors and contains all reserved positive development descriptors; no physical correctness validation.,26
+letter.english.x,Right,30,30,26,4,8,unsupported,0.13628291875169826,0.11982832160554752,4,Training descriptor envelope overlaps another source-labeled letter; no new TRUE template.,0
+letter.english.y,Right,30,30,26,4,8,new-experimental,0.17744138271787016,0.2741303911776741,4,Observed training envelope separates inspected other-letter training descriptors and contains all reserved positive development descriptors; no physical correctness validation.,26
+letter.english.j,Right,0,0,0,0,0,unsupported,,,,Dynamic sign; no reviewed filmed temporal reference. Static calibration would be invalid.,0
+letter.english.z,Right,0,0,0,0,0,unsupported,,,,Dynamic sign; no reviewed filmed temporal reference. Static calibration would be invalid.,0
+letter.arabic.alif,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.ayn,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.baa,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.daad,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.dal,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.dhal,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.faa,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.ghayn,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.haa,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.haa-final,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.jeem,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.kaf,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.khaa,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.lam,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.meem,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.noon,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.qaf,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.raa,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.saad,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.seen,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.sheen,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.taa,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.tah,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.thaa,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.waw,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.yaa,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.zah,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.arabic.zay,Left,2,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.a,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.b,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.c,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.d,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.e,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.f,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.g,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.h,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.i,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.k,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.l,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.m,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.n,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.o,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.p,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.q,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.r,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.s,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.t,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.u,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.v,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.w,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.x,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.y,Left,30,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.j,Left,0,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0
+letter.english.z,Left,0,0,0,0,0,unsupported,,,,No reliable left-hand reference observed; no anatomical mirroring or left-hand correctness claim.,0

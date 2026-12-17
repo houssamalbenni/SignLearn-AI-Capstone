@@ -68,3 +68,15 @@ frontend/playwright.educational-preview.config.ts
 docs/GITHUB_READINESS_REPORT.md
 docs/PROJECT_STATUS.md
 docs/DEVELOPMENT_PLAN.md
+
+# Authorized local landmark calibration references; no public redistribution.
+frontend/public/phase12-private-calibration/
+# Local actual-camera evidence includes private development images; never publish automatically.
+docs/mentor-evidence/
+
+# Runtime dependencies are provisioned locally from the pinned SDK and official model URL.
+frontend/public/mediapipe/hand_landmarker.task
+frontend/public/mediapipe/vision_bundle.js
+frontend/public/mediapipe/wasm/
+# Original per-image landmark observations remain private; tests use synthetic fixtures.
+frontend/src/features/hand-geometry/__tests__/development-geometry.json

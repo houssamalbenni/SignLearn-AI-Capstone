@@ -272,9 +272,14 @@
     {
       "letterId": "letter.arabic.alif",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 2,
+          "className": "aleff"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -282,9 +287,14 @@
     {
       "letterId": "letter.arabic.alif",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 2,
+          "className": "aleff"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -292,9 +302,14 @@
     {
       "letterId": "letter.arabic.baa",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 3,
+          "className": "bb"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -302,9 +317,14 @@
     {
       "letterId": "letter.arabic.baa",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 3,
+          "className": "bb"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -312,9 +332,14 @@
     {
       "letterId": "letter.arabic.taa",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 23,
+          "className": "ta"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -322,9 +347,14 @@
     {
       "letterId": "letter.arabic.taa",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 23,
+          "className": "ta"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -332,9 +362,14 @@
     {
       "letterId": "letter.arabic.thaa",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 25,
+          "className": "thaa"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -342,9 +377,14 @@
     {
       "letterId": "letter.arabic.thaa",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 25,
+          "className": "thaa"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -352,9 +392,14 @@
     {
       "letterId": "letter.arabic.jeem",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 12,
+          "className": "jeem"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -362,9 +407,14 @@
     {
       "letterId": "letter.arabic.jeem",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 12,
+          "className": "jeem"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -372,9 +422,14 @@
     {
       "letterId": "letter.arabic.haa",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 11,
+          "className": "haa"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -382,9 +437,14 @@
     {
       "letterId": "letter.arabic.haa",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 11,
+          "className": "haa"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -392,9 +452,14 @@
     {
       "letterId": "letter.arabic.khaa",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 14,
+          "className": "khaa"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -402,9 +467,14 @@
     {
       "letterId": "letter.arabic.khaa",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 14,
+          "className": "khaa"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -412,9 +482,14 @@
     {
       "letterId": "letter.arabic.dal",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 4,
+          "className": "dal"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -422,9 +497,14 @@
     {
       "letterId": "letter.arabic.dal",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 4,
+          "className": "dal"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -432,9 +512,14 @@
     {
       "letterId": "letter.arabic.dhal",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 26,
+          "className": "thal"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -442,9 +527,14 @@
     {
       "letterId": "letter.arabic.dhal",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 26,
+          "className": "thal"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -452,9 +542,14 @@
     {
       "letterId": "letter.arabic.raa",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 19,
+          "className": "ra"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -462,9 +557,14 @@
     {
       "letterId": "letter.arabic.raa",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 19,
+          "className": "ra"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -472,9 +572,14 @@
     {
       "letterId": "letter.arabic.zay",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 31,
+          "className": "zay"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -482,9 +587,14 @@
     {
       "letterId": "letter.arabic.zay",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 31,
+          "className": "zay"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -492,9 +602,14 @@
     {
       "letterId": "letter.arabic.seen",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 21,
+          "className": "seen"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -502,9 +617,14 @@
     {
       "letterId": "letter.arabic.seen",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 21,
+          "className": "seen"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -512,9 +632,14 @@
     {
       "letterId": "letter.arabic.sheen",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 22,
+          "className": "sheen"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -522,9 +647,14 @@
     {
       "letterId": "letter.arabic.sheen",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 22,
+          "className": "sheen"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -532,9 +662,14 @@
     {
       "letterId": "letter.arabic.saad",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 20,
+          "className": "saad"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -542,9 +677,14 @@
     {
       "letterId": "letter.arabic.saad",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 20,
+          "className": "saad"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -552,9 +692,14 @@
     {
       "letterId": "letter.arabic.daad",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 6,
+          "className": "dhad"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -562,9 +707,14 @@
     {
       "letterId": "letter.arabic.daad",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 6,
+          "className": "dhad"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -572,9 +722,14 @@
     {
       "letterId": "letter.arabic.tah",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 24,
+          "className": "taa"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -582,9 +737,14 @@
     {
       "letterId": "letter.arabic.tah",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 24,
+          "className": "taa"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -592,9 +752,14 @@
     {
       "letterId": "letter.arabic.zah",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 5,
+          "className": "dha"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -602,9 +767,14 @@
     {
       "letterId": "letter.arabic.zah",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 5,
+          "className": "dha"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -612,9 +782,14 @@
     {
       "letterId": "letter.arabic.ayn",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 0,
+          "className": "ain"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -622,9 +797,14 @@
     {
       "letterId": "letter.arabic.ayn",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 0,
+          "className": "ain"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -632,9 +812,14 @@
     {
       "letterId": "letter.arabic.ghayn",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 9,
+          "className": "ghain"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -642,9 +827,14 @@
     {
       "letterId": "letter.arabic.ghayn",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 9,
+          "className": "ghain"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -652,9 +842,14 @@
     {
       "letterId": "letter.arabic.faa",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 7,
+          "className": "fa"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -662,9 +857,14 @@
     {
       "letterId": "letter.arabic.faa",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 7,
+          "className": "fa"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -672,9 +872,14 @@
     {
       "letterId": "letter.arabic.qaf",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 8,
+          "className": "gaaf"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -682,9 +887,14 @@
     {
       "letterId": "letter.arabic.qaf",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 8,
+          "className": "gaaf"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -692,9 +902,14 @@
     {
       "letterId": "letter.arabic.kaf",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 13,
+          "className": "kaaf"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -702,9 +917,14 @@
     {
       "letterId": "letter.arabic.kaf",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 13,
+          "className": "kaaf"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -712,9 +932,14 @@
     {
       "letterId": "letter.arabic.lam",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 16,
+          "className": "laam"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -722,9 +947,14 @@
     {
       "letterId": "letter.arabic.lam",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 16,
+          "className": "laam"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -732,9 +962,14 @@
     {
       "letterId": "letter.arabic.meem",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 17,
+          "className": "meem"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -742,9 +977,14 @@
     {
       "letterId": "letter.arabic.meem",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 17,
+          "className": "meem"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -752,9 +992,14 @@
     {
       "letterId": "letter.arabic.noon",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 18,
+          "className": "nun"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -762,9 +1007,14 @@
     {
       "letterId": "letter.arabic.noon",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 18,
+          "className": "nun"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -772,9 +1022,14 @@
     {
       "letterId": "letter.arabic.haa-final",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 10,
+          "className": "ha"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -782,9 +1037,14 @@
     {
       "letterId": "letter.arabic.haa-final",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 10,
+          "className": "ha"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -792,9 +1052,14 @@
     {
       "letterId": "letter.arabic.waw",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 28,
+          "className": "waw"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -802,9 +1067,14 @@
     {
       "letterId": "letter.arabic.waw",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 28,
+          "className": "waw"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -812,9 +1082,14 @@
     {
       "letterId": "letter.arabic.yaa",
       "modelId": "arabic-yolov8n",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 30,
+          "className": "yaa"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false
@@ -822,9 +1097,14 @@
     {
       "letterId": "letter.arabic.yaa",
       "modelId": "arabic-yolo11s-main",
-      "classes": [],
-      "status": "unmapped",
-      "evidenceSource": null,
+      "classes": [
+        {
+          "classId": 30,
+          "className": "yaa"
+        }
+      ],
+      "status": "proposed",
+      "evidenceSource": "research/original/configs/label_map_aasl.yaml; research/original/asl/glyphs.py; checkpoint taxonomy; lexical identity only, signing convention not independently approved",
       "reviewer": null,
       "reviewDate": null,
       "recognitionAvailable": false

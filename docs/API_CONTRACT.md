@@ -29,3 +29,9 @@ Errors have `{error:{code,message,requestId,retryable}}`, sanitized without path
 One running inference plus bounded pending admissions per worker; cancellation/timeouts do not free an executing Torch slot prematurely. CPU work is offloaded and model access locked. Bind localhost; use one worker for the documented laptop setup. Restricted explicit CORS origins, no credentials. Never persist/log image contents.
 
 Postman: import both files under `postman/`, select SignLearn Local, choose an authorized image in the multipart file picker. `imagePath` is deliberately empty to avoid committing machine paths. Assertions verify raw geometry/status/identity; they do not measure accuracy.
+
+## Structured experimental correction tips
+
+`POST /api/v1/corrections`, JSON <=4096 bytes. Required `target_id` matching `letter.(arabic|english).slug`, `language=ar|en`, and `differences` (maximum five): `{kind:extend|bend|thumb-position|spacing|orientation, finger?:thumb|index|middle|ring|pinky, measured:number, reference:number}`. Unknown fields, including image/video fields, are forbidden. Finite measurements are bounded to [-360,360].
+
+Response: `{tips:string[], source:rule-based|local-llm, fallback_reason:not-configured|no-differences|provider-unavailable|busy|null}`. Rules are the default. Optional backend-configured loopback Ollama may only select approved wording for supplied differences; it never decides correctness. No image, confidence or identity is sent. The deployed local submission has no Ollama installation/model and returns rule-based tips. Provider failures fall back to rules. See MENTOR_REQUIREMENTS_IMPLEMENTATION.md for setup and limitations.

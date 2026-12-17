@@ -68,6 +68,10 @@ def create_app(settings=None, adapter=None):
             await service.close()
     app=FastAPI(title='SignLearn Raw Recognition API',version='1.1.0',lifespan=lifespan,
                 description='Raw Arabic and experimental English ASL static detections. No grading or no-hand inference. English J/Z motion recognition unavailable.')
+    from .modules.corrections.provider import CorrectionService
+    from .modules.corrections.api import router as correction_router
+    app.state.corrections=CorrectionService(settings.correction_provider,settings.correction_ollama_url,settings.correction_ollama_model,settings.correction_timeout)
+    app.include_router(correction_router)
     app.state.recognition=service
     @app.exception_handler(AppError)
     async def app_error(request: Request,error):

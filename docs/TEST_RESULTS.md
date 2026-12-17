@@ -38,3 +38,11 @@ Cleanup regression: the multiple-detection/EXIF browser case still referenced th
 ## Isolated sustained rerun
 
 Isolated YOLOv8n sustained rerun passed: 767 successful predictions in 122.194 seconds (6.277 FPS), 0 failed, 0 HTTP 429, maximum 1 active request. HTTP median 69.10 ms / P95 123.27 ms. All tracks ended, video detached and pending requests cleared. The earlier shared-load 504 remains documented; this pass does not establish zero timeout risk.
+
+## Phase 12 mentor verification (17 December 2026)
+
+Completed Phase 12 evidence: frontend 374/374, backend 80/80, original research 8/8; actual controlled browser scenarios 16/16 and incorrect-attempt policy checks 26/26. Synthetic, replayed and real-model evidence are distinguished in MENTOR_REQUIREMENTS_IMPLEMENTATION.md. Submission reran 374 frontend tests after replacing public per-image landmark observations with synthetic test coordinates plus aggregate descriptors. No fixture photographs are published.
+
+Actual English and Arabic correction HTTP calls return rule-based tips, status 200. Ollama is not installed and no cached local model/API was found; actual GenAI is NOT activated. Its provider paths are mock-tested only. Arabic handshape correctness, left-hand correctness and J/Z semantic recognition are unavailable. No independent physical accuracy claim is made.
+
+The earlier Phase 11.7 archive/review blockers above are historical. The initial clean source publication subsequently succeeded; the current update is restricted to safe Phase 12 source, tests, configuration and documentation. Private weights, datasets and camera evidence remain excluded.
